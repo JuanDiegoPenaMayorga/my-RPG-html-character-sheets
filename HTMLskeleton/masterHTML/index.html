@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>my-RPG — administrador de hojas</title>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="side" id="side" aria-label="Navegación principal">
+      <a class="brand" href="#inicio">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>
+          <span class="brand-title">my-RPG</span>
+          <span class="brand-sub">hojas de personaje</span>
+        </span>
+      </a>
+      <nav class="side-nav" id="sideNav"></nav>
+      <div class="side-foot">
+        <p class="side-note">Motor y reglas van en datos; esto solo organiza y exporta.</p>
+      </div>
+    </aside>
+
+    <div class="backdrop" id="backdrop" hidden></div>
+
+    <div class="main">
+      <header class="top">
+        <button type="button" class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false">☰</button>
+        <div class="top-title" id="topTitle">Inicio</div>
+        <div class="top-actions">
+          <button type="button" class="btn" id="themeBtn" title="Tema claro / oscuro">Tema</button>
+        </div>
+      </header>
+
+      <div class="views" id="views">
+        <section class="view" id="view-inicio" data-route="inicio" hidden>
+          <h1>Inicio</h1>
+          <p class="lead">Punto de entrada del administrador. Las hojas terminadas viven fuera de esta carpeta (por ejemplo <code>VampireV5/</code>, <code>DnD2024/</code>).</p>
+          <ul class="checklist">
+            <li>Importar un HTML de personaje existente</li>
+            <li>Elegir sistema y plantilla antes de editar valores</li>
+            <li>Exportar de nuevo como un solo archivo portable</li>
+          </ul>
+          <p class="muted">Próximo paso en código: biblioteca real y enlace al motor fragmentado bajo <code>HTMLskeleton/parts/</code>.</p>
+        </section>
+
+        <section class="view" id="view-personajes" data-route="personajes" hidden>
+          <header class="view-head">
+            <h1>Personajes</h1>
+            <div class="view-head-actions">
+              <button type="button" class="btn primary" disabled>Nuevo</button>
+              <button type="button" class="btn" disabled>Importar HTML</button>
+            </div>
+          </header>
+          <p class="muted">Lista por sistema. Aún no hay almacén conectado.</p>
+          <div class="empty" id="charEmpty">
+            <p>No hay personajes cargados en esta sesión.</p>
+            <p class="muted">Abre un <code>*.html</code> exportado desde la carpeta del juego o impórtalo cuando esté el flujo.</p>
+          </div>
+          <table class="table" id="charTable" hidden>
+            <thead>
+              <tr><th>Nombre</th><th>Sistema</th><th>Revisión</th><th></th></tr>
+            </thead>
+            <tbody id="charTableBody"></tbody>
+          </table>
+        </section>
+
+        <section class="view" id="view-sistemas" data-route="sistemas" hidden>
+          <header class="view-head">
+            <h1>Sistemas RPG</h1>
+            <div class="view-head-actions">
+              <button type="button" class="btn primary" disabled>Nuevo sistema</button>
+              <button type="button" class="btn" disabled>Importar definición</button>
+            </div>
+          </header>
+          <p class="muted">Definiciones como JSON (secciones, campos, fórmulas). El núcleo no conoce nombres de juego concretos.</p>
+          <ul class="card-list" id="systemList">
+            <li class="card">
+              <h2>vtm5</h2>
+              <p>Vampiro 5 — referencia en <code>VampireV5/Example-mara-voss.html</code></p>
+              <span class="tag">ejemplo en repo</span>
+            </li>
+            <li class="card">
+              <h2>dnd2024</h2>
+              <p>Borrador en <code>DnD2024/Test.json</code>; falta pack completo.</p>
+              <span class="tag">borrador</span>
+            </li>
+            <li class="card">
+              <h2>alien-evolved</h2>
+              <p>Carpeta reservada <code>AlienEvolved/</code>.</p>
+              <span class="tag">vacío</span>
+            </li>
+          </ul>
+        </section>
+
+        <section class="view" id="view-editor" data-route="editor" hidden>
+          <h1>Editor de reglas</h1>
+          <p class="muted">Formularios sobre el esquema del sistema: campos, fórmulas, tiradas, reglas. Validación y vista previa en vivo — pendiente.</p>
+          <div class="split placeholder">
+            <div class="pane">
+              <h2>Catálogo</h2>
+              <p class="muted">Secciones y reglas del sistema elegido.</p>
+            </div>
+            <div class="pane">
+              <h2>Propiedades</h2>
+              <p class="muted">Descripción, parámetros, dependencias.</p>
+            </div>
+            <div class="pane wide">
+              <h2>Vista previa</h2>
+              <p class="muted">Hoja generada a partir de datos, sin markup fijo por juego.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="view" id="view-exportar" data-route="exportar" hidden>
+          <h1>Generar hoja</h1>
+          <ol class="steps">
+            <li>Elegir sistema</li>
+            <li>Elegir plantilla visual</li>
+            <li>Completar valores del personaje</li>
+            <li>Revisar vista previa</li>
+            <li>Guardar en carpeta del juego o descargar HTML</li>
+          </ol>
+          <p class="muted">El export empaquetará fragmentos de <code>parts/</code> más datos; hoy solo está definido el flujo en pantalla.</p>
+        </section>
+
+        <section class="view" id="view-ajustes" data-route="ajustes" hidden>
+          <h1>Ajustes</h1>
+          <label class="field">
+            <span>Carpeta de salida preferida (referencia)</span>
+            <input type="text" value="VampireV5/" disabled>
+          </label>
+          <p class="muted">La app no escribe en disco sola: el usuario guarda o reemplaza archivos. Aquí irán copias de seguridad y migraciones.</p>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

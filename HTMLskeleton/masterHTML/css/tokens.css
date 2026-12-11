@@ -1,0 +1,33 @@
+:root {
+  --bg: #12141a;
+  --surface: #1a1e28;
+  --surface-2: #222836;
+  --border: #333a4a;
+  --text: #e4e0d6;
+  --text-strong: #f8f4ea;
+  --muted: #949aab;
+  --accent: #c49a3c;
+  --accent-ink: #1a1408;
+  --accent-soft: rgba(196, 154, 60, 0.15);
+  --danger: #c45a5a;
+  --radius: 10px;
+  --side-w: 260px;
+  --top-h: 52px;
+  --font: "Segoe UI", system-ui, sans-serif;
+  --mono: Consolas, "Cascadia Mono", monospace;
+  color-scheme: dark;
+}
+
+[data-theme="light"] {
+  --bg: #f2efe6;
+  --surface: #fffdf8;
+  --surface-2: #ebe6da;
+  --border: #ccc4b4;
+  --text: #2a2824;
+  --text-strong: #12100c;
+  --muted: #6a6558;
+  --accent: #8a6420;
+  --accent-ink: #fffaf0;
+  --accent-soft: rgba(138, 100, 32, 0.12);
+  color-scheme: light;
+}
