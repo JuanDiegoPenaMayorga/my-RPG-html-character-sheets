@@ -1,0 +1,3656 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="USE character file v1 / engine 1.0.0">
+<title>Mara Voss — Vampire: The Masquerade 5e</title>
+<style>:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#0d0f14;color:#e8e4d8;font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.pc-bar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;padding:10px 18px;background:#151924ee;border-bottom:1px solid #2e3546;backdrop-filter:blur(6px)}
+.pc-who{display:flex;flex-direction:column;min-width:0}.pc-name{font-size:1.15rem}.pc-sys{color:#9ba1ae;font-size:.82rem}
+.pc-status{font-size:.82rem;padding:3px 10px;border-radius:99px;border:1px solid #2e3546}.pc-status.clean{color:#5cc98b}.pc-status.dirty{color:#e8b04b}
+.pc-actions{display:flex;flex-wrap:wrap;gap:6px;margin-left:auto}.pc-btn{font:inherit;font-size:.85rem;padding:6px 12px;border-radius:8px;border:1px solid #2e3546;background:#1f2431;color:inherit;cursor:pointer}.pc-btn:hover{border-color:#d9a441}
+.pc-banner{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:12px 18px 0;padding:10px 14px;border:1px solid #e8b04b;border-radius:10px;background:#2a2414}
+.pc-main{padding:16px 18px;max-width:1280px;margin:0 auto}.pc-about{max-width:1280px;margin:0 auto 40px;padding:0 18px;color:#9ba1ae}.pc-about summary{cursor:pointer}
+.pc-about dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px}.pc-about dt{color:#e8e4d8}.pc-about dd{margin:0}.pc-log{font-size:.85rem}.pc-note{font-size:.85rem}
+.pc-toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#1f2431;border:1px solid #d9a441;padding:10px 16px;border-radius:10px;z-index:9;max-width:90vw}
+.pc-fatal{margin:40px;color:#e06c6c}.pc-banner[hidden]{display:none}.pc-problems{display:block;border-color:#e06c6c;background:#2a1616}.pc-problems ul{margin:6px 0 0;font-size:.85rem}
+@media print{body{background:#fff;color:#000}.pc-bar,.pc-banner,.pc-about,.pc-toast{display:none!important}.pc-main{padding:0;max-width:none}}</style>
+</head>
+<body>
+<div id="pc-app"><noscript>This character file needs JavaScript to show the sheet. The data is safe inside the file.</noscript></div>
+<script type="application/json" id="pc-data">
+{
+ "format": "use-character-file",
+ "formatVersion": 1,
+ "id": "pc-mxhtb8vu-wo2eg",
+ "name": "Mara Voss",
+ "player": "",
+ "created": "2026-12-10T17:09:45.786Z",
+ "saved": "2026-12-10T17:09:45.786Z",
+ "rev": 1,
+ "engine": "1.0.0",
+ "system": {
+  "id": "vtm5",
+  "name": "Vampire: The Masquerade 5e",
+  "family": "dicepool",
+  "version": "1.2.0",
+  "description": "d10 dice pools (Attribute + Skill), successes on 6+, pairs of 10s are criticals, Hunger dice replace normal dice and colour the outcome.",
+  "dice": {
+   "die": 10,
+   "successOn": 6
+  },
+  "theme": {
+   "accent": "#c8243b",
+   "accent2": "#8f7bff",
+   "font": "serif"
+  },
+  "demo": {
+   "field": "stamina",
+   "from": 2,
+   "to": 3
+  },
+  "sections": [
+   {
+    "id": "identity",
+    "title": "Identity",
+    "columns": 2,
+    "fields": [
+     {
+      "id": "name",
+      "type": "text",
+      "default": "Mara Voss"
+     },
+     {
+      "id": "clan",
+      "type": "select",
+      "options": [
+       "Brujah",
+       "Gangrel",
+       "Malkavian",
+       "Nosferatu",
+       "Toreador",
+       "Tremere",
+       "Ventrue",
+       "Banu Haqim",
+       "Hecata",
+       "Lasombra",
+       "The Ministry",
+       "Ravnos",
+       "Salubri",
+       "Tzimisce",
+       "Caitiff",
+       "Thin-blood"
+      ],
+      "default": "Toreador"
+     },
+     {
+      "id": "bloodPotency",
+      "type": "dots",
+      "max": 10,
+      "default": 1,
+      "label": "Blood Potency"
+     },
+     {
+      "id": "concept",
+      "type": "text",
+      "default": "Gallery owner with debts"
+     }
+    ]
+   },
+   {
+    "id": "attributes",
+    "title": "Attributes",
+    "columns": 3,
+    "fields": [
+     {
+      "id": "strength",
+      "type": "dots",
+      "max": 5,
+      "default": 2,
+      "min": 1
+     },
+     {
+      "id": "charisma",
+      "type": "dots",
+      "max": 5,
+      "default": 3,
+      "min": 1
+     },
+     {
+      "id": "intelligence",
+      "type": "dots",
+      "max": 5,
+      "default": 2,
+      "min": 1
+     },
+     {
+      "id": "dexterity",
+      "type": "dots",
+      "max": 5,
+      "default": 3,
+      "min": 1
+     },
+     {
+      "id": "manipulation",
+      "type": "dots",
+      "max": 5,
+      "default": 2,
+      "min": 1
+     },
+     {
+      "id": "wits",
+      "type": "dots",
+      "max": 5,
+      "default": 3,
+      "min": 1
+     },
+     {
+      "id": "stamina",
+      "type": "dots",
+      "max": 5,
+      "default": 2,
+      "min": 1
+     },
+     {
+      "id": "composure",
+      "type": "dots",
+      "max": 5,
+      "default": 3,
+      "min": 1
+     },
+     {
+      "id": "resolve",
+      "type": "dots",
+      "max": 5,
+      "default": 2,
+      "min": 1
+     }
+    ]
+   },
+   {
+    "id": "skills",
+    "title": "Skills",
+    "columns": 3,
+    "fields": [
+     {
+      "id": "athletics",
+      "type": "dots",
+      "max": 5,
+      "default": 1
+     },
+     {
+      "id": "animalKen",
+      "type": "dots",
+      "max": 5,
+      "default": 0
+     },
+     {
+      "id": "academics",
+      "type": "dots",
+      "max": 5,
+      "default": 1
+     },
+     {
+      "id": "brawl",
+      "type": "dots",
+      "max": 5,
+      "default": 2
+     },
+     {
+      "id": "etiquette",
+      "type": "dots",
+      "max": 5,
+      "default": 2
+     },
+     {
+      "id": "awareness",
+      "type": "dots",
+      "max": 5,
+      "default": 2
+     },
+     {
+      "id": "craft",
+      "type": "dots",
+      "max": 5,
+      "default": 0
+     },
+     {
+      "id": "insight",
+      "type": "dots",
+      "max": 5,
+      "default": 2
+     },
+     {
+      "id": "finance",
+      "type": "dots",
+      "max": 5,
+      "default": 1
+     },
+     {
+      "id": "drive",
+      "type": "dots",
+      "max": 5,
+      "default": 1
+     },
+     {
+      "id": "intimidation",
+      "type": "dots",
+      "max": 5,
+      "default": 1
+     },
+     {
+      "id": "investigation",
+      "type": "dots",
+      "max": 5,
+      "default": 1
+     },
+     {
+      "id": "firearms",
+      "type": "dots",
+      "max": 5,
+      "default": 1
+     },
+     {
+      "id": "leadership",
+      "type": "dots",
+      "max": 5,
+      "default": 0
+     },
+     {
+      "id": "medicine",
+      "type": "dots",
+      "max": 5,
+      "default": 0
+     },
+     {
+      "id": "larceny",
+      "type": "dots",
+      "max": 5,
+      "default": 0
+     },
+     {
+      "id": "performance",
+      "type": "dots",
+      "max": 5,
+      "default": 1
+     },
+     {
+      "id": "occult",
+      "type": "dots",
+      "max": 5,
+      "default": 1
+     },
+     {
+      "id": "melee",
+      "type": "dots",
+      "max": 5,
+      "default": 0
+     },
+     {
+      "id": "persuasion",
+      "type": "dots",
+      "max": 5,
+      "default": 3
+     },
+     {
+      "id": "politics",
+      "type": "dots",
+      "max": 5,
+      "default": 1
+     },
+     {
+      "id": "stealth",
+      "type": "dots",
+      "max": 5,
+      "default": 2
+     },
+     {
+      "id": "streetwise",
+      "type": "dots",
+      "max": 5,
+      "default": 2
+     },
+     {
+      "id": "science",
+      "type": "dots",
+      "max": 5,
+      "default": 0
+     },
+     {
+      "id": "survival",
+      "type": "dots",
+      "max": 5,
+      "default": 0
+     },
+     {
+      "id": "subterfuge",
+      "type": "dots",
+      "max": 5,
+      "default": 2
+     },
+     {
+      "id": "technology",
+      "type": "dots",
+      "max": 5,
+      "default": 1
+     }
+    ]
+   },
+   {
+    "id": "trackers",
+    "title": "Trackers",
+    "columns": 2,
+    "fields": [
+     {
+      "id": "health",
+      "type": "track",
+      "size": "stamina + 3",
+      "states": [
+       "superficial",
+       "aggravated"
+      ],
+      "hint": "Health = Stamina + 3"
+     },
+     {
+      "id": "willpower",
+      "type": "track",
+      "size": "composure + resolve",
+      "states": [
+       "superficial",
+       "aggravated"
+      ],
+      "hint": "Willpower = Composure + Resolve"
+     },
+     {
+      "id": "hunger",
+      "type": "dots",
+      "max": 5,
+      "default": 1
+     },
+     {
+      "id": "humanity",
+      "type": "dots",
+      "max": 10,
+      "default": 7
+     },
+     {
+      "id": "surge",
+      "type": "number",
+      "default": 0,
+      "hidden": true
+     }
+    ]
+   },
+   {
+    "id": "derived",
+    "title": "At a glance",
+    "columns": 2,
+    "fields": [
+     {
+      "id": "healthBoxes",
+      "type": "derived",
+      "formula": "size(health)",
+      "label": "Health boxes"
+     },
+     {
+      "id": "impaired",
+      "type": "derived",
+      "formula": "filled(health) >= size(health)",
+      "label": "Impaired (−2 physical)",
+      "trueLabel": "Impaired"
+     },
+     {
+      "id": "brawlPool",
+      "type": "derived",
+      "formula": "dicePool(strength, brawl, surge) - (impaired ? 2 : 0)",
+      "label": "Strength + Brawl"
+     },
+     {
+      "id": "endurePool",
+      "type": "derived",
+      "formula": "dicePool(stamina, resolve, surge) - (impaired ? 2 : 0)",
+      "label": "Stamina + Resolve"
+     },
+     {
+      "id": "socialPool",
+      "type": "derived",
+      "formula": "dicePool(charisma, persuasion, surge)",
+      "label": "Charisma + Persuasion"
+     },
+     {
+      "id": "surgeDice",
+      "type": "derived",
+      "formula": "1 + ceil(bloodPotency / 2)",
+      "label": "Blood Surge bonus (illustrative)"
+     }
+    ]
+   },
+   {
+    "id": "disciplines",
+    "title": "Disciplines",
+    "fields": [
+     {
+      "id": "disciplines",
+      "type": "list",
+      "item": {
+       "fields": [
+        {
+         "id": "name",
+         "type": "text"
+        },
+        {
+         "id": "dots",
+         "type": "number"
+        }
+       ]
+      },
+      "default": [
+       {
+        "name": "Auspex",
+        "dots": 2
+       },
+       {
+        "name": "Presence",
+        "dots": 1
+       }
+      ],
+      "itemLabel": "discipline"
+     },
+     {
+      "id": "disciplineDots",
+      "type": "derived",
+      "formula": "sumOf(disciplines, \"dots\")",
+      "label": "Total discipline dots"
+     }
+    ]
+   }
+  ],
+  "rolls": [
+   {
+    "id": "brawlRoll",
+    "label": "Strength + Brawl",
+    "formula": "successes(d10, dicePool(strength, brawl, surge) - (impaired ? 2 : 0))",
+    "special": {
+     "count": "hunger",
+     "tag": "hunger",
+     "replace": true
+    },
+    "options": {
+     "critPairs": true
+    },
+    "outcomes": [
+     {
+      "when": "crit && specialTens > 0",
+      "label": "Messy critical ({successes} successes)",
+      "tone": "warn"
+     },
+     {
+      "when": "successes == 0 && specialOnes > 0",
+      "label": "Bestial failure",
+      "tone": "danger"
+     },
+     {
+      "when": "crit",
+      "label": "Critical success ({successes} successes)",
+      "tone": "ok"
+     },
+     {
+      "when": "successes > 0",
+      "label": "{successes} success{successes == 1 ? \"\" : \"es\"}",
+      "tone": "ok"
+     },
+     {
+      "label": "Failure",
+      "tone": "danger"
+     }
+    ],
+    "push": {
+     "label": "Willpower reroll (≤3 dice)",
+     "max": 3,
+     "excludeTag": "hunger"
+    }
+   },
+   {
+    "id": "enduranceRoll",
+    "label": "Stamina + Resolve",
+    "formula": "successes(d10, dicePool(stamina, resolve, surge) - (impaired ? 2 : 0))",
+    "special": {
+     "count": "hunger",
+     "tag": "hunger",
+     "replace": true
+    },
+    "options": {
+     "critPairs": true
+    },
+    "outcomes": [
+     {
+      "when": "crit && specialTens > 0",
+      "label": "Messy critical ({successes} successes)",
+      "tone": "warn"
+     },
+     {
+      "when": "successes == 0 && specialOnes > 0",
+      "label": "Bestial failure",
+      "tone": "danger"
+     },
+     {
+      "when": "crit",
+      "label": "Critical success ({successes} successes)",
+      "tone": "ok"
+     },
+     {
+      "when": "successes > 0",
+      "label": "{successes} success{successes == 1 ? \"\" : \"es\"}",
+      "tone": "ok"
+     },
+     {
+      "label": "Failure",
+      "tone": "danger"
+     }
+    ],
+    "push": {
+     "label": "Willpower reroll (≤3 dice)",
+     "max": 3,
+     "excludeTag": "hunger"
+    }
+   },
+   {
+    "id": "firearmsRoll",
+    "label": "Dexterity + Firearms",
+    "formula": "successes(d10, dicePool(dexterity, firearms, surge) - (impaired ? 2 : 0))",
+    "special": {
+     "count": "hunger",
+     "tag": "hunger",
+     "replace": true
+    },
+    "options": {
+     "critPairs": true
+    },
+    "outcomes": [
+     {
+      "when": "crit && specialTens > 0",
+      "label": "Messy critical ({successes} successes)",
+      "tone": "warn"
+     },
+     {
+      "when": "successes == 0 && specialOnes > 0",
+      "label": "Bestial failure",
+      "tone": "danger"
+     },
+     {
+      "when": "crit",
+      "label": "Critical success ({successes} successes)",
+      "tone": "ok"
+     },
+     {
+      "when": "successes > 0",
+      "label": "{successes} success{successes == 1 ? \"\" : \"es\"}",
+      "tone": "ok"
+     },
+     {
+      "label": "Failure",
+      "tone": "danger"
+     }
+    ],
+    "push": {
+     "label": "Willpower reroll (≤3 dice)",
+     "max": 3,
+     "excludeTag": "hunger"
+    }
+   },
+   {
+    "id": "persuasionRoll",
+    "label": "Charisma + Persuasion",
+    "formula": "successes(d10, dicePool(charisma, persuasion, surge))",
+    "special": {
+     "count": "hunger",
+     "tag": "hunger",
+     "replace": true
+    },
+    "options": {
+     "critPairs": true
+    },
+    "outcomes": [
+     {
+      "when": "crit && specialTens > 0",
+      "label": "Messy critical ({successes} successes)",
+      "tone": "warn"
+     },
+     {
+      "when": "successes == 0 && specialOnes > 0",
+      "label": "Bestial failure",
+      "tone": "danger"
+     },
+     {
+      "when": "crit",
+      "label": "Critical success ({successes} successes)",
+      "tone": "ok"
+     },
+     {
+      "when": "successes > 0",
+      "label": "{successes} success{successes == 1 ? \"\" : \"es\"}",
+      "tone": "ok"
+     },
+     {
+      "label": "Failure",
+      "tone": "danger"
+     }
+    ],
+    "push": {
+     "label": "Willpower reroll (≤3 dice)",
+     "max": 3,
+     "excludeTag": "hunger"
+    }
+   },
+   {
+    "id": "awarenessRoll",
+    "label": "Wits + Awareness",
+    "formula": "successes(d10, dicePool(wits, awareness, surge))",
+    "special": {
+     "count": "hunger",
+     "tag": "hunger",
+     "replace": true
+    },
+    "options": {
+     "critPairs": true
+    },
+    "outcomes": [
+     {
+      "when": "crit && specialTens > 0",
+      "label": "Messy critical ({successes} successes)",
+      "tone": "warn"
+     },
+     {
+      "when": "successes == 0 && specialOnes > 0",
+      "label": "Bestial failure",
+      "tone": "danger"
+     },
+     {
+      "when": "crit",
+      "label": "Critical success ({successes} successes)",
+      "tone": "ok"
+     },
+     {
+      "when": "successes > 0",
+      "label": "{successes} success{successes == 1 ? \"\" : \"es\"}",
+      "tone": "ok"
+     },
+     {
+      "label": "Failure",
+      "tone": "danger"
+     }
+    ],
+    "push": {
+     "label": "Willpower reroll (≤3 dice)",
+     "max": 3,
+     "excludeTag": "hunger"
+    }
+   },
+   {
+    "id": "rouse",
+    "label": "Rouse check",
+    "formula": "successes(d10, 1)",
+    "outcomes": [
+     {
+      "when": "successes > 0",
+      "label": "No Hunger gained",
+      "tone": "ok"
+     },
+     {
+      "label": "Hunger rises",
+      "tone": "danger"
+     }
+    ]
+   }
+  ],
+  "effects": [
+   {
+    "id": "bloodSurge",
+    "label": "Blood Surge",
+    "note": "Adds dice to the next roll — amount by Blood Potency (illustrative).",
+    "modifiers": [
+     {
+      "target": "surge",
+      "op": "add",
+      "value": "surgeDice"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   {
+    "id": "impairedRule",
+    "on": "change",
+    "when": "impaired",
+    "notify": "Health track is full — the character is Impaired (−2 dice to physical pools).",
+    "tone": "danger"
+   },
+   {
+    "id": "rouseFail",
+    "on": "roll",
+    "when": "rollId == \"rouse\" && successes == 0",
+    "set": {
+     "hunger": "min(hunger + 1, 5)"
+    },
+    "notify": "Rouse check failed: Hunger is now {min(hunger + 1, 5)}.",
+    "tone": "warn"
+   },
+   {
+    "id": "bestial",
+    "on": "roll",
+    "when": "successes == 0 && specialOnes > 0",
+    "notify": "Bestial failure — the Beast takes the wheel (a Hunger die showed 1).",
+    "tone": "danger"
+   },
+   {
+    "id": "messy",
+    "on": "roll",
+    "when": "crit && specialTens > 0",
+    "notify": "Messy critical — you win, but the Beast decides how.",
+    "tone": "warn"
+   }
+  ]
+ },
+ "character": {
+  "system": "vtm5",
+  "systemVersion": "1.2.0",
+  "values": {
+   "name": "Mara Voss",
+   "clan": "Toreador",
+   "bloodPotency": 1,
+   "concept": "Gallery owner with debts",
+   "strength": 2,
+   "charisma": 3,
+   "intelligence": 2,
+   "dexterity": 3,
+   "manipulation": 2,
+   "wits": 3,
+   "stamina": 2,
+   "composure": 3,
+   "resolve": 2,
+   "athletics": 1,
+   "animalKen": 0,
+   "academics": 1,
+   "brawl": 2,
+   "etiquette": 2,
+   "awareness": 2,
+   "craft": 0,
+   "insight": 2,
+   "finance": 1,
+   "drive": 1,
+   "intimidation": 1,
+   "investigation": 1,
+   "firearms": 1,
+   "leadership": 0,
+   "medicine": 0,
+   "larceny": 0,
+   "performance": 1,
+   "occult": 1,
+   "melee": 0,
+   "persuasion": 3,
+   "politics": 1,
+   "stealth": 2,
+   "streetwise": 2,
+   "science": 0,
+   "survival": 0,
+   "subterfuge": 2,
+   "technology": 1,
+   "health": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "willpower": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "hunger": 1,
+   "humanity": 7,
+   "surge": 0,
+   "disciplines": [
+    {
+     "name": "Auspex",
+     "dots": 2
+    },
+    {
+     "name": "Presence",
+     "dots": 1
+    }
+   ]
+  },
+  "effects": []
+ },
+ "log": [],
+ "plugins": []
+}
+</script>
+<script id="use-engine">
+
+/* =========================================================================
+   USE — Universal Sheet Engine (reference implementation for the bootcamp)
+   Pure, dependency-free JavaScript. Runs in browsers and in Node (no DOM
+   needed except for USE.ui). Layers:
+     formula  — tokenizer → Pratt parser → AST → evaluator (+ typed dice values)
+     dice     — seeded RNG + configurable resolution strategies + odds
+     systems  — normalize / validate / check / registry of system definitions
+     sheet    — reactive runtime: dependency graph, topo order, equality cutoff,
+                modifiers & effects, rules/triggers, rolls, events
+     ui       — widget registry + sheet generator (DOM)
+     plugins  — USE.use({ functions, resolvers, widgets, systems, setup })
+   No game names appear in the core: games are configuration.
+   ========================================================================= */
+(function (root) {
+'use strict';
+
+const USE = { version: '1.0.0' };
+
+/* ------------------------------------------------------------------ utils */
+const isObj = (v) => v !== null && typeof v === 'object' && !Array.isArray(v);
+const FORBIDDEN = new Set(['__proto__', 'constructor', 'prototype']);
+const has = (o, k) => Object.prototype.hasOwnProperty.call(o, k);
+function titleCase(s) {
+  return String(s)
+    .replace(/[_-]+/g, ' ')
+    .replace(/([a-z0-9])([A-Z])/g, '$1 $2')
+    .replace(/\s+/g, ' ').trim()
+    .replace(/\b\w/g, (c) => c.toUpperCase());
+}
+function slug(s) { return String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'custom'; }
+function clone(v) { return v === undefined ? v : JSON.parse(JSON.stringify(v)); }
+function deepEqual(a, b) {
+  if (a === b) return true;
+  if (typeof a === 'number' && typeof b === 'number') return Number.isNaN(a) && Number.isNaN(b);
+  if (!a || !b || typeof a !== 'object' || typeof b !== 'object') return false;
+  if (Array.isArray(a) !== Array.isArray(b)) return false;
+  const ka = Object.keys(a), kb = Object.keys(b);
+  if (ka.length !== kb.length) return false;
+  return ka.every((k) => deepEqual(a[k], b[k]));
+}
+function createEmitter() {
+  const map = new Map();
+  return {
+    on(type, fn) {
+      if (!map.has(type)) map.set(type, new Set());
+      map.get(type).add(fn);
+      return () => map.get(type).delete(fn);
+    },
+    emit(type, payload) {
+      const set = map.get(type);
+      if (!set) return;
+      [...set].forEach((fn) => {
+        try { fn(payload); } catch (e) { if (typeof console !== 'undefined') console.error('[USE] listener for "' + type + '" failed:', e); }
+      });
+    },
+  };
+}
+USE.util = { titleCase, slug, clone, deepEqual, createEmitter };
+
+/* ======================================================================
+   FORMULA ENGINE
+   ====================================================================== */
+class FormulaError extends Error {
+  constructor(message, pos, src) {
+    super(message);
+    this.name = 'FormulaError';
+    this.pos = pos == null ? -1 : pos;
+    this.src = src || '';
+  }
+  caret() {
+    if (this.pos < 0 || !this.src) return this.message;
+    return this.src + '\n' + ' '.repeat(this.pos) + '^ ' + this.message;
+  }
+}
+
+/* ---- typed values ---- */
+const V = {
+  isDice: (v) => isObj(v) && v.kind === 'dice',
+  isPool: (v) => isObj(v) && v.kind === 'pool',
+  isRoll: (v) => isObj(v) && v.kind === 'roll',
+  dice: (terms, bonus) => ({ kind: 'dice', terms: terms.filter((t) => t.count !== 0), bonus: bonus || 0 }),
+  pool: (groups) => ({ kind: 'pool', groups: groups.map((g) => ({ count: Math.max(0, Math.trunc(g.count)), sides: g.sides, tag: g.tag || null })) }),
+};
+function poolSize(p) { return p.groups.reduce((n, g) => n + g.count, 0); }
+function sidesOf(v) {
+  if (V.isDice(v)) return v.terms.length ? (v.terms[0].sides === 'F' ? 3 : v.terms[0].sides) : 0;
+  if (typeof v === 'string' && /^\d*d\d+$/i.test(v.trim())) return +v.trim().split(/d/i)[1];
+  return toNum(v);
+}
+function toNum(v, where) {
+  if (typeof v === 'number') return Number.isFinite(v) ? v : 0;
+  if (typeof v === 'boolean') return v ? 1 : 0;
+  if (v == null || v === '') return 0;
+  if (typeof v === 'string') { const n = Number(v.trim().replace(/−/g, '-')); if (Number.isFinite(n)) return n; throw new FormulaError('Expected a number but got text "' + v + '"' + (where ? ' in ' + where : '')); }
+  if (Array.isArray(v)) return v.length;
+  if (V.isPool(v)) return poolSize(v);
+  if (V.isDice(v)) { if (!v.terms.length) return v.bonus; throw new FormulaError('Dice "' + formatValue(v) + '" cannot be used as a plain number' + (where ? ' in ' + where : '') + ' — use sides(x) or roll it'); }
+  throw new FormulaError('Expected a number' + (where ? ' in ' + where : ''));
+}
+function truthy(v) {
+  if (Array.isArray(v)) return v.length > 0;
+  if (V.isPool(v)) return poolSize(v) > 0;
+  if (V.isDice(v)) return v.terms.length > 0 || v.bonus !== 0;
+  return !!v;
+}
+function asDice(v) {
+  if (V.isDice(v)) return v;
+  if (typeof v === 'number') return V.dice([], v);
+  if (typeof v === 'string') { const d = tryParseDiceString(v); if (d) return d; }
+  throw new FormulaError('Expected dice like d6 or 2d10');
+}
+function tryParseDiceString(s) {
+  const m = /^\s*(\d*)d(\d+|F|%)\s*([+-]\s*\d+)?\s*$/i.exec(s);
+  if (!m) return null;
+  const sides = m[2] === '%' ? 100 : /f/i.test(m[2]) ? 'F' : +m[2];
+  return V.dice([{ count: m[1] === '' ? 1 : +m[1], sides }], m[3] ? +m[3].replace(/\s/g, '') : 0);
+}
+function formatDice(d) {
+  const parts = d.terms.map((t) => (t.count === 1 ? '' : t.count) + 'd' + t.sides);
+  let s = parts.join('+');
+  if (d.bonus) s += (d.bonus > 0 ? (s ? '+' : '') : '') + d.bonus;
+  return s || '0';
+}
+function formatPool(p) {
+  if (!p.groups.length) return '0 dice';
+  return p.groups.map((g) => g.count + 'd' + g.sides + (g.tag ? ' (' + g.tag + ')' : '')).join(' + ');
+}
+function formatValue(v) {
+  if (v === undefined || v === null) return '—';
+  if (typeof v === 'number') return Number.isInteger(v) ? String(v) : String(Math.round(v * 100) / 100);
+  if (typeof v === 'boolean') return v ? 'Yes' : 'No';
+  if (V.isDice(v)) return formatDice(v);
+  if (V.isPool(v)) return formatPool(v);
+  if (V.isRoll(v)) return describeSpec(v);
+  if (Array.isArray(v)) return v.length + ' items';
+  return String(v);
+}
+
+/* arithmetic with dice-aware semantics */
+const OPS = {
+  '+'(a, b) {
+    if (typeof a === 'string' || typeof b === 'string') {
+      const na = typeof a === 'string' ? Number(a) : a, nb = typeof b === 'string' ? Number(b) : b;
+      if (typeof na === 'number' && typeof nb === 'number' && Number.isFinite(na) && Number.isFinite(nb)) return na + nb;
+      return formatValue(a) + formatValue(b);
+    }
+    if (V.isPool(a) || V.isPool(b)) {
+      if (V.isPool(a) && V.isPool(b)) return V.pool(a.groups.concat(b.groups));
+      const p = V.isPool(a) ? a : b, n = toNum(V.isPool(a) ? b : a);
+      return addToPool(p, n);
+    }
+    if (V.isDice(a) || V.isDice(b)) {
+      const da = asDice(a), db = asDice(b);
+      return V.dice(da.terms.concat(db.terms), da.bonus + db.bonus);
+    }
+    return toNum(a) + toNum(b);
+  },
+  '-'(a, b) {
+    if (V.isPool(a)) return addToPool(a, -toNum(b));
+    if (V.isDice(a) && !V.isDice(b)) return V.dice(a.terms, a.bonus - toNum(b));
+    if (V.isDice(b)) throw new FormulaError('Cannot subtract dice');
+    return toNum(a) - toNum(b);
+  },
+  '*'(a, b) {
+    const scale = (d, n) => V.dice(d.terms.map((t) => ({ count: t.count * n, sides: t.sides })), d.bonus * n);
+    if (V.isPool(a) || V.isPool(b)) {
+      if (V.isPool(a) && V.isPool(b)) throw new FormulaError('Cannot multiply two pools');
+      const p = V.isPool(a) ? a : b, n = toNum(V.isPool(a) ? b : a);
+      return V.pool(p.groups.map((g) => ({ count: g.count * n, sides: g.sides, tag: g.tag })));
+    }
+    if (V.isDice(a) && !V.isDice(b)) return scale(a, toNum(b));
+    if (V.isDice(b) && !V.isDice(a)) return scale(b, toNum(a));
+    if (V.isDice(a) && V.isDice(b)) throw new FormulaError('Cannot multiply dice by dice');
+    return toNum(a) * toNum(b);
+  },
+  '/'(a, b) {
+    const d = toNum(b);
+    if (d === 0) throw new FormulaError('Division by zero');
+    return toNum(a) / d;
+  },
+  '%'(a, b) {
+    const d = toNum(b);
+    if (d === 0) throw new FormulaError('Modulo by zero');
+    return toNum(a) % d;
+  },
+  '<': (a, b) => toNum(a) < toNum(b),
+  '<=': (a, b) => toNum(a) <= toNum(b),
+  '>': (a, b) => toNum(a) > toNum(b),
+  '>=': (a, b) => toNum(a) >= toNum(b),
+  '==': (a, b) => looseEq(a, b),
+  '!=': (a, b) => !looseEq(a, b),
+};
+function looseEq(a, b) {
+  if (typeof a === 'object' || typeof b === 'object') return formatValue(a) === formatValue(b);
+  if (typeof a === 'string' || typeof b === 'string') return String(a).toLowerCase() === String(b).toLowerCase();
+  return toNum(a) === toNum(b);
+}
+function addToPool(p, n) {
+  const groups = p.groups.map((g) => ({ ...g }));
+  if (!groups.length) groups.push({ count: 0, sides: 6, tag: null });
+  if (n >= 0) groups[0].count += n;
+  else {
+    let left = -n;
+    for (let i = groups.length - 1; i >= 0 && left > 0; i--) { const take = Math.min(groups[i].count, left); groups[i].count -= take; left -= take; }
+  }
+  return V.pool(groups);
+}
+
+/* ---- tokenizer ---- */
+const OPS2 = ['==', '!=', '<=', '>=', '&&', '||'];
+const OPS1 = '+-*/%<>!?:=';
+function tokenize(src) {
+  src = String(src == null ? '' : src);
+  const out = [];
+  let i = 0;
+  while (i < src.length) {
+    const c = src[i];
+    if (/\s/.test(c)) { i++; continue; }
+    const rest = src.slice(i);
+    let m;
+    if ((m = /^(\d*)d(\d+|F|%)(?![A-Za-z0-9_])/.exec(rest))) {
+      const count = m[1] === '' ? 1 : +m[1];
+      const sides = m[2] === '%' ? 100 : m[2] === 'F' ? 'F' : +m[2];
+      out.push({ type: 'dice', value: { count, sides }, pos: i, text: m[0] }); i += m[0].length; continue;
+    }
+    if ((m = /^(\d+(\.\d+)?|\.\d+)/.exec(rest))) { out.push({ type: 'num', value: +m[0], pos: i, text: m[0] }); i += m[0].length; continue; }
+    if ((m = /^[A-Za-z_$][A-Za-z0-9_$]*(\.[A-Za-z_$][A-Za-z0-9_$]*)*/.exec(rest))) {
+      const w = m[0];
+      if (w === 'and' || w === 'or' || w === 'not') out.push({ type: 'op', value: w === 'and' ? '&&' : w === 'or' ? '||' : '!', pos: i, text: w });
+      else out.push({ type: 'id', value: w, pos: i, text: w });
+      i += w.length; continue;
+    }
+    if (c === '"' || c === "'") {
+      let j = i + 1, s = '';
+      while (j < src.length && src[j] !== c) { if (src[j] === '\\' && j + 1 < src.length) { s += src[j + 1]; j += 2; } else s += src[j++]; }
+      if (j >= src.length) throw new FormulaError('Unterminated string', i, src);
+      out.push({ type: 'str', value: s, pos: i, text: src.slice(i, j + 1) }); i = j + 1; continue;
+    }
+    const two = src.slice(i, i + 2);
+    if (OPS2.includes(two)) { out.push({ type: 'op', value: two, pos: i, text: two }); i += 2; continue; }
+    const norm = { '−': '-', '×': '*', '÷': '/', '≤': '<=', '≥': '>=' }[c];
+    if (norm) { out.push({ type: 'op', value: norm, pos: i, text: c }); i++; continue; }
+    if (OPS1.includes(c)) { out.push({ type: 'op', value: c === '=' ? '==' : c, pos: i, text: c }); i++; continue; }
+    if ('(),'.includes(c)) { out.push({ type: 'punc', value: c, pos: i, text: c }); i++; continue; }
+    throw new FormulaError('Unexpected character "' + c + '"', i, src);
+  }
+  out.push({ type: 'eof', value: null, pos: src.length, text: '' });
+  return out;
+}
+
+/* ---- Pratt parser ---- */
+const BP = { '?': 1, '||': 2, '&&': 3, '==': 4, '!=': 4, '<': 5, '<=': 5, '>': 5, '>=': 5, '+': 6, '-': 6, '*': 7, '/': 7, '%': 7 };
+const MAX_DEPTH = 64;
+function parse(src) {
+  const toks = tokenize(src);
+  let k = 0, depth = 0;
+  const peek = () => toks[k];
+  const next = () => toks[k++];
+  const expect = (type, value, msg) => {
+    const t = next();
+    if (t.type !== type || (value !== undefined && t.value !== value)) throw new FormulaError(msg || 'Expected "' + value + '"', t.pos, src);
+    return t;
+  };
+  const lbp = (t) => (t.type === 'op' && BP[t.value]) || 0;
+  function expr(rbp) {
+    if (++depth > MAX_DEPTH) throw new FormulaError('Formula nested too deeply', peek().pos, src);
+    const t = next();
+    let left = nud(t);
+    while (rbp < lbp(peek())) left = led(next(), left);
+    depth--;
+    return left;
+  }
+  function nud(t) {
+    const start = t.pos;
+    if (t.type === 'num') return { type: 'Num', value: t.value, start, end: t.pos + t.text.length };
+    if (t.type === 'str') return { type: 'Str', value: t.value, start, end: t.pos + t.text.length };
+    if (t.type === 'dice') return { type: 'Dice', count: t.value.count, sides: t.value.sides, start, end: t.pos + t.text.length };
+    if (t.type === 'id') {
+      if (t.value === 'true' || t.value === 'false') return { type: 'Bool', value: t.value === 'true', start, end: t.pos + t.text.length };
+      if (peek().type === 'punc' && peek().value === '(') {
+        if (t.value.includes('.')) throw new FormulaError('Function names cannot contain "."', t.pos, src);
+        next();
+        const args = [];
+        if (!(peek().type === 'punc' && peek().value === ')')) {
+          for (;;) {
+            if (peek().type === 'punc' && peek().value === ',') throw new FormulaError('Missing argument', peek().pos, src);
+            args.push(expr(0));
+            if (peek().type === 'punc' && peek().value === ',') { next(); continue; }
+            break;
+          }
+        }
+        const close = expect('punc', ')', 'Expected ")" to close ' + t.value + '(');
+        return { type: 'Call', name: t.value, args, start, end: close.pos + 1 };
+      }
+      for (const seg of t.value.split('.')) if (FORBIDDEN.has(seg)) throw new FormulaError('"' + seg + '" is not allowed in formulas', t.pos, src);
+      return { type: 'Ref', name: t.value, start, end: t.pos + t.text.length };
+    }
+    if (t.type === 'punc' && t.value === '(') {
+      const e = expr(0);
+      const close = expect('punc', ')', 'Expected ")"');
+      return Object.assign({}, e, { start, end: close.pos + 1, paren: true });
+    }
+    if (t.type === 'op' && (t.value === '-' || t.value === '!' || t.value === '+')) {
+      const arg = expr(8);
+      if (t.value === '+') return arg;
+      return { type: 'Unary', op: t.value, arg, start, end: arg.end };
+    }
+    if (t.type === 'eof') throw new FormulaError(src.trim() ? 'Unexpected end of formula' : 'Empty formula', t.pos, src);
+    throw new FormulaError('Unexpected "' + t.text + '"', t.pos, src);
+  }
+  function led(t, left) {
+    if (t.value === '?') {
+      const then = expr(0);
+      expect('op', ':', 'Expected ":" in a ? b : c');
+      const els = expr(0);
+      return { type: 'Cond', test: left, then, else: els, start: left.start, end: els.end };
+    }
+    const right = expr(BP[t.value]);
+    return { type: 'Binary', op: t.value, left, right, start: left.start, end: right.end, opPos: t.pos };
+  }
+  const ast = expr(0);
+  const t = peek();
+  if (t.type !== 'eof') throw new FormulaError('Unexpected "' + t.text + '" — missing operator?', t.pos, src);
+  return ast;
+}
+
+/* ---- function registry ---- */
+const FUNCS = new Map();
+function registerFunction(name, fn, meta) {
+  if (FORBIDDEN.has(name)) throw new Error('Invalid function name');
+  FUNCS.set(name, Object.assign({ fn, doc: '', args: [0, Infinity], lazy: false }, meta || {}));
+}
+const num1 = (f) => (a) => f(toNum(a[0]));
+registerFunction('min', (a) => Math.min(...a.map((x) => toNum(x))), { args: [1, Infinity], doc: 'Smallest of the arguments.' });
+registerFunction('max', (a) => Math.max(...a.map((x) => toNum(x))), { args: [1, Infinity], doc: 'Largest of the arguments.' });
+registerFunction('floor', num1(Math.floor), { args: [1, 1], doc: 'Round down.' });
+registerFunction('ceil', num1(Math.ceil), { args: [1, 1], doc: 'Round up.' });
+registerFunction('round', num1(Math.round), { args: [1, 1], doc: 'Round to nearest.' });
+registerFunction('abs', num1(Math.abs), { args: [1, 1], doc: 'Absolute value.' });
+registerFunction('clamp', (a) => Math.min(toNum(a[2]), Math.max(toNum(a[1]), toNum(a[0]))), { args: [3, 3], doc: 'clamp(x, lo, hi).' });
+registerFunction('sum', (a) => a.reduce((s, x) => OPS['+'](s, x), 0), { args: [0, Infinity], doc: 'Adds all arguments (dice- and pool-aware).' });
+registerFunction('if', null, { args: [2, 3], lazy: true, doc: 'if(test, then, else) — only the chosen branch is evaluated.' });
+registerFunction('half', num1((x) => Math.floor(x / 2)), { args: [1, 1], doc: 'floor(x / 2) — e.g. hard success threshold.' });
+registerFunction('fifth', num1((x) => Math.floor(x / 5)), { args: [1, 1], doc: 'floor(x / 5) — e.g. extreme success threshold.' });
+registerFunction('tens', num1((x) => Math.floor(x / 10)), { args: [1, 1], doc: 'Tens digit — e.g. characteristic bonus.' });
+registerFunction('band', (a) => {
+  const x = toNum(a[0]);
+  let i = 1;
+  for (; i + 1 < a.length; i += 2) if (x <= toNum(a[i])) return a[i + 1];
+  return i < a.length ? a[i] : null;
+}, { args: [2, Infinity], doc: 'band(x, max1, v1, max2, v2, …, default): first v whose max ≥ x — threshold tables.' });
+registerFunction('sides', (a) => sidesOf(a[0]), { args: [1, 1], doc: 'Number of faces of a die value: sides(d8) = 8.' });
+registerFunction('count', (a) => (Array.isArray(a[0]) ? a[0].length : truthy(a[0]) ? 1 : 0), { args: [1, 1], doc: 'Number of entries in a list.' });
+registerFunction('sumOf', (a) => (Array.isArray(a[0]) ? a[0].reduce((s, it) => s + (isObj(it) ? toNum(it[String(a[1])]) : 0), 0) : 0), { args: [2, 2], doc: 'sumOf(list, "field"): total of one column of a list.' });
+registerFunction('has', (a) => Array.isArray(a[0]) && a[0].some((it) => isObj(it) && String(it.name || '').toLowerCase() === String(a[1]).toLowerCase()), { args: [2, 2], doc: 'has(list, "name"): true if an entry has that name.' });
+registerFunction('filled', (a) => (Array.isArray(a[0]) ? a[0].filter((x) => toNum(x) > 0).length : toNum(a[0])), { args: [1, 1], doc: 'Boxes marked in a track (any state).' });
+registerFunction('marked', (a) => (Array.isArray(a[0]) ? a[0].filter((x) => toNum(x) === toNum(a[1])).length : 0), { args: [2, 2], doc: 'marked(track, state): boxes in exactly that state (1 = first state, 2 = second…).' });
+registerFunction('size', (a) => (Array.isArray(a[0]) ? a[0].length : 0), { args: [1, 1], doc: 'Number of boxes in a track / entries in a list.' });
+registerFunction('dicePool', (a, ctx) => {
+  const sides = (ctx && ctx.system && ctx.system.dice && ctx.system.dice.die) || 10;
+  const n = a.reduce((s, x) => s + (V.isPool(x) ? poolSize(x) : toNum(x)), 0);
+  return V.pool([{ count: Math.max(0, n), sides }]);
+}, { args: [0, Infinity], doc: 'dicePool(a, b, …): a pool of a+b+… dice of the system\'s pool die (system.dice.die).' });
+registerFunction('pool', (a) => V.pool([{ count: Math.max(0, toNum(a[0])), sides: a.length > 1 ? sidesOf(a[1]) : 6, tag: a[2] != null ? String(a[2]) : null }]), { args: [1, 3], doc: 'pool(count, die, tag?): an explicit pool, e.g. pool(3, d6, "gear").' });
+registerFunction('stepPool', (a) => V.pool(a.map((d) => (V.isDice(d) ? d.terms.map((t) => ({ count: t.count, sides: t.sides })) : [{ count: 1, sides: sidesOf(d) }])).flat()), { args: [1, Infinity], doc: 'stepPool(d8, d10, …): a mixed pool of rated dice (step-dice systems).' });
+registerFunction('dice', (a) => V.dice([{ count: toNum(a[0]), sides: sidesOf(a[1]) }], 0), { args: [2, 2], doc: 'dice(count, die): e.g. dice(2, d6) = 2d6.' });
+registerFunction('successes', (a, ctx) => {
+  const sys = (ctx && ctx.system && ctx.system.dice) || {};
+  const sides = sidesOf(a[0]) || sys.die || 10;
+  const src = a[1];
+  const p = V.isPool(src) ? V.pool(src.groups.map((g) => ({ count: g.count, sides, tag: g.tag }))) : V.pool([{ count: Math.max(0, toNum(src)), sides }]);
+  const opts = {};
+  if (a.length > 2) opts.successOn = toNum(a[2]);
+  return { kind: 'roll', resolver: 'pool', pool: p, options: opts };
+}, { args: [2, 3], doc: 'successes(die, pool, threshold?): roll the pool with that die and count successes (threshold defaults to system.dice.successOn).' });
+registerFunction('highest', (a) => ({ kind: 'roll', resolver: 'highest', pool: V.isPool(a[0]) ? a[0] : V.pool([{ count: toNum(a[0]), sides: 6 }]), options: {} }), { args: [1, 1], doc: 'highest(pool): roll and keep the highest die.' });
+registerFunction('percentile', (a) => ({ kind: 'roll', resolver: 'percentile', target: toNum(a[0]), options: a.length > 1 ? { bonusDice: toNum(a[1]) } : {} }), { args: [1, 2], doc: 'percentile(target, bonusDice?): d100 roll-under; bonusDice > 0 bonus, < 0 penalty.' });
+registerFunction('rollSum', (a) => ({ kind: 'roll', resolver: 'sum', dice: asDice(a[0]), target: a.length > 1 ? toNum(a[1]) : null, options: {} }), { args: [1, 2], doc: 'rollSum(dice, target?): roll and add, compare to a target.' });
+registerFunction('keep', (a) => ({ kind: 'roll', resolver: 'keep', dice: a.length > 1 && a[1] != null ? [asDice(a[0]), V.dice(asDice(a[1]).terms, asDice(a[0]).bonus)] : [asDice(a[0])], target: a.length > 2 ? toNum(a[2]) : 4, options: {} }), { args: [1, 3], doc: 'keep(traitDie, wildDie?, target?): roll both (exploding), keep the best.' });
+
+/* ---- evaluator ---- */
+function evaluateNode(node, env, tr) {
+  if (++env.steps > env.maxSteps) throw new FormulaError('Formula too complex (step budget exceeded)', node.start, env.src);
+  let v, kids = tr ? [] : null;
+  const ev = (n) => evaluateNode(n, env, kids);
+  switch (node.type) {
+    case 'Num': case 'Str': case 'Bool': v = node.value; break;
+    case 'Dice': v = V.dice([{ count: node.count, sides: node.sides }], 0); break;
+    case 'Ref': {
+      v = env.lookup(node.name);
+      if (v === undefined) {
+        const e = new FormulaError('Unknown reference "' + node.name + '"' + (env.suggest ? env.suggest(node.name) : ''), node.start, env.src);
+        e.ref = node.name;
+        throw e;
+      }
+      break;
+    }
+    case 'Unary': {
+      const a = ev(node.arg);
+      v = node.op === '!' ? !truthy(a) : V.isDice(a) ? V.dice(a.terms, -a.bonus) : -toNum(a);
+      break;
+    }
+    case 'Binary': {
+      if (node.op === '&&') { v = truthy(ev(node.left)) && truthy(ev(node.right)); break; }
+      if (node.op === '||') { v = truthy(ev(node.left)) || truthy(ev(node.right)); break; }
+      const a = ev(node.left), b = ev(node.right);
+      try { v = OPS[node.op](a, b); } catch (e) { if (e instanceof FormulaError && e.pos < 0) { e.pos = node.opPos; e.src = env.src; } throw e; }
+      if (typeof v === 'number' && !Number.isFinite(v)) throw new FormulaError('Result is not a finite number', node.opPos, env.src);
+      break;
+    }
+    case 'Cond': v = truthy(ev(node.test)) ? ev(node.then) : ev(node.else); break;
+    case 'Call': {
+      const f = FUNCS.get(node.name);
+      if (!f) throw new FormulaError('Unknown function "' + node.name + '()"' + suggestFrom(node.name, [...FUNCS.keys()]), node.start, env.src);
+      if (node.args.length < f.args[0] || node.args.length > f.args[1]) {
+        const want = f.args[0] === f.args[1] ? f.args[0] : f.args[1] === Infinity ? f.args[0] + '+' : f.args[0] + '–' + f.args[1];
+        throw new FormulaError(node.name + '() expects ' + want + ' argument(s), got ' + node.args.length, node.start, env.src);
+      }
+      if (node.name === 'if') { v = truthy(ev(node.args[0])) ? ev(node.args[1]) : node.args.length > 2 ? ev(node.args[2]) : 0; break; }
+      const args = node.args.map(ev);
+      try { v = f.fn(args, env.ctx); } catch (e) { if (e instanceof FormulaError) { if (e.pos < 0) { e.pos = node.start; e.src = env.src; } throw e; } throw new FormulaError(node.name + '(): ' + e.message, node.start, env.src); }
+      break;
+    }
+    default: throw new FormulaError('Unknown node ' + node.type, node.start, env.src);
+  }
+  if (tr) tr.push({ text: env.src.slice(node.start, node.end), type: node.type, value: v, children: kids });
+  return v;
+}
+function levenshtein(a, b) {
+  const d = Array.from({ length: a.length + 1 }, (_, i) => [i].concat(Array(b.length).fill(0)));
+  for (let j = 1; j <= b.length; j++) d[0][j] = j;
+  for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++)
+    d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1].toLowerCase() === b[j - 1].toLowerCase() ? 0 : 1));
+  return d[a.length][b.length];
+}
+function suggestFrom(name, candidates) {
+  let best = null, bd = Infinity;
+  candidates.forEach((c) => { const x = levenshtein(name, c); if (x < bd) { bd = x; best = c; } });
+  return best && bd <= Math.max(1, Math.floor(name.length / 3)) ? ' — did you mean "' + best + '"?' : '';
+}
+function collectDeps(ast) {
+  const out = new Set();
+  (function walk(n) {
+    if (!n) return;
+    if (n.type === 'Ref') out.add(n.name.split('.')[0]);
+    else if (n.type === 'Unary') walk(n.arg);
+    else if (n.type === 'Binary') { walk(n.left); walk(n.right); }
+    else if (n.type === 'Cond') { walk(n.test); walk(n.then); walk(n.else); }
+    else if (n.type === 'Call') n.args.forEach(walk);
+  })(ast);
+  return [...out];
+}
+function makeLookup(scope) {
+  if (typeof scope === 'function') return scope;
+  const obj = scope || {};
+  return (name) => {
+    const segs = name.split('.');
+    let cur = obj;
+    for (const s of segs) {
+      if (cur == null || FORBIDDEN.has(s) || typeof cur !== 'object' || !has(cur, s)) return undefined;
+      cur = cur[s];
+    }
+    return cur;
+  };
+}
+const CACHE = new Map();
+function compile(src) {
+  src = String(src);
+  if (CACHE.has(src)) return CACHE.get(src);
+  const ast = parse(src);
+  const compiled = {
+    src, ast, deps: collectDeps(ast),
+    evaluate(scope, ctx, opts) {
+      const env = { lookup: makeLookup(scope), ctx: ctx || {}, src, steps: 0, maxSteps: 5000, suggest: opts && opts.suggest };
+      return evaluateNode(ast, env, null);
+    },
+    trace(scope, ctx) {
+      const env = { lookup: makeLookup(scope), ctx: ctx || {}, src, steps: 0, maxSteps: 5000 };
+      const tr = [];
+      const value = evaluateNode(ast, env, tr);
+      return { value, tree: tr[0] };
+    },
+  };
+  if (CACHE.size > 2000) CACHE.clear();
+  CACHE.set(src, compiled);
+  return compiled;
+}
+function evaluate(src, scope, ctx) { return compile(src).evaluate(scope, ctx); }
+function printAst(n) {
+  switch (n.type) {
+    case 'Num': return String(n.value);
+    case 'Str': return JSON.stringify(n.value);
+    case 'Bool': return String(n.value);
+    case 'Dice': return (n.count === 1 ? '' : n.count) + 'd' + n.sides;
+    case 'Ref': return n.name;
+    case 'Unary': return n.op + printAst(n.arg);
+    case 'Binary': return '(' + printAst(n.left) + ' ' + n.op + ' ' + printAst(n.right) + ')';
+    case 'Cond': return '(' + printAst(n.test) + ' ? ' + printAst(n.then) + ' : ' + printAst(n.else) + ')';
+    case 'Call': return n.name + '(' + n.args.map(printAst).join(', ') + ')';
+    default: return '?';
+  }
+}
+
+USE.formula = {
+  tokenize, parse, compile, evaluate, registerFunction, printAst, FormulaError,
+  functions: FUNCS, format: formatValue, values: V, toNumber: toNum, truthy, suggest: suggestFrom,
+};
+
+/* ======================================================================
+   DICE & RESOLUTION
+   ====================================================================== */
+function createRng(seed) {
+  let a = (seed == null ? Math.floor(Math.random() * 4294967296) : Math.floor(seed)) >>> 0;
+  const rng = function () {
+    a = (a + 0x6D2B79F5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+  rng.seed = a;
+  return rng;
+}
+function rollDie(sides, rng) {
+  if (sides === 'F') return Math.floor(rng() * 3) - 1;
+  return 1 + Math.floor(rng() * sides);
+}
+const MAX_EXPLODE = 30;
+const RESOLVERS = new Map();
+function registerResolver(name, impl) { RESOLVERS.set(name, impl); }
+
+function expandPool(spec) {
+  const dice = [];
+  const pool = spec.pool || V.pool([]);
+  pool.groups.forEach((g) => { for (let i = 0; i < g.count; i++) dice.push({ sides: g.sides, tag: g.tag || null }); });
+  const sp = spec.special;
+  if (sp && sp.count > 0) {
+    const k = Math.floor(sp.count);
+    if (sp.replace) {
+      const n = Math.min(k, dice.length);
+      for (let i = dice.length - n; i < dice.length; i++) dice[i].tag = sp.tag || 'special';
+    } else {
+      const sides = sp.sides || (dice[0] && dice[0].sides) || (pool.groups[0] && pool.groups[0].sides) || 6;
+      for (let i = 0; i < k; i++) dice.push({ sides, tag: sp.tag || 'special' });
+    }
+  }
+  return dice;
+}
+function scorePool(dice, o) {
+  const successOn = o.successOn == null ? 6 : o.successOn;
+  let succ = 0, ones = 0, maxFaces = 0, sixes = 0, sOnes = 0, sMax = 0, sSucc = 0;
+  dice.forEach((d) => {
+    if (d.dropped) return;
+    const s = (d.value >= successOn ? 1 : 0) + (o.doubleOn && d.value >= o.doubleOn ? 1 : 0);
+    d.success = s;
+    succ += s;
+    if (d.value === 1) ones++;
+    if (d.value === d.sides) maxFaces++;
+    if (d.value === 6) sixes++;
+    if (d.tag && d.tag === o.specialTag) { if (d.value === 1) sOnes++; if (d.value === d.sides) sMax++; sSucc += s; }
+  });
+  const raw = succ;
+  let crit = false, pairs = 0;
+  if (o.critPairs) { pairs = Math.floor(maxFaces / 2); succ += pairs * 2; crit = pairs > 0; }
+  if (o.onesCancel) succ = Math.max(0, succ - ones);
+  if (o.cap != null && o.cap >= 0) succ = Math.min(succ, o.cap);
+  const count = dice.filter((d) => !d.dropped && !d.exploded).length;
+  const glitch = !!o.glitch && count > 0 && ones > count / 2;
+  return {
+    successes: succ, raw, ones, tens: maxFaces, maxFaces, sixes, crit, critPairs: pairs, count,
+    glitch, criticalGlitch: glitch && succ === 0, botch: raw === 0 && ones > 0,
+    specialOnes: sOnes, specialTens: sMax, specialMax: sMax, specialSuccesses: sSucc,
+  };
+}
+registerResolver('pool', {
+  describe: (s) => formatPool(s.pool) + (s.special && s.special.count > 0 ? ' with ' + s.special.count + ' ' + (s.special.tag || 'special') + (s.special.replace ? '' : ' extra') + ' dice' : '') + ', successes on ' + (s.options.successOn == null ? 6 : s.options.successOn) + '+',
+  roll(spec, rng) {
+    const o = Object.assign({ specialTag: spec.special && spec.special.tag || 'special' }, spec.options);
+    const dice = expandPool(spec).map((d) => ({ sides: d.sides, tag: d.tag, value: rollDie(d.sides, rng) }));
+    if (o.explodeOn) {
+      let guard = 0;
+      for (let i = 0; i < dice.length && guard < MAX_EXPLODE; i++) {
+        if (dice[i].value >= o.explodeOn) { dice.push({ sides: dice[i].sides, tag: dice[i].tag, value: rollDie(dice[i].sides, rng), exploded: true }); guard++; }
+      }
+    }
+    const sc = scorePool(dice, o);
+    return { dice, value: sc.successes, total: sc.successes, successes: sc.successes, scope: sc };
+  },
+});
+function rollDiceExpr(d, rng, o) {
+  const dice = [];
+  d.terms.forEach((t) => {
+    const n = Math.abs(t.count), sign = t.count < 0 ? -1 : 1;
+    for (let i = 0; i < n; i++) {
+      let v = rollDie(t.sides, rng);
+      dice.push({ sides: t.sides, value: v, sign });
+      if (o.explodeOn && t.sides !== 'F') {
+        let g = 0;
+        while (v >= o.explodeOn && g++ < MAX_EXPLODE) { v = rollDie(t.sides, rng); dice.push({ sides: t.sides, value: v, sign, exploded: true }); }
+      }
+    }
+  });
+  return dice;
+}
+registerResolver('sum', {
+  describe: (s) => formatDice(s.dice) + (s.target != null ? ' vs ' + s.target : ''),
+  roll(spec, rng) {
+    const o = spec.options || {};
+    const dice = rollDiceExpr(spec.dice, rng, o);
+    const natural = dice.length ? dice[0].value : 0;
+    if (dice.length && o.rerollAdd != null && natural === o.rerollAdd) dice.push({ sides: dice[0].sides, value: rollDie(dice[0].sides, rng), sign: 1, exploded: true });
+    else if (dice.length && o.rerollSubtract != null && natural === o.rerollSubtract) dice.push({ sides: dice[0].sides, value: rollDie(dice[0].sides, rng), sign: -1, exploded: true });
+    const total = dice.reduce((s, d) => s + d.sign * d.value, 0) + (spec.dice.bonus || 0);
+    const target = spec.target == null ? null : spec.target;
+    const maxSide = dice.length && dice[0].sides !== 'F' ? dice[0].sides : null;
+    return {
+      dice, value: total, total,
+      scope: { total, natural, target: target == null ? 0 : target, margin: target == null ? total : total - target, success: target == null ? true : total >= target, crit: maxSide != null && natural === maxSide, fumble: dice.length > 0 && natural === 1 },
+    };
+  },
+});
+registerResolver('highest', {
+  describe: (s) => poolSize(s.pool) + 'd6, keep highest',
+  roll(spec, rng) {
+    const n = poolSize(spec.pool);
+    const sides = (spec.pool.groups[0] && spec.pool.groups[0].sides) || 6;
+    const zero = n <= 0;
+    const dice = Array.from({ length: zero ? 2 : n }, () => ({ sides, value: rollDie(sides, rng) }));
+    const vals = dice.map((d) => d.value);
+    const highest = zero ? Math.min(...vals) : Math.max(...vals);
+    let marked = false;
+    dice.forEach((d) => { if (!marked && d.value === highest) { d.kept = true; marked = true; } else d.dropped = true; });
+    const sixes = zero ? 0 : vals.filter((v) => v === sides).length;
+    return { dice, value: highest, total: highest, scope: { highest, sixes, crit: !zero && sixes >= 2, count: n, zero } };
+  },
+});
+registerResolver('percentile', {
+  describe: (s) => 'd100 ≤ ' + s.target,
+  roll(spec, rng) {
+    const o = spec.options || {};
+    const units = Math.floor(rng() * 10);
+    const extra = Math.trunc(o.bonusDice || 0);
+    const tensList = Array.from({ length: 1 + Math.abs(extra) }, () => Math.floor(rng() * 10));
+    const val = (t) => (t === 0 && units === 0 ? 100 : t * 10 + units);
+    const candidates = tensList.map(val);
+    const roll = extra > 0 ? Math.min(...candidates) : extra < 0 ? Math.max(...candidates) : candidates[0];
+    const dice = [{ sides: 100, value: roll }].concat(candidates.length > 1 ? candidates.map((c) => ({ sides: 10, value: c, dropped: c !== roll, tensOnly: true })) : []);
+    const target = spec.target;
+    const half = Math.floor(target / 2), fifth = Math.floor(target / 5);
+    const fumbleOn = o.fumbleOn == null ? 100 : o.fumbleOn;
+    const lowFrom = o.lowTargetFumbleFrom, lowBelow = o.lowTargetBelow;
+    const fumble = roll >= fumbleOn || (lowFrom != null && lowBelow != null && target < lowBelow && roll >= lowFrom);
+    const critOn = o.criticalOn == null ? 1 : o.criticalOn;
+    return {
+      dice, value: roll, total: roll,
+      scope: {
+        roll, target, half, fifth, success: roll <= target, hard: roll <= half, extreme: roll <= fifth,
+        critical: roll <= critOn, fumble, sl: Math.floor(target / 10) - Math.floor(roll / 10), margin: target - roll,
+        doubles: roll < 100 && roll % 11 === 0,
+      },
+    };
+  },
+});
+registerResolver('keep', {
+  describe: (s) => s.dice.map(formatDice).join(' & ') + ', keep best, TN ' + s.target,
+  roll(spec, rng) {
+    const o = spec.options || {};
+    const explode = o.explode !== false;
+    const groups = spec.dice.map((d, gi) => {
+      const t = d.terms[0] || { count: 1, sides: 6 };
+      const faces = [];
+      let v = rollDie(t.sides, rng), g = 0;
+      faces.push({ sides: t.sides, value: v, tag: gi === 1 ? 'wild' : null });
+      while (explode && v === t.sides && g++ < MAX_EXPLODE) { v = rollDie(t.sides, rng); faces.push({ sides: t.sides, value: v, exploded: true, tag: gi === 1 ? 'wild' : null }); }
+      return { faces, total: faces.reduce((s, f) => s + f.value, 0) + (d.bonus || 0), natural: faces[0].value };
+    });
+    const best = groups.reduce((b, g) => (g.total > b.total ? g : b), groups[0]);
+    groups.forEach((g) => { if (g !== best) g.faces.forEach((f) => (f.dropped = true)); });
+    const total = best.total;
+    const target = spec.target == null ? 4 : spec.target;
+    const every = o.raiseEvery || 4;
+    const success = total >= target;
+    return {
+      dice: groups.flatMap((g) => g.faces), value: total, total,
+      scope: { total, target, success, raises: success ? Math.floor((total - target) / every) : 0, margin: total - target, critFail: groups.length > 1 && groups.every((g) => g.natural === 1) },
+    };
+  },
+});
+
+function describeSpec(spec) {
+  const r = RESOLVERS.get(spec.resolver);
+  return r && r.describe ? r.describe(spec) : spec.resolver;
+}
+function fillTemplate(text, lookup) {
+  return String(text).replace(/\{([^{}]+)\}/g, (m, expr) => {
+    try { return formatValue(compile(expr).evaluate(lookup)); } catch (e) { return m; }
+  });
+}
+function classify(spec, base, fallback) {
+  const scope = Object.assign({ pushed: false }, base.scope, { value: base.value, rollId: spec.id || '' });
+  const lookup = (name) => (has(scope, name) ? scope[name] : fallback ? fallback(name) : undefined);
+  let outcome = null;
+  for (const o of spec.outcomes || []) {
+    let ok = true;
+    if (o.when) { try { ok = truthy(compile(o.when).evaluate(lookup, spec.ctx)); } catch (e) { ok = false; } }
+    if (ok) { outcome = { label: fillTemplate(o.label || '', lookup), tone: o.tone || 'neutral', key: outcomeKey(o.label || '') }; break; }
+  }
+  if (!outcome) { outcome = defaultOutcome(spec, scope); if (!outcome.key) outcome.key = outcome.label; }
+  return { scope, outcome, lookup };
+}
+/* stable grouping key for odds: an outcome template with its {expressions} (and brackets holding them) removed */
+function outcomeKey(tpl) {
+  if (!/\{[^{}]+\}/.test(tpl)) return tpl;
+  const k = tpl.replace(/\s*[(\[][^()\[\]]*\{[^{}]+\}[^()\[\]]*[)\]]/g, '').replace(/([A-Za-z])\{[^{}]+\}/g, '$1').replace(/\{[^{}]+\}/g, 'N').replace(/\s+/g, ' ').trim();
+  return k || tpl;
+}
+function defaultOutcome(spec, s) {
+  switch (spec.resolver) {
+    case 'pool': return s.criticalGlitch ? { label: 'Critical glitch', tone: 'danger' } : s.glitch ? { label: s.successes + ' success(es) — glitch', tone: 'warn' } : { label: s.successes + (s.successes === 1 ? ' success' : ' successes'), tone: s.successes > 0 ? 'ok' : 'danger' };
+    case 'sum': return spec.target != null ? { label: (s.success ? 'Success' : 'Failure') + ' (' + (s.margin >= 0 ? '+' : '') + s.margin + ')', tone: s.success ? 'ok' : 'danger', key: s.success ? 'Success' : 'Failure' } : { label: 'Total ' + s.total, tone: 'neutral' };
+    case 'highest': return s.crit ? { label: 'Critical', tone: 'ok' } : s.highest >= 6 ? { label: 'Full success', tone: 'ok' } : s.highest >= 4 ? { label: 'Partial success', tone: 'warn' } : { label: 'Bad outcome', tone: 'danger' };
+    case 'percentile': return s.fumble ? { label: 'Fumble', tone: 'danger' } : s.critical ? { label: 'Critical', tone: 'ok' } : s.extreme ? { label: 'Extreme success', tone: 'ok' } : s.hard ? { label: 'Hard success', tone: 'ok' } : s.success ? { label: 'Success', tone: 'ok' } : { label: 'Failure', tone: 'danger' };
+    case 'keep': return s.critFail ? { label: 'Critical failure', tone: 'danger' } : s.success ? { label: 'Success' + (s.raises ? ' + ' + s.raises + ' raise' + (s.raises > 1 ? 's' : '') : ''), tone: 'ok' } : { label: 'Failure', tone: 'danger' };
+    default: return { label: String(s.value), tone: 'neutral' };
+  }
+}
+function diceText(dice) {
+  return dice.map((d) => {
+    let t = d.sides === 'F' ? (d.value > 0 ? '+' : d.value < 0 ? '−' : '0') : String(d.value);
+    if (d.sign === -1) t = '−' + t;
+    if (d.tag) t += '·' + d.tag[0].toUpperCase();
+    if (d.exploded) t += '!';
+    if (d.dropped) t = '(' + t + ')';
+    return t;
+  }).join(' ');
+}
+function roll(spec, rng, fallback) {
+  const r = RESOLVERS.get(spec.resolver);
+  if (!r) throw new Error('Unknown resolver "' + spec.resolver + '"');
+  rng = rng || createRng();
+  const base = r.roll(spec, rng);
+  const { scope, outcome } = classify(spec, base, fallback);
+  return {
+    spec, dice: base.dice, value: base.value, total: base.total, successes: base.successes,
+    scope, outcome, text: describeSpec(spec) + ' → [' + diceText(base.dice) + '] → ' + outcome.label, at: Date.now(),
+  };
+}
+function odds(spec, opts) {
+  const samples = (opts && opts.samples) || 20000;
+  const rng = createRng((opts && opts.seed) || 12345);
+  const fallback = opts && opts.fallback;
+  const byLabel = new Map(), byValue = new Map(), tones = new Map();
+  let sum = 0;
+  const r = RESOLVERS.get(spec.resolver);
+  for (let i = 0; i < samples; i++) {
+    const base = r.roll(spec, rng);
+    const { outcome } = classify(spec, base, fallback);
+    const k = outcome.key || outcome.label;
+    byLabel.set(k, (byLabel.get(k) || 0) + 1);
+    tones.set(k, outcome.tone);
+    byValue.set(base.value, (byValue.get(base.value) || 0) + 1);
+    sum += base.value;
+  }
+  return {
+    samples,
+    outcomes: [...byLabel].map(([label, n]) => ({ label, p: n / samples, tone: tones.get(label) })).sort((a, b) => b.p - a.p),
+    mean: sum / samples,
+    distribution: [...byValue].map(([value, n]) => ({ value, p: n / samples })).sort((a, b) => a.value - b.value),
+  };
+}
+/* reroll ("push"): reroll dice that are not successes (or all), optional extra special dice / flat bonus */
+function reroll(result, push, rng) {
+  rng = rng || createRng();
+  const spec = Object.assign({}, result.spec);
+  const p = push || {};
+  const o = spec.options || {};
+  if (spec.resolver === 'sum' && p.addBonus) {
+    spec.dice = V.dice(spec.dice.terms, (spec.dice.bonus || 0) + p.addBonus);
+    const base = { dice: result.dice, value: result.total + p.addBonus, total: result.total + p.addBonus, scope: Object.assign({}, result.scope, { total: result.total + p.addBonus, margin: result.scope.margin + p.addBonus, success: spec.target == null ? true : result.total + p.addBonus >= spec.target }) };
+    return finish(spec, base, result, p);
+  }
+  if (p.all || spec.resolver !== 'pool') {
+    const r = RESOLVERS.get(spec.resolver).roll(spec, rng);
+    return finish(spec, r, result, p);
+  }
+  const dice = result.dice.filter((d) => !d.exploded).map((d) => ({ ...d }));
+  let left = p.max > 0 ? p.max : Infinity;
+  const succOn = o.successOn == null ? 6 : o.successOn;
+  dice.forEach((d) => {
+    if (left <= 0) return;
+    if (d.value >= succOn) return;
+    if (p.excludeTag && d.tag === p.excludeTag) return;
+    d.value = rollDie(d.sides, rng); d.rerolled = true; left--;
+  });
+  for (let i = 0; i < (p.addSpecial || 0); i++) {
+    const sides = (dice[0] && dice[0].sides) || 6;
+    dice.push({ sides, tag: (spec.special && spec.special.tag) || 'special', value: rollDie(sides, rng), added: true });
+  }
+  const sc = scorePool(dice, Object.assign({ specialTag: spec.special && spec.special.tag || 'special' }, o));
+  return finish(spec, { dice, value: sc.successes, total: sc.successes, successes: sc.successes, scope: sc }, result, p);
+}
+function finish(spec, base, prev, p) {
+  const { scope, outcome } = classify(spec, base, prev.fallback);
+  scope.pushed = true;
+  return {
+    spec, dice: base.dice, value: base.value, total: base.total, successes: base.successes, scope, outcome, pushed: true,
+    text: (p.label || 'Push') + ': ' + describeSpec(spec) + ' → [' + diceText(base.dice) + '] → ' + outcome.label, at: Date.now(),
+  };
+}
+
+USE.dice = {
+  createRng, rollDie, roll, odds, reroll, registerResolver, resolvers: RESOLVERS, describe: describeSpec,
+  parseDice: (s) => { const v = compile(s).evaluate({}); if (!V.isDice(v)) throw new FormulaError('Not a dice expression: ' + s); return v; },
+  format: diceText,
+};
+
+/* ======================================================================
+   SYSTEMS — normalization, validation, registry
+   ====================================================================== */
+const KNOWN_KEYS = new Set(['id', 'name', 'family', 'version', 'description', 'dice', 'theme', 'demo', 'sections', 'rolls', 'effects', 'rules', 'defaults', 'ladder', 'functions', 'license', 'credits', 'notes']);
+const FIELD_TYPES = new Set(['number', 'dots', 'counter', 'text', 'textarea', 'select', 'toggle', 'track', 'clock', 'die', 'percent', 'ladder', 'list', 'derived']);
+const DEFAULT_STEPS = ['d4', 'd6', 'd8', 'd10', 'd12'];
+const FATE_LADDER = { '8': 'Legendary', '7': 'Epic', '6': 'Fantastic', '5': 'Superb', '4': 'Great', '3': 'Good', '2': 'Fair', '1': 'Average', '0': 'Mediocre', '-1': 'Poor', '-2': 'Terrible', '-3': 'Horrifying', '-4': 'Abysmal' };
+function normField(f, defaults, path) {
+  if (typeof f === 'string') f = { id: f };
+  if (!isObj(f)) throw Object.assign(new Error('Field must be a string or an object'), { path });
+  const out = Object.assign({}, f);
+  out.id = String(out.id || '').trim();
+  out.label = out.label || titleCase(out.id);
+  if (!out.type) out.type = out.formula ? 'derived' : defaults.fieldType || 'number';
+  if (out.type === 'derived' && !out.formula) out.formula = '0';
+  if (out.type === 'die' && !out.steps) out.steps = DEFAULT_STEPS.slice();
+  if (out.type === 'ladder' && !out.ladder) out.ladder = defaults.ladder || FATE_LADDER;
+  if (out.type === 'list') out.item = { fields: ((out.item && out.item.fields) || ['name']).map((x, i) => normField(x, { fieldType: 'text' }, path + '.item.fields[' + i + ']')) };
+  if (out.type === 'select' && out.options) out.options = out.options.map((o) => (isObj(o) ? { value: String(o.value), label: o.label || String(o.value) } : { value: String(o), label: String(o) }));
+  if (!has(out, 'default')) out.default = defaultFor(out);
+  out.path = path;
+  return out;
+}
+function defaultFor(f) {
+  switch (f.type) {
+    case 'text': case 'textarea': return '';
+    case 'select': return f.options && f.options.length ? f.options[0].value : '';
+    case 'toggle': return false;
+    case 'track': return [];
+    case 'list': return [];
+    case 'die': return f.steps ? f.steps[Math.min(1, f.steps.length - 1)] : 'd6';
+    case 'dots': return f.min != null ? f.min : 0;
+    default: return f.min != null && f.min > 0 ? f.min : 0;
+  }
+}
+function normalize(raw) {
+  if (typeof raw === 'string') raw = JSON.parse(raw);
+  if (!isObj(raw)) throw new Error('A system definition must be a JSON object');
+  if (raw.__normalized) return raw;
+  const def = {
+    id: raw.id ? String(raw.id) : slug(raw.name),
+    name: raw.name || titleCase(raw.id || 'Custom system'),
+    family: raw.family || 'custom',
+    version: raw.version || '1.0.0',
+    description: raw.description || '',
+    dice: Object.assign({ die: 10, successOn: 6 }, raw.dice || {}),
+    theme: Object.assign({ accent: '#d9a441', accent2: '#7c5cff', font: 'sans' }, raw.theme || {}),
+    demo: raw.demo || null,
+    defaults: Object.assign({ fieldType: 'number' }, raw.defaults || {}),
+    sections: [], rolls: [], effects: [], rules: [],
+    license: raw.license || '', credits: raw.credits || '',
+  };
+  if (raw.ladder) def.defaults.ladder = raw.ladder;
+  const sections = Array.isArray(raw.sections) ? raw.sections.slice() : [];
+  Object.keys(raw).forEach((k) => {
+    if (KNOWN_KEYS.has(k)) return;
+    const v = raw[k];
+    if (Array.isArray(v) && v.every((x) => typeof x === 'string' || isObj(x))) sections.push({ id: k, title: titleCase(k), fields: v, shorthand: true });
+  });
+  def.sections = sections.map((s, i) => {
+    const p = 'sections[' + i + ']';
+    const sec = isObj(s) ? s : { id: 'section' + i, fields: [] };
+    const sDefaults = Object.assign({}, def.defaults, sec.defaults || {});
+    return {
+      id: sec.id || 'section' + i, title: sec.title || titleCase(sec.id || 'Section ' + (i + 1)), columns: sec.columns || 0, hint: sec.hint || '',
+      fields: (sec.fields || []).map((f, j) => normField(f, sDefaults, p + '.fields[' + j + ']')),
+    };
+  });
+  def.rolls = (raw.rolls || []).map((r, i) => Object.assign({ label: titleCase(r.id || 'roll' + i) }, r, { id: r.id || 'roll' + i, path: 'rolls[' + i + ']' }));
+  def.sections.forEach((s) => s.fields.forEach((f) => {
+    if (f.roll && !def.rolls.some((r) => r.id === f.id)) {
+      const r = typeof f.roll === 'string' ? { formula: f.roll } : Object.assign({}, f.roll);
+      def.rolls.push(Object.assign({ id: f.id, label: f.label, fieldRoll: true, path: f.path + '.roll' }, r));
+    }
+  }));
+  def.effects = (raw.effects || []).map((e, i) => ({ id: e.id || 'effect' + i, label: e.label || titleCase(e.id || 'Effect ' + i), note: e.note || '', modifiers: (e.modifiers || []).map((m) => Object.assign({ op: 'add' }, m)), path: 'effects[' + i + ']' }));
+  def.rules = (raw.rules || []).map((r, i) => Object.assign({ on: 'change' }, r, { id: r.id || 'rule' + i, path: 'rules[' + i + ']' }));
+  def.functions = raw.functions || {};
+  def.fieldIndex = {};
+  def.sections.forEach((s) => s.fields.forEach((f) => { if (f.id && !has(def.fieldIndex, f.id)) def.fieldIndex[f.id] = f; }));
+  Object.defineProperty(def, '__normalized', { value: true, enumerable: false });
+  return def;
+}
+const RESERVED = new Set(['true', 'false']);
+function fieldFormulas(f) {
+  const out = [];
+  if (f.formula) out.push(['formula', f.formula]);
+  if ((f.type === 'track' || f.type === 'clock') && typeof f.size === 'string') out.push(['size', f.size]);
+  if (typeof f.max === 'string') out.push(['max', f.max]);
+  if (f.visibleWhen) out.push(['visibleWhen', f.visibleWhen]);
+  return out;
+}
+function validate(raw) {
+  const errors = [], warnings = [];
+  let def;
+  try { def = normalize(raw); } catch (e) { return { ok: false, errors: [{ path: e.path || '$', message: e.message }], warnings, def: null }; }
+  if (!def.id) errors.push({ path: 'id', message: 'missing system id' });
+  const seen = new Map();
+  const ids = new Set();
+  def.sections.forEach((s) => s.fields.forEach((f) => {
+    if (!f.id) errors.push({ path: f.path + '.id', message: 'field without id' });
+    else if (!/^[A-Za-z_$][A-Za-z0-9_$]*$/.test(f.id)) errors.push({ path: f.path + '.id', message: 'id "' + f.id + '" must be a plain identifier (letters, digits, _), so formulas can reference it' });
+    else if (FORBIDDEN.has(f.id) || RESERVED.has(f.id) || FUNCS.has(f.id)) errors.push({ path: f.path + '.id', message: 'id "' + f.id + '" is reserved' });
+    else if (seen.has(f.id)) errors.push({ path: f.path + '.id', message: 'duplicate id "' + f.id + '" (first defined at ' + seen.get(f.id) + ')' });
+    else { seen.set(f.id, f.path); ids.add(f.id); }
+    if (!FIELD_TYPES.has(f.type)) errors.push({ path: f.path + '.type', message: 'unknown field type "' + f.type + '" — expected one of ' + [...FIELD_TYPES].join(', ') });
+    if (f.type === 'select' && (!f.options || !f.options.length)) warnings.push({ path: f.path + '.options', message: 'select without options' });
+    if (f.type === 'die' && !f.steps.includes(String(f.default))) errors.push({ path: f.path + '.default', message: 'default "' + f.default + '" is not one of the steps ' + f.steps.join('/') });
+  }));
+  const checkFormula = (src, path, allowScope) => {
+    try {
+      const c = compile(src);
+      if (!allowScope) c.deps.forEach((d) => { if (!ids.has(d)) errors.push({ path, message: 'unknown reference "' + d + '"' + suggestFrom(d, [...ids]) }); });
+      (function walk(n) {
+        if (!n) return;
+        if (n.type === 'Call') { if (!FUNCS.has(n.name)) errors.push({ path, message: 'unknown function "' + n.name + '()"' + suggestFrom(n.name, [...FUNCS.keys()]) }); n.args.forEach(walk); }
+        else if (n.type === 'Unary') walk(n.arg);
+        else if (n.type === 'Binary') { walk(n.left); walk(n.right); }
+        else if (n.type === 'Cond') { walk(n.test); walk(n.then); walk(n.else); }
+      })(c.ast);
+      return c;
+    } catch (e) { errors.push({ path, message: e instanceof FormulaError ? 'formula error at column ' + (e.pos + 1) + ': ' + e.message : e.message }); return null; }
+  };
+  def.sections.forEach((s) => s.fields.forEach((f) => fieldFormulas(f).forEach(([k, src]) => checkFormula(src, f.path + '.' + k))));
+  def.rolls.forEach((r) => {
+    if (!r.formula) errors.push({ path: r.path + '.formula', message: 'roll without formula' });
+    else checkFormula(r.formula, r.path + '.formula');
+    if (r.resolver && !RESOLVERS.has(r.resolver)) errors.push({ path: r.path + '.resolver', message: 'unknown resolver "' + r.resolver + '"' + suggestFrom(r.resolver, [...RESOLVERS.keys()]) });
+    if (r.target != null && typeof r.target === 'string') checkFormula(r.target, r.path + '.target');
+    if (r.special && typeof r.special.count === 'string') checkFormula(r.special.count, r.path + '.special.count');
+    if (r.cap != null && typeof r.cap === 'string') checkFormula(r.cap, r.path + '.cap');
+    if (r.bonus != null && typeof r.bonus === 'string') checkFormula(r.bonus, r.path + '.bonus');
+    (r.outcomes || []).forEach((o, i) => { if (o.when) checkFormula(o.when, r.path + '.outcomes[' + i + '].when', true); });
+    if (r.push && r.push.when) checkFormula(r.push.when, r.path + '.push.when');
+    if (r.push && r.push.set) Object.entries(r.push.set).forEach(([k, src]) => { if (!ids.has(k)) errors.push({ path: r.path + '.push.set.' + k, message: 'unknown field "' + k + '"' }); checkFormula(String(src), r.path + '.push.set.' + k); });
+  });
+  def.effects.forEach((e) => e.modifiers.forEach((m, i) => {
+    const p = e.path + '.modifiers[' + i + ']';
+    if (!ids.has(m.target)) errors.push({ path: p + '.target', message: 'unknown target "' + m.target + '"' + suggestFrom(String(m.target), [...ids]) });
+    if (!['add', 'mul', 'set', 'min', 'max'].includes(m.op)) errors.push({ path: p + '.op', message: 'op must be add|mul|set|min|max' });
+    checkFormula(String(m.value), p + '.value');
+    if (m.when) checkFormula(m.when, p + '.when');
+  }));
+  def.rules.forEach((r) => {
+    if (!['change', 'roll'].includes(r.on)) errors.push({ path: r.path + '.on', message: 'on must be "change" or "roll"' });
+    if (r.when) checkFormula(r.when, r.path + '.when', r.on === 'roll');
+    if (r.set) Object.entries(r.set).forEach(([k, src]) => { if (!ids.has(k)) errors.push({ path: r.path + '.set.' + k, message: 'unknown field "' + k + '"' }); checkFormula(String(src), r.path + '.set.' + k, r.on === 'roll'); });
+    if (r.roll && !def.rolls.some((x) => x.id === r.roll)) errors.push({ path: r.path + '.roll', message: 'unknown roll "' + r.roll + '"' });
+  });
+  if (!errors.length) {
+    const g = buildGraph(def);
+    g.cycles.forEach((c) => errors.push({ path: def.fieldIndex[c[0]] ? def.fieldIndex[c[0]].path : c[0], message: 'dependency cycle: ' + c.concat(c[0]).join(' → ') }));
+  }
+  if (!def.sections.length) warnings.push({ path: 'sections', message: 'no sections — the sheet will be empty' });
+  return { ok: errors.length === 0, errors, warnings, def };
+}
+function buildGraph(def) {
+  const deps = new Map(), dependents = new Map();
+  const ids = Object.keys(def.fieldIndex);
+  ids.forEach((id) => { deps.set(id, new Set()); dependents.set(id, new Set()); });
+  const link = (from, to) => { if (!deps.has(from) || !deps.has(to) || from === to && false) return; deps.get(to).add(from); dependents.get(from).add(to); };
+  ids.forEach((id) => {
+    const f = def.fieldIndex[id];
+    fieldFormulas(f).forEach(([, src]) => { try { compile(src).deps.forEach((d) => link(d, id)); } catch (e) { /* reported by validate */ } });
+  });
+  def.effects.forEach((e) => e.modifiers.forEach((m) => {
+    [String(m.value), m.when].filter(Boolean).forEach((src) => { try { compile(src).deps.forEach((d) => link(d, m.target)); } catch (e2) { /* reported */ } });
+  }));
+  // Kahn's algorithm (stable: definition order)
+  const indeg = new Map(ids.map((id) => [id, deps.get(id).size]));
+  const queue = ids.filter((id) => indeg.get(id) === 0);
+  const order = [];
+  while (queue.length) {
+    const n = queue.shift();
+    order.push(n);
+    dependents.get(n).forEach((m) => { indeg.set(m, indeg.get(m) - 1); if (indeg.get(m) === 0) queue.push(m); });
+  }
+  const cycles = [];
+  if (order.length < ids.length) {
+    const left = new Set(ids.filter((id) => !order.includes(id)));
+    const visited = new Set();
+    left.forEach((start) => {
+      if (visited.has(start)) return;
+      const stack = [], onStack = new Set();
+      (function dfs(n) {
+        if (cycles.length > 5) return;
+        visited.add(n); stack.push(n); onStack.add(n);
+        for (const d of deps.get(n)) {
+          if (!left.has(d)) continue;
+          if (onStack.has(d)) { cycles.push(stack.slice(stack.indexOf(d))); continue; }
+          if (!visited.has(d)) dfs(d);
+        }
+        stack.pop(); onStack.delete(n);
+      })(start);
+    });
+  }
+  const level = new Map();
+  order.forEach((id) => { let l = 0; deps.get(id).forEach((d) => { if (level.has(d)) l = Math.max(l, level.get(d) + 1); }); level.set(id, l); });
+  return { deps, dependents, order, cycles, level };
+}
+const REGISTRY = new Map();
+const systems = {
+  normalize, validate,
+  register(def) { const n = normalize(def); REGISTRY.set(n.id, n); return n; },
+  get(id) { return REGISTRY.get(id) || null; },
+  list() { return [...REGISTRY.values()]; },
+  remove(id) { return REGISTRY.delete(id); },
+  check(raw, opts) {
+    const v = validate(raw);
+    const report = { ok: v.ok, errors: v.errors.slice(), warnings: v.warnings.slice(), values: {}, rolls: [] };
+    if (!v.ok) return report;
+    try {
+      const sheet = createSheet(v.def);
+      Object.keys(v.def.fieldIndex).forEach((id) => {
+        report.values[id] = formatValue(sheet.get(id));
+        const err = sheet.error(id);
+        if (err) report.errors.push({ path: v.def.fieldIndex[id].path, message: err });
+      });
+      const rng = createRng((opts && opts.seed) || 7);
+      v.def.rolls.forEach((r) => {
+        try {
+          let last = null;
+          for (let i = 0; i < ((opts && opts.rolls) || 25); i++) last = sheet.roll(r.id, { rng, silent: true });
+          report.rolls.push({ id: r.id, sample: last.text });
+        } catch (e) { report.errors.push({ path: r.path, message: 'roll failed: ' + e.message }); }
+      });
+      if (v.def.demo) {
+        try { sheet.set(v.def.demo.field, v.def.demo.to); report.demo = { changed: sheet.stats.changed.slice() }; }
+        catch (e) { report.errors.push({ path: 'demo', message: e.message }); }
+      }
+    } catch (e) { report.errors.push({ path: '$', message: e.message }); }
+    report.ok = report.errors.length === 0;
+    return report;
+  },
+};
+USE.systems = systems;
+USE.graph = { build: (def) => buildGraph(normalize(def)) };
+
+/* ======================================================================
+   SHEET RUNTIME — reactive graph over a system definition
+   ====================================================================== */
+function coerce(f, v, sheet) {
+  switch (f.type) {
+    case 'number': case 'dots': case 'counter': case 'percent': case 'ladder': case 'clock': {
+      let n = typeof v === 'number' ? v : Number(String(v == null ? '' : v).replace(/−/g, '-'));
+      if (!Number.isFinite(n)) n = toNum(f.default);
+      if (f.type !== 'number' || f.integer !== false) n = f.step && f.step < 1 ? Math.round(n / f.step) * f.step : Math.round(n);
+      const max = f.type === 'clock' ? sheet.sizeOf(f) : f.max == null ? null : typeof f.max === 'string' ? sheet.evalSafe(f.max, Infinity) : f.max;
+      if (f.min != null && n < f.min) n = f.min;
+      if (f.type === 'clock' && n < 0) n = 0;
+      if ((f.type === 'dots' || f.type === 'counter' || f.type === 'percent') && f.min == null && n < 0) n = 0;
+      if (max != null && n > max) n = max;
+      return n;
+    }
+    case 'toggle': return v === true || v === 'true' || v === 1 || v === 'on';
+    case 'text': case 'textarea': case 'select': return String(v == null ? '' : v).slice(0, 5000);
+    case 'die': { const s = String(v || '').trim().toLowerCase(); return f.steps.includes(s) ? s : f.default; }
+    case 'track': {
+      const n = sheet.sizeOf(f);
+      const states = (f.states || ['marked']).length;
+      const arr = Array.isArray(v) ? v.slice(0, n).map((x) => Math.max(0, Math.min(states, Math.round(toNum(x))))) : [];
+      while (arr.length < n) arr.push(0);
+      return arr;
+    }
+    case 'list': {
+      if (!Array.isArray(v)) return [];
+      return v.slice(0, 200).filter(isObj).map((item) => {
+        const o = {};
+        f.item.fields.forEach((sf) => { o[sf.id] = sf.type === 'number' || sf.type === 'dots' ? toNum(item[sf.id]) : sf.type === 'toggle' ? !!item[sf.id] : String(item[sf.id] == null ? '' : item[sf.id]).slice(0, 2000); });
+        return o;
+      });
+    }
+    default: return v;
+  }
+}
+function createSheet(system, values) {
+  const def = typeof system === 'string' ? systems.get(system) : normalize(system);
+  if (!def) throw new Error('Unknown system "' + system + '"');
+  const bus = createEmitter();
+  const G = buildGraph(def);
+  const fields = def.fieldIndex;
+  const src = new Map();       // source values (what the player entered)
+  const val = new Map();       // effective values (after formulas + modifiers)
+  const errs = new Map();
+  const active = new Set();    // active effect ids
+  const ruleState = new Map(); // edge-triggered rules
+  const log = [];
+  const cyclic = new Set(G.cycles.flat());
+  const ctx = { system: def, sheet: null };
+  let batching = 0, pendingDirty = new Set(), ruleDepth = 0, loading = false;
+  const stats = { changed: [], recomputed: [], skipped: [], cutoff: [], ms: 0, propagations: 0 };
+
+  const scopeValue = (id) => {
+    const f = fields[id];
+    const v = val.get(id);
+    if (f && f.type === 'die' && typeof v === 'string') return tryParseDiceString(v) || V.dice([], 0);
+    return v;
+  };
+  const lookup = (name) => {
+    const segs = name.split('.');
+    if (!has(fields, segs[0])) return undefined;
+    let cur = scopeValue(segs[0]);
+    for (let i = 1; i < segs.length; i++) { if (cur == null || typeof cur !== 'object' || FORBIDDEN.has(segs[i]) || !has(cur, segs[i])) return undefined; cur = cur[segs[i]]; }
+    return cur;
+  };
+  const suggest = (name) => suggestFrom(name, Object.keys(fields));
+  const api = {
+    system: def,
+    evalSafe(srcF, dflt) { try { return compile(srcF).evaluate(lookup, ctx, { suggest }); } catch (e) { return dflt; } },
+    sizeOf(f) {
+      if (typeof f.size === 'number') return Math.max(0, Math.min(100, Math.floor(f.size)));
+      if (typeof f.size === 'string') return Math.max(0, Math.min(100, Math.floor(toNum(api.evalSafe(f.size, 0)))));
+      return f.type === 'clock' ? 4 : 5;
+    },
+  };
+  function modifiersFor(id) {
+    const out = [];
+    def.effects.forEach((e) => { if (active.has(e.id)) e.modifiers.forEach((m) => { if (m.target === id) out.push(Object.assign({ effect: e.id, effectLabel: e.label }, m)); }); });
+    return out;
+  }
+  function applyMods(id, base) {
+    const mods = modifiersFor(id);
+    if (!mods.length) return base;
+    const live = mods.filter((m) => !m.when || truthy(compile(m.when).evaluate(lookup, ctx)));
+    const ev = (m) => compile(String(m.value)).evaluate(lookup, ctx);
+    let v = base;
+    live.filter((m) => m.op === 'set').forEach((m) => { v = ev(m); });
+    const adds = live.filter((m) => m.op === 'add');
+    const groups = new Map();
+    adds.forEach((m) => {
+      const x = ev(m);
+      if (m.stack) { const cur = groups.get(m.stack); if (cur === undefined || toNum(x) > toNum(cur)) groups.set(m.stack, x); }
+      else v = OPS['+'](v, x);
+    });
+    groups.forEach((x) => { v = OPS['+'](v, x); });
+    live.filter((m) => m.op === 'mul').forEach((m) => { v = OPS['*'](v, ev(m)); });
+    live.filter((m) => m.op === 'max').forEach((m) => { v = Math.max(toNum(v), toNum(ev(m))); });
+    live.filter((m) => m.op === 'min').forEach((m) => { v = Math.min(toNum(v), toNum(ev(m))); });
+    return v;
+  }
+  function computeNode(id) {
+    const f = fields[id];
+    if (cyclic.has(id)) { errs.set(id, 'Dependency cycle involving "' + id + '"'); return null; }
+    try {
+      let base;
+      if (f.formula) base = compile(f.formula).evaluate(lookup, ctx, { suggest });
+      else {
+        let s = src.has(id) ? src.get(id) : clone(f.default);
+        s = coerce(f, s, api);   // re-coerce: track sizes / clamps may depend on other fields
+        src.set(id, s);
+        base = s;
+      }
+      const v = applyMods(id, base);
+      errs.delete(id);
+      return v;
+    } catch (e) {
+      errs.set(id, e.message);
+      return null;
+    }
+  }
+  function propagate(dirty, cause) {
+    const t0 = Date.now();
+    const changed = new Set(), recomputed = [], cutoff = [];
+    const order = G.order.concat([...cyclic]);
+    const isDirty = (id) => dirty.has(id);
+    order.forEach((id) => {
+      let need = isDirty(id);
+      if (!need) for (const d of G.deps.get(id)) if (changed.has(d)) { need = true; break; }
+      if (!need) return;
+      recomputed.push(id);
+      const before = val.get(id);
+      const after = computeNode(id);
+      if (!deepEqual(before, after)) { val.set(id, after); changed.add(id); }
+      else if (!isDirty(id)) cutoff.push(id);
+    });
+    stats.changed = [...changed];
+    stats.recomputed = recomputed;
+    stats.cutoff = cutoff;
+    stats.skipped = G.order.filter((id) => !recomputed.includes(id));
+    stats.ms = Date.now() - t0;
+    stats.propagations++;
+    if (changed.size) {
+      bus.emit('change', { changed: [...changed], recomputed, cutoff, cause: cause || null });
+      if (!loading) runRules('change', null, changed); // a load restores state; it does not replay rules
+    }
+    return changed;
+  }
+  function flush(cause) {
+    if (batching) return;
+    const d = pendingDirty;
+    pendingDirty = new Set();
+    if (d.size) propagate(d, cause);
+  }
+  function runRules(kind, rollResult, changed) {
+    if (ruleDepth > 8) { bus.emit('notify', { message: 'Rule loop stopped after 8 cascades — check your rules for feedback loops.', tone: 'danger', rule: null }); return; }
+    ruleDepth++;
+    try {
+      def.rules.filter((r) => r.on === kind).forEach((r) => {
+        if (kind === 'change' && r.when && changed) {
+          let rel = true;
+          try { rel = compile(r.when).deps.some((d) => changed.has(d)); } catch (e) { rel = false; }
+          if (!rel && ruleState.has(r.id)) return;
+        }
+        const scope = rollResult ? (n) => (has(rollResult.scope, n) ? rollResult.scope[n] : lookup(n)) : lookup;
+        let hit = true;
+        if (r.when) { try { hit = truthy(compile(r.when).evaluate(scope, ctx)); } catch (e) { hit = false; } }
+        const prev = ruleState.get(r.id);
+        ruleState.set(r.id, hit);
+        if (!hit) return;
+        if (kind === 'change' && prev === true) return;  // edge-triggered: only on false → true
+        if (r.notify) bus.emit('notify', { message: fillTemplate(r.notify, scope), tone: r.tone || 'info', rule: r.id });
+        if (r.set) {
+          const patch = {};
+          Object.entries(r.set).forEach(([k, s]) => { try { patch[k] = compile(String(s)).evaluate(scope, ctx); } catch (e) { /* ignore */ } });
+          sheet.update(patch, 'rule:' + r.id);
+        }
+        if (r.roll) setTimeout(() => sheet.roll(r.roll, { cause: 'rule:' + r.id }), 0);
+      });
+    } finally { ruleDepth--; }
+  }
+  function rollSpecFor(r) {
+    const v = compile(r.formula).evaluate(lookup, ctx, { suggest });
+    let spec;
+    if (V.isRoll(v)) spec = Object.assign({}, v);
+    else if (V.isPool(v)) spec = { kind: 'roll', resolver: r.resolver || 'pool', pool: v };
+    else if (V.isDice(v)) spec = { kind: 'roll', resolver: r.resolver || 'sum', dice: v, target: null };
+    else if (typeof v === 'number' && r.resolver === 'percentile') spec = { kind: 'roll', resolver: 'percentile', target: v };
+    else if (typeof v === 'number' && (r.resolver === 'pool' || r.resolver === 'highest')) spec = { kind: 'roll', resolver: r.resolver, pool: V.pool([{ count: v, sides: r.resolver === 'highest' ? 6 : def.dice.die }]) };
+    else throw new FormulaError('Roll "' + r.id + '" must produce dice, a pool or a roll spec (got ' + formatValue(v) + ')');
+    if (r.resolver && r.resolver !== spec.resolver && RESOLVERS.has(r.resolver)) spec.resolver = r.resolver;
+    const sysOpts = spec.resolver === 'pool' ? { successOn: def.dice.successOn } : {};
+    spec.options = Object.assign({}, sysOpts, def.dice.options || {}, r.options || {}, v.options || {});
+    if (v.options && v.options.successOn == null && r.options && r.options.successOn != null) spec.options.successOn = r.options.successOn;
+    const num = (x) => (typeof x === 'string' ? toNum(compile(x).evaluate(lookup, ctx)) : toNum(x));
+    if (r.target != null) spec.target = num(r.target);
+    if (r.cap != null) spec.options.cap = num(r.cap);
+    if (r.bonus != null) {
+      const b = num(r.bonus);
+      if (spec.pool) spec.pool = addToPool(spec.pool, b);
+      else if (spec.dice) spec.dice = V.dice(spec.dice.terms, spec.dice.bonus + b);
+      else if (spec.resolver === 'percentile') spec.target += b;
+    }
+    if (r.special) spec.special = { count: Math.max(0, num(r.special.count)), tag: r.special.tag || 'special', replace: !!r.special.replace, sides: r.special.sides };
+    spec.outcomes = r.outcomes || [];
+    spec.id = r.id;
+    spec.label = r.label;
+    spec.ctx = ctx;
+    return spec;
+  }
+  const sheet = {
+    system: def,
+    stats,
+    log,
+    get(id) { return has(fields, id) ? val.get(id) : undefined; },
+    getSource(id) { return src.get(id); },
+    error(id) { return errs.get(id) || null; },
+    errors() { return Object.fromEntries(errs); },
+    set(id, value, cause) {
+      const f = fields[id];
+      if (!f) throw new Error('Unknown field "' + id + '"' + suggest(id));
+      if (f.formula) throw new Error('"' + id + '" is derived (formula: ' + f.formula + ') and cannot be set directly');
+      const v = coerce(f, value, api);
+      if (deepEqual(src.get(id), v)) return false;
+      src.set(id, v);
+      pendingDirty.add(id);
+      flush(cause || { field: id });
+      return true;
+    },
+    update(patch, cause) { sheet.batch(() => Object.entries(patch || {}).forEach(([k, v]) => { if (fields[k] && !fields[k].formula) sheet.set(k, v, cause); })); },
+    batch(fn) {
+      batching++;
+      try { fn(); } finally { batching--; flush({ batch: true }); }
+    },
+    markTrack(id, index, state) {
+      const cur = (src.get(id) || []).slice();
+      if (index < 0 || index >= cur.length) return false;
+      cur[index] = state;
+      return sheet.set(id, cur, { field: id, track: index });
+    },
+    on: bus.on,
+    explain(id) {
+      const f = fields[id];
+      if (!f) return null;
+      const mods = modifiersFor(id).map((m) => ({ label: m.label || m.effectLabel, op: m.op, value: m.value, effect: m.effect }));
+      let base = null;
+      try { base = f.formula ? compile(f.formula).evaluate(lookup, ctx) : src.get(id); } catch (e) { base = null; }
+      return {
+        id, label: f.label, type: f.type, kind: f.formula ? 'derived' : 'source', formula: f.formula || null,
+        size: typeof f.size === 'string' ? f.size : null,
+        deps: [...G.deps.get(id)], dependents: [...G.dependents.get(id)], value: val.get(id), base, modifiers: mods,
+        error: errs.get(id) || null, level: G.level.get(id) || 0,
+      };
+    },
+    trace(id) { const f = fields[id]; return f && f.formula ? compile(f.formula).trace(lookup, ctx) : null; },
+    graph() {
+      return {
+        nodes: Object.keys(fields).map((id) => ({ id, label: fields[id].label, kind: fields[id].formula ? 'derived' : 'source', level: G.level.get(id) || 0, type: fields[id].type })),
+        edges: [...G.deps].flatMap(([to, ds]) => [...ds].map((from) => [from, to])),
+        order: G.order.slice(), cycles: G.cycles.map((c) => c.slice()),
+      };
+    },
+    evaluate(formula) { return compile(formula).evaluate(lookup, ctx, { suggest }); },
+    lookup,
+    rolls() { return def.rolls; },
+    rollSpec(idOrFormula) {
+      const r = def.rolls.find((x) => x.id === idOrFormula) || { id: 'custom', label: String(idOrFormula), formula: String(idOrFormula) };
+      return rollSpecFor(r);
+    },
+    roll(idOrFormula, opts) {
+      opts = opts || {};
+      const r = def.rolls.find((x) => x.id === idOrFormula) || Object.assign({ id: 'custom', label: String(idOrFormula), formula: String(idOrFormula) }, opts.def || {});
+      const spec = rollSpecFor(r);
+      const result = roll(spec, opts.rng, lookup);
+      result.fallback = lookup;
+      result.rollId = r.id;
+      result.label = r.label;
+      result.push = r.push || null;
+      result.cause = opts.cause || null;
+      if (!opts.silent) {
+        log.unshift(result);
+        if (log.length > 100) log.pop();
+        bus.emit('roll', result);
+        runRules('roll', result);
+      }
+      return result;
+    },
+    canPush(result) {
+      if (!result || !result.push || result.pushed) return false;
+      if (result.push.when) { try { return truthy(compile(result.push.when).evaluate(lookup, ctx)); } catch (e) { return false; } }
+      return true;
+    },
+    push(result, opts) {
+      if (!sheet.canPush(result)) throw new Error('This roll cannot be pushed');
+      const p = result.push;
+      const next = reroll(result, p, opts && opts.rng);
+      next.fallback = lookup; next.rollId = result.rollId; next.label = result.label + ' (' + (p.label || 'pushed') + ')'; next.push = p;
+      if (p.set) {
+        const patch = {};
+        Object.entries(p.set).forEach(([k, s]) => { patch[k] = compile(String(s)).evaluate((n) => (has(next.scope, n) ? next.scope[n] : lookup(n)), ctx); });
+        sheet.update(patch, { push: result.rollId });
+      }
+      log.unshift(next);
+      bus.emit('roll', next);
+      runRules('roll', next);
+      return next;
+    },
+    odds(idOrFormula, samples) { return odds(sheet.rollSpec(idOrFormula), { samples: samples || 20000, fallback: lookup }); },
+    effects() { return def.effects.map((e) => ({ id: e.id, label: e.label, note: e.note, active: active.has(e.id) })); },
+    toggleEffect(id, on) {
+      const e = def.effects.find((x) => x.id === id);
+      if (!e) throw new Error('Unknown effect "' + id + '"');
+      const want = on === undefined ? !active.has(id) : !!on;
+      if (want === active.has(id)) return false;
+      if (want) active.add(id); else active.delete(id);
+      e.modifiers.forEach((m) => pendingDirty.add(m.target));
+      flush({ effect: id, on: want });
+      bus.emit('effects', sheet.effects());
+      return true;
+    },
+    toJSON() {
+      const values = {};
+      Object.keys(fields).forEach((id) => { if (!fields[id].formula) values[id] = clone(src.get(id)); });
+      return { system: def.id, systemVersion: def.version, values, effects: [...active] };
+    },
+    load(data) {
+      if (!data || (data.system && data.system !== def.id)) throw new Error('Save belongs to system "' + (data && data.system) + '", not "' + def.id + '"');
+      loading = true;
+      try {
+      sheet.batch(() => {
+        Object.entries(data.values || {}).forEach(([k, v]) => { if (fields[k] && !fields[k].formula) { src.set(k, coerce(fields[k], v, api)); pendingDirty.add(k); } });
+        (data.effects || []).forEach((e) => { if (def.effects.some((x) => x.id === e)) { active.add(e); } });
+        def.effects.forEach((e) => e.modifiers.forEach((m) => pendingDirty.add(m.target)));
+      });
+      } finally { loading = false; }
+      seedRules(); // rules already true in the saved state count as fired: opening a file never re-rolls or re-spends
+    },
+  };
+  ctx.sheet = sheet;
+  // initial values
+  Object.keys(fields).forEach((id) => { const f = fields[id]; if (!f.formula) src.set(id, clone(f.default)); });
+  if (values) Object.entries(values.values || values).forEach(([k, v]) => { if (fields[k] && !fields[k].formula) src.set(k, v); });
+  G.order.concat([...cyclic]).forEach((id) => {
+    const f = fields[id];
+    if (!f.formula && src.has(id)) src.set(id, coerce(f, src.get(id), api));
+    val.set(id, computeNode(id));
+  });
+  function seedRules() { def.rules.filter((r) => r.on === 'change').forEach((r) => { try { ruleState.set(r.id, r.when ? truthy(compile(r.when).evaluate(lookup, ctx)) : false); } catch (e) { ruleState.set(r.id, false); } }); }
+  seedRules();
+  return sheet;
+}
+USE.createSheet = createSheet;
+USE.loadSheet = (data, values) => { const def = systems.get(data.system); if (!def) throw new Error('Unknown system "' + data.system + '"'); const s = createSheet(def); s.load(data); return s; };
+
+/* ======================================================================
+   PLUG-INS
+   ====================================================================== */
+const PLUGINS = new Map();
+USE.use = function (plugin) {
+  if (!plugin || !plugin.id) throw new Error('Plug-ins need an id');
+  if (PLUGINS.has(plugin.id)) return PLUGINS.get(plugin.id);
+  Object.entries(plugin.functions || {}).forEach(([n, f]) => registerFunction(n, typeof f === 'function' ? (args, ctx) => f(...args, ctx) : f.fn, typeof f === 'function' ? { doc: plugin.id } : f));
+  Object.entries(plugin.resolvers || {}).forEach(([n, r]) => registerResolver(n, r));
+  if (USE.ui) Object.entries(plugin.widgets || {}).forEach(([t, w]) => USE.ui.registerWidget(t, w));
+  (plugin.systems || []).forEach((s) => systems.register(s));
+  if (plugin.setup) plugin.setup(USE);
+  PLUGINS.set(plugin.id, plugin);
+  return plugin;
+};
+USE.plugins = () => [...PLUGINS.keys()];
+
+/* ======================================================================
+   UI — widget registry + sheet generator (DOM; skipped in Node)
+   ====================================================================== */
+const WIDGETS = new Map();
+function registerWidget(type, impl) { WIDGETS.set(type, impl); if (!FIELD_TYPES.has(type)) FIELD_TYPES.add(type); }
+const UI_CSS = `
+.use-sheet{--u-bg:#12141a;--u-panel:#1a1e28;--u-panel2:#222736;--u-border:#2e3546;--u-text:#e8e4d8;--u-muted:#9ba1ae;--u-accent:#d9a441;--u-accent2:#7c5cff;--u-ok:#5cc98b;--u-warn:#e8b04b;--u-bad:#e06c6c;
+  background:var(--u-bg);color:var(--u-text);font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;border-radius:12px;border:1px solid var(--u-border);overflow:hidden;text-align:left}
+.use-sheet[data-font=serif]{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
+.use-sheet[data-font=mono]{font-family:"Cascadia Code",Consolas,"SF Mono",Menlo,monospace;font-size:13px}
+.use-sheet *{box-sizing:border-box}
+.use-head{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--u-border);background:linear-gradient(90deg,color-mix(in srgb,var(--u-accent) 18%,transparent),transparent 70%)}
+.use-head h3{margin:0;font-size:1.05rem;color:#fff;border:0;padding:0;font-weight:700;letter-spacing:.01em}
+.use-chip{font:600 .68rem system-ui,sans-serif;text-transform:uppercase;letter-spacing:.08em;padding:2px 8px;border-radius:99px;border:1px solid var(--u-border);color:var(--u-muted)}
+.use-head .use-sp{flex:1}
+.use-body{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:0}
+.use-main{padding:12px;display:grid;gap:12px;align-content:start;min-width:0}
+.use-side{border-left:1px solid var(--u-border);background:var(--u-panel);padding:12px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.use-body.no-side{grid-template-columns:1fr}
+.use-sec{background:var(--u-panel);border:1px solid var(--u-border);border-radius:10px;padding:10px 12px}
+.use-sec>h4{margin:0 0 8px;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--u-accent);border:0;padding:0}
+.use-grid{display:grid;grid-template-columns:repeat(var(--cols,2),minmax(0,1fr));gap:6px 14px}
+.use-f{display:flex;align-items:center;gap:8px;min-height:30px;padding:2px 4px;border-radius:6px;transition:background .3s,box-shadow .3s;min-width:0}
+.use-f.wide{grid-column:1/-1;align-items:flex-start;flex-direction:column}
+.use-f>label,.use-f>.use-l{flex:1;min-width:0;color:var(--u-text);cursor:help;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.use-f.wide>label,.use-f.wide>.use-l{white-space:normal}
+.use-f.derived>.use-l{color:var(--u-muted)}
+.use-f.derived>.use-l::before{content:"ƒ ";color:var(--u-accent2);font-style:italic}
+.use-f input[type=number],.use-f input[type=text],.use-f select,.use-f textarea{background:var(--u-bg);color:var(--u-text);border:1px solid var(--u-border);border-radius:6px;padding:4px 6px;font:inherit;min-width:0}
+.use-f input[type=number]{width:64px;text-align:center}
+.use-f input[type=text],.use-f textarea{width:100%}
+.use-f textarea{min-height:52px;resize:vertical}
+.use-f select{max-width:150px}
+.use-out{font-weight:700;color:#fff;font-variant-numeric:tabular-nums;white-space:nowrap}
+.use-out.err{color:var(--u-bad);font-weight:600;font-size:.8rem;white-space:normal}
+.use-dots{display:inline-flex;gap:3px;flex-wrap:wrap}
+.use-dots button{width:15px;height:15px;border-radius:50%;border:1.5px solid var(--u-accent);background:transparent;padding:0;cursor:pointer}
+.use-dots button.on{background:var(--u-accent)}
+.use-dots button:focus-visible,.use-box:focus-visible,.use-clock path:focus-visible{outline:2px solid #fff;outline-offset:1px}
+.use-track{display:inline-flex;gap:3px;flex-wrap:wrap;max-width:100%}
+.use-box{width:20px;height:20px;border:1.5px solid var(--u-border);background:var(--u-bg);color:var(--u-accent);border-radius:4px;padding:0;font:700 13px/1 system-ui,sans-serif;cursor:pointer;display:grid;place-items:center}
+.use-box.s1{border-color:var(--u-warn);color:var(--u-warn)}
+.use-box.s2{border-color:var(--u-bad);color:var(--u-bad);background:color-mix(in srgb,var(--u-bad) 18%,var(--u-bg))}
+.use-box.s3{border-color:#fff;color:#fff}
+.use-counter{display:inline-flex;align-items:center;gap:4px}
+.use-counter button,.use-btn{background:var(--u-panel2);border:1px solid var(--u-border);color:var(--u-text);border-radius:6px;padding:3px 9px;cursor:pointer;font:inherit;line-height:1.3}
+.use-counter b{min-width:24px;text-align:center}
+.use-btn:hover,.use-counter button:hover{border-color:var(--u-accent)}
+.use-btn.pri{background:var(--u-accent);color:#111;border-color:var(--u-accent);font-weight:700}
+.use-rollbtn{background:transparent;border:1px solid var(--u-border);border-radius:6px;color:var(--u-accent);cursor:pointer;padding:1px 6px;font-size:.82rem}
+.use-rollbtn:hover{background:var(--u-accent);color:#111}
+.use-pct{display:inline-flex;align-items:center;gap:6px}
+.use-pct small{color:var(--u-muted);white-space:nowrap}
+.use-clock{width:46px;height:46px;cursor:pointer}
+.use-clock path{stroke:var(--u-border);stroke-width:1.5;fill:var(--u-bg)}
+.use-clock path.on{fill:var(--u-accent)}
+.use-list{width:100%;display:grid;gap:4px}
+.use-row{display:flex;gap:6px;align-items:center}
+.use-row input{flex:1}
+.use-row input[type=number]{flex:0 0 58px}
+.use-row button{background:none;border:0;color:var(--u-muted);cursor:pointer;font-size:1rem}
+.use-flash{animation:use-flash 1s ease}
+@keyframes use-flash{0%{background:color-mix(in srgb,var(--u-accent) 40%,transparent);box-shadow:0 0 0 1px var(--u-accent)}100%{background:transparent;box-shadow:none}}
+.use-f.hl-self{box-shadow:0 0 0 2px var(--u-accent)}
+.use-f.hl-dep{background:color-mix(in srgb,var(--u-accent2) 22%,transparent)}
+.use-f.hl-out{background:color-mix(in srgb,var(--u-ok) 18%,transparent)}
+.use-panel{background:var(--u-bg);border:1px solid var(--u-border);border-radius:10px;padding:10px}
+.use-panel h5{margin:0 0 6px;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--u-muted)}
+.use-rolls{display:flex;flex-wrap:wrap;gap:5px}
+.use-log{display:grid;gap:6px;max-height:300px;overflow:auto}
+.use-entry{border:1px solid var(--u-border);border-radius:8px;padding:7px 8px;background:var(--u-panel);animation:use-in .25s ease}
+@keyframes use-in{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+.use-entry .t{font-weight:700;color:#fff;font-size:.85rem}
+.use-entry .d{display:flex;flex-wrap:wrap;gap:3px;margin:5px 0}
+.use-die{min-width:22px;height:22px;padding:0 4px;border-radius:5px;display:grid;place-items:center;font:700 12px/1 system-ui,sans-serif;background:#2b3142;color:#fff;border:1px solid #3b4357}
+.use-die.succ{background:color-mix(in srgb,var(--u-ok) 35%,#1b1f29);border-color:var(--u-ok)}
+.use-die.tag{background:color-mix(in srgb,var(--u-bad) 45%,#1b1f29);border-color:var(--u-bad)}
+.use-die.tag.succ{box-shadow:inset 0 -3px 0 var(--u-ok)}
+.use-die.drop{opacity:.35;text-decoration:line-through}
+.use-die.x::after{content:"!";margin-left:1px;color:var(--u-warn)}
+.use-badge{display:inline-block;font-weight:700;font-size:.78rem;padding:2px 8px;border-radius:99px;background:var(--u-panel2)}
+.use-badge.ok{background:color-mix(in srgb,var(--u-ok) 25%,transparent);color:var(--u-ok)}
+.use-badge.warn{background:color-mix(in srgb,var(--u-warn) 22%,transparent);color:var(--u-warn)}
+.use-badge.danger{background:color-mix(in srgb,var(--u-bad) 22%,transparent);color:var(--u-bad)}
+.use-entry small{color:var(--u-muted);display:block}
+.use-insp{font-size:.82rem}
+.use-insp code{font:.78rem "Cascadia Code",Consolas,monospace;background:var(--u-panel2);padding:1px 5px;border-radius:4px;color:#fff;word-break:break-word}
+.use-insp .muted{color:var(--u-muted)}
+.use-note{font-size:.8rem;padding:6px 8px;border-radius:6px;border-left:3px solid var(--u-accent);background:var(--u-panel2);margin-top:4px}
+.use-note.danger{border-color:var(--u-bad)}.use-note.warn{border-color:var(--u-warn)}.use-note.ok{border-color:var(--u-ok)}
+.use-fx{display:flex;flex-wrap:wrap;gap:5px}
+.use-fx label{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--u-border);border-radius:99px;padding:2px 9px;cursor:pointer;font-size:.8rem}
+.use-fx input{accent-color:var(--u-accent)}
+.use-odds{display:grid;gap:3px;margin-top:4px}
+.use-odds div{display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:6px;font-size:.75rem;align-items:center}
+.use-odds i{display:block;height:7px;border-radius:4px;background:var(--u-accent);opacity:.85}
+.use-odds span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:720px){.use-body{grid-template-columns:1fr}.use-side{border-left:0;border-top:1px solid var(--u-border)}.use-grid{grid-template-columns:repeat(min(var(--cols,2),2),minmax(0,1fr))}}
+@media (max-width:420px){.use-grid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.use-flash,.use-entry{animation:none}}
+`;
+function injectCss(doc) {
+  if (doc.getElementById('use-css')) return;
+  const s = doc.createElement('style');
+  s.id = 'use-css';
+  s.textContent = UI_CSS;
+  doc.head.appendChild(s);
+}
+function h(tag, attrs, kids) {
+  const e = document.createElement(tag);
+  if (attrs) Object.entries(attrs).forEach(([k, v]) => {
+    if (v == null || v === false) return;
+    if (k === 'text') e.textContent = v;
+    else if (k === 'class') e.className = v;
+    else if (k.startsWith('on') && typeof v === 'function') e.addEventListener(k.slice(2), v);
+    else e.setAttribute(k, v === true ? '' : v);
+  });
+  (kids || []).forEach((c) => { if (c != null) e.append(c); });
+  return e;
+}
+const TRACK_MARKS = ['', '/', '✕', '✱'];
+function ladderLabel(f, n) { const l = f.ladder && f.ladder[String(n)]; return l ? l + ' (' + (n >= 0 ? '+' : '') + n + ')' : (n >= 0 ? '+' : '') + n; }
+function numInput(ctx) {
+  const f = ctx.field;
+  const i = h('input', { type: 'number', id: ctx.inputId, step: f.step || 1, min: f.min, max: typeof f.max === 'number' ? f.max : null, 'aria-label': f.label });
+  i.value = ctx.value;
+  i.addEventListener('change', () => ctx.set(i.value === '' ? 0 : Number(i.value)));
+  return i;
+}
+registerWidget('number', { render: numInput, update(el, v) { if (document.activeElement !== el) el.value = v; } });
+registerWidget('percent', {
+  render(ctx) {
+    const wrap = h('span', { class: 'use-pct' }, [numInput(ctx), h('small')]);
+    this.update(wrap, ctx.value);
+    return wrap;
+  },
+  update(el, v) { const i = el.querySelector('input'); if (document.activeElement !== i) i.value = v; el.querySelector('small').textContent = '½ ' + Math.floor(v / 2) + ' · ⅕ ' + Math.floor(v / 5); },
+});
+registerWidget('dots', {
+  render(ctx) {
+    const f = ctx.field;
+    const max = typeof f.max === 'number' ? f.max : 5;
+    const wrap = h('span', { class: 'use-dots', role: 'radiogroup', 'aria-label': f.label });
+    for (let k = 1; k <= max; k++) {
+      const b = h('button', { type: 'button', role: 'radio', 'aria-label': f.label + ' ' + k, title: String(k) });
+      b.addEventListener('click', () => { const cur = ctx.get(); ctx.set(cur === k ? k - 1 : k); });
+      b.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowRight' || e.key === 'ArrowUp') { e.preventDefault(); ctx.set(Math.min(max, ctx.get() + 1)); }
+        if (e.key === 'ArrowLeft' || e.key === 'ArrowDown') { e.preventDefault(); ctx.set(Math.max(f.min || 0, ctx.get() - 1)); }
+      });
+      wrap.append(b);
+    }
+    this.update(wrap, ctx.value);
+    return wrap;
+  },
+  update(el, v) { [...el.children].forEach((b, i) => { b.classList.toggle('on', i < v); b.setAttribute('aria-checked', String(i + 1 === v)); b.tabIndex = i + 1 === Math.max(1, v) ? 0 : -1; }); },
+});
+registerWidget('counter', {
+  render(ctx) {
+    const b = h('b', { 'aria-live': 'polite' });
+    const wrap = h('span', { class: 'use-counter' }, [
+      h('button', { type: 'button', 'aria-label': 'Decrease ' + ctx.field.label, text: '−', onclick: () => ctx.set(ctx.get() - 1) }), b,
+      h('button', { type: 'button', 'aria-label': 'Increase ' + ctx.field.label, text: '+', onclick: () => ctx.set(ctx.get() + 1) }),
+    ]);
+    b.textContent = ctx.value;
+    return wrap;
+  },
+  update(el, v) { el.querySelector('b').textContent = v; },
+});
+registerWidget('text', { render(ctx) { const i = h('input', { type: 'text', id: ctx.inputId, 'aria-label': ctx.field.label, placeholder: ctx.field.hint || '' }); i.value = ctx.value; i.addEventListener('change', () => ctx.set(i.value)); return i; }, update(el, v) { if (document.activeElement !== el) el.value = v; }, wide: true });
+registerWidget('textarea', { render(ctx) { const i = h('textarea', { id: ctx.inputId, 'aria-label': ctx.field.label, placeholder: ctx.field.hint || '' }); i.value = ctx.value; i.addEventListener('change', () => ctx.set(i.value)); return i; }, update(el, v) { if (document.activeElement !== el) el.value = v; }, wide: true });
+registerWidget('select', {
+  render(ctx) {
+    const s = h('select', { id: ctx.inputId, 'aria-label': ctx.field.label });
+    (ctx.field.options || []).forEach((o) => s.append(h('option', { value: o.value, text: o.label })));
+    s.value = ctx.value;
+    s.addEventListener('change', () => ctx.set(s.value));
+    return s;
+  },
+  update(el, v) { el.value = v; },
+});
+registerWidget('toggle', { render(ctx) { const i = h('input', { type: 'checkbox', id: ctx.inputId, 'aria-label': ctx.field.label }); i.checked = !!ctx.value; i.addEventListener('change', () => ctx.set(i.checked)); return i; }, update(el, v) { el.checked = !!v; } });
+registerWidget('die', {
+  render(ctx) {
+    const f = ctx.field;
+    const s = h('select', { id: ctx.inputId, 'aria-label': f.label });
+    f.steps.forEach((st) => s.append(h('option', { value: st, text: f.stepLabels && f.stepLabels[st] ? f.stepLabels[st] + ' (' + st.toUpperCase() + ')' : st })));
+    s.value = ctx.value;
+    s.addEventListener('change', () => ctx.set(s.value));
+    return s;
+  },
+  update(el, v) { el.value = v; },
+});
+registerWidget('ladder', {
+  render(ctx) {
+    const f = ctx.field;
+    const s = h('select', { id: ctx.inputId, 'aria-label': f.label });
+    const keys = Object.keys(f.ladder).map(Number).filter((n) => (f.min == null || n >= f.min) && (f.max == null || typeof f.max !== 'number' || n <= f.max)).sort((a, b) => b - a);
+    keys.forEach((n) => s.append(h('option', { value: n, text: ladderLabel(f, n) })));
+    s.value = ctx.value;
+    s.addEventListener('change', () => ctx.set(Number(s.value)));
+    return s;
+  },
+  update(el, v) { el.value = String(v); },
+});
+registerWidget('track', {
+  render(ctx) {
+    const wrap = h('span', { class: 'use-track', role: 'group', 'aria-label': ctx.field.label });
+    this.update(wrap, ctx.value, ctx);
+    return wrap;
+  },
+  update(el, v, ctx) {
+    const f = ctx.field;
+    const states = f.states || ['marked'];
+    const arr = Array.isArray(v) ? v : [];
+    while (el.children.length > arr.length) el.lastChild.remove();
+    while (el.children.length < arr.length) {
+      const i = el.children.length;
+      const b = h('button', { type: 'button', class: 'use-box' });
+      b.addEventListener('click', (e) => {
+        const cur = ctx.get()[i] || 0;
+        const nextState = e.shiftKey ? 0 : (cur + 1) % (states.length + 1);
+        ctx.markTrack(i, nextState);
+      });
+      el.append(b);
+    }
+    arr.forEach((s, i) => {
+      const b = el.children[i];
+      b.className = 'use-box s' + s;
+      b.textContent = s ? (states.length === 1 ? '✕' : TRACK_MARKS[Math.min(s, 3)]) : '';
+      b.title = (s ? states[s - 1] : 'empty') + ' — click to cycle' + (states.length > 1 ? ' (' + states.join(' → ') + ')' : '') + ', shift-click clears';
+      b.setAttribute('aria-label', f.label + ' box ' + (i + 1) + ': ' + (s ? states[s - 1] : 'empty'));
+    });
+  },
+});
+registerWidget('clock', {
+  render(ctx) {
+    const NS = 'http://www.w3.org/2000/svg';
+    const svg = document.createElementNS(NS, 'svg');
+    svg.setAttribute('viewBox', '-22 -22 44 44');
+    svg.setAttribute('class', 'use-clock');
+    svg.setAttribute('role', 'group');
+    svg.setAttribute('aria-label', ctx.field.label);
+    svg._ctx = ctx;
+    this.update(svg, ctx.value, ctx);
+    return svg;
+  },
+  update(svg, v, ctx) {
+    const n = Math.max(1, ctx.size());
+    if (svg._n !== n) {
+      svg.textContent = '';
+      for (let i = 0; i < n; i++) {
+        const a0 = (i / n) * 2 * Math.PI - Math.PI / 2, a1 = ((i + 1) / n) * 2 * Math.PI - Math.PI / 2;
+        const p = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+        const r = 20;
+        p.setAttribute('d', `M0 0 L${(r * Math.cos(a0)).toFixed(2)} ${(r * Math.sin(a0)).toFixed(2)} A${r} ${r} 0 0 1 ${(r * Math.cos(a1)).toFixed(2)} ${(r * Math.sin(a1)).toFixed(2)} Z`);
+        p.setAttribute('tabindex', '0');
+        p.setAttribute('role', 'button');
+        p.addEventListener('click', () => { const cur = ctx.get(); ctx.set(cur === i + 1 ? i : i + 1); });
+        p.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); const cur = ctx.get(); ctx.set(cur === i + 1 ? i : i + 1); } });
+        svg.append(p);
+      }
+      svg._n = n;
+    }
+    [...svg.children].forEach((p, i) => { p.classList.toggle('on', i < v); p.setAttribute('aria-label', 'segment ' + (i + 1) + (i < v ? ' filled' : ' empty')); });
+  },
+});
+registerWidget('list', {
+  wide: true,
+  render(ctx) {
+    const wrap = h('div', { class: 'use-list' });
+    this.update(wrap, ctx.value, ctx);
+    return wrap;
+  },
+  update(el, v, ctx) {
+    const f = ctx.field;
+    if (el.contains(document.activeElement) && el._len === v.length) return;
+    el.textContent = '';
+    el._len = v.length;
+    v.forEach((item, idx) => {
+      const row = h('div', { class: 'use-row' });
+      f.item.fields.forEach((sf) => {
+        const isNum = sf.type === 'number' || sf.type === 'dots';
+        const inp = h('input', { type: isNum ? 'number' : 'text', 'aria-label': sf.label, placeholder: sf.label });
+        inp.value = item[sf.id];
+        inp.addEventListener('change', () => { const next = clone(ctx.get()); next[idx][sf.id] = isNum ? Number(inp.value) : inp.value; ctx.set(next); });
+        row.append(inp);
+      });
+      row.append(h('button', { type: 'button', title: 'Remove', 'aria-label': 'Remove entry', text: '✕', onclick: () => { const next = clone(ctx.get()); next.splice(idx, 1); ctx.set(next); } }));
+      el.append(row);
+    });
+    el.append(h('button', { type: 'button', class: 'use-btn', text: '+ Add ' + (f.itemLabel || 'entry'), onclick: () => { const next = clone(ctx.get()); const o = {}; f.item.fields.forEach((sf) => { o[sf.id] = sf.type === 'number' || sf.type === 'dots' ? 0 : ''; }); next.push(o); ctx.set(next); } }));
+  },
+});
+registerWidget('derived', {
+  render(ctx) { const o = h('output', { class: 'use-out', 'aria-live': 'polite' }); this.update(o, ctx.value, ctx); return o; },
+  update(el, v, ctx) {
+    const err = ctx.error();
+    el.classList.toggle('err', !!err);
+    const f = ctx.field;
+    el.textContent = err ? '⚠ ' + err : f.ladder && typeof v === 'number' ? ladderLabel(f, v) : typeof v === 'boolean' ? (v ? '✓ ' + (f.trueLabel || 'Yes') : (f.falseLabel || '—')) : (f.prefix || '') + formatValue(v) + (f.suffix || '');
+  },
+});
+
+function renderSheet(sheet, mount, opts) {
+  opts = Object.assign({ rollLog: true, inspector: true, effects: true, header: true, compact: false }, opts || {});
+  const doc = mount.ownerDocument;
+  injectCss(doc);
+  const def = sheet.system;
+  const rootEl = h('div', { class: 'use-sheet', 'data-font': def.theme.font || 'sans', 'data-system': def.id });
+  rootEl.style.setProperty('--u-accent', def.theme.accent || '#d9a441');
+  rootEl.style.setProperty('--u-accent2', def.theme.accent2 || '#7c5cff');
+  if (opts.header) rootEl.append(h('div', { class: 'use-head' }, [h('h3', { text: def.name }), h('span', { class: 'use-chip', text: def.family }), h('span', { class: 'use-sp' }), h('span', { class: 'use-chip', text: 'v' + def.version })]));
+  const side = opts.rollLog || opts.inspector || opts.effects;
+  const body = h('div', { class: 'use-body' + (side ? '' : ' no-side') });
+  const main = h('div', { class: 'use-main' });
+  body.append(main);
+  rootEl.append(body);
+  const views = new Map();
+  let uid = 0;
+  const idp = 'u' + Math.random().toString(36).slice(2, 7);
+  let inspector, logEl, notes;
+  def.sections.forEach((sec) => {
+    const visible = sec.fields.filter((f) => !f.hidden);
+    if (!visible.length) return;
+    const grid = h('div', { class: 'use-grid' });
+    grid.style.setProperty('--cols', sec.columns || (visible.length > 8 ? 3 : 2));
+    visible.forEach((f) => {
+      const type = f.formula ? 'derived' : f.type;
+      const w = WIDGETS.get(type) || WIDGETS.get('number');
+      const inputId = idp + '-' + (++uid);
+      const ctx = {
+        field: f, sheet, inputId, get value() { return sheet.get(f.id); },
+        get: () => sheet.get(f.id), set: (v) => { try { sheet.set(f.id, v); } catch (e) { note(e.message, 'danger'); } },
+        markTrack: (i, s) => sheet.markTrack(f.id, i, s), error: () => sheet.error(f.id),
+        size: () => (Array.isArray(sheet.get(f.id)) ? sheet.get(f.id).length : sheet.evaluate(typeof f.size === 'string' ? f.size : String(f.size || 4))),
+      };
+      const el = w.render.call(w, ctx);
+      const wide = w.wide || f.wide;
+      const lbl = ['number', 'text', 'textarea', 'select', 'die', 'ladder', 'toggle'].includes(type)
+        ? h('label', { for: inputId, text: f.label, title: f.hint || '' }) : h('span', { class: 'use-l', text: f.label, title: f.hint || '' });
+      const row = h('div', { class: 'use-f' + (f.formula ? ' derived' : '') + (wide ? ' wide' : ''), 'data-field': f.id, 'data-kind': f.formula ? 'derived' : 'source' }, [lbl, el]);
+      const rollDef = def.rolls.find((r) => r.id === f.id && r.fieldRoll);
+      if (rollDef) row.append(h('button', { type: 'button', class: 'use-rollbtn', title: 'Roll ' + f.label, text: '🎲', onclick: () => doRoll(rollDef.id) }));
+      lbl.addEventListener('click', (e) => { if (inspector) { e.preventDefault(); inspect(f.id); } });
+      grid.append(row);
+      views.set(f.id, { w, el, row, ctx });
+    });
+    main.append(h('section', { class: 'use-sec', 'data-section': sec.id }, [h('h4', { text: sec.title }), grid]));
+  });
+  const fxBoxes = new Map();
+  if (side) {
+    const aside = h('div', { class: 'use-side' });
+    const rolls = def.rolls.filter((r) => !r.fieldRoll && !r.hidden);
+    if (opts.rollLog) {
+      if (rolls.length) {
+        const box = h('div', { class: 'use-rolls' });
+        rolls.forEach((r) => box.append(h('button', { type: 'button', class: 'use-btn', text: '🎲 ' + r.label, onclick: () => doRoll(r.id) })));
+        aside.append(h('div', { class: 'use-panel' }, [h('h5', { text: 'Rolls' }), box]));
+      }
+    }
+    if (opts.effects && def.effects.length) {
+      const fx = h('div', { class: 'use-fx' });
+      def.effects.forEach((e) => {
+        const cb = h('input', { type: 'checkbox' });
+        cb.checked = sheet.effects().some((x) => x.id === e.id && x.active);
+        fxBoxes.set(e.id, cb);
+        cb.addEventListener('change', () => sheet.toggleEffect(e.id, cb.checked));
+        fx.append(h('label', { title: e.note || e.modifiers.map((m) => m.target + ' ' + m.op + ' ' + m.value).join(', ') }, [cb, doc.createTextNode(e.label)]));
+      });
+      aside.append(h('div', { class: 'use-panel' }, [h('h5', { text: 'Effects' }), fx]));
+    }
+    if (opts.inspector) {
+      inspector = h('div', { class: 'use-insp' }, [h('span', { class: 'muted', text: 'Click any label to see its formula, inputs and dependents.' })]);
+      aside.append(h('div', { class: 'use-panel' }, [h('h5', { text: 'Inspector' }), inspector]));
+    }
+    if (opts.rollLog) {
+      notes = h('div');
+      logEl = h('div', { class: 'use-log', 'aria-live': 'polite' }, [h('small', { class: 'muted', text: 'Roll results appear here.' })]);
+      aside.append(h('div', { class: 'use-panel' }, [h('h5', { text: 'Roll log' }), notes, logEl]));
+    }
+    body.append(aside);
+  }
+  function note(msg, tone) {
+    if (!notes) return;
+    const n = h('div', { class: 'use-note ' + (tone || ''), text: msg });
+    notes.prepend(n);
+    while (notes.children.length > 3) notes.lastChild.remove();
+  }
+  function doRoll(id) { try { sheet.roll(id); } catch (e) { note(e.message, 'danger'); } }
+  function renderResult(r) {
+    if (!logEl) return;
+    const placeholder = logEl.querySelector('small.muted');
+    if (placeholder) placeholder.remove();
+    const so = r.spec.options || {};
+    const succOn = so.successOn == null ? 6 : so.successOn;
+    const dice = h('div', { class: 'd' });
+    r.dice.forEach((d) => {
+      const isSucc = r.spec.resolver === 'pool' ? d.value >= succOn : d.kept;
+      const face = d.sides === 'F' ? (d.value > 0 ? '+' : d.value < 0 ? '−' : '0') : (d.sign === -1 ? '−' : '') + d.value;
+      dice.append(h('span', { class: 'use-die' + (isSucc ? ' succ' : '') + (d.tag ? ' tag' : '') + (d.dropped ? ' drop' : '') + (d.exploded ? ' x' : ''), title: 'd' + d.sides + (d.tag ? ' · ' + d.tag : '') + (d.exploded ? ' · bonus die' : '') + (d.rerolled ? ' · rerolled' : ''), text: face }));
+    });
+    const entry = h('div', { class: 'use-entry' }, [
+      h('div', { class: 't', text: r.label }),
+      h('small', { text: USE.dice.describe(r.spec) }),
+      dice,
+      h('span', { class: 'use-badge ' + r.outcome.tone, text: r.outcome.label }),
+    ]);
+    if (sheet.canPush(r)) {
+      const pb = h('button', { type: 'button', class: 'use-btn', style: 'margin-left:6px', text: '↻ ' + (r.push.label || 'Push') });
+      pb.addEventListener('click', () => { pb.disabled = true; try { sheet.push(r); } catch (e) { note(e.message, 'danger'); } });
+      entry.append(pb);
+    }
+    logEl.prepend(entry);
+    while (logEl.children.length > 30) logEl.lastChild.remove();
+  }
+  function inspect(id) {
+    if (!inspector) return;
+    const x = sheet.explain(id);
+    if (!x) return;
+    inspector.textContent = '';
+    inspector.append(h('div', null, [h('b', { text: x.label }), h('span', { class: 'muted', text: '  ' + x.kind + ' · ' + x.type })]));
+    if (x.formula) inspector.append(h('div', { style: 'margin-top:4px' }, [h('code', { text: x.formula })]));
+    if (x.size) inspector.append(h('div', { style: 'margin-top:4px' }, [h('span', { class: 'muted', text: 'size = ' }), h('code', { text: x.size })]));
+    inspector.append(h('div', { style: 'margin-top:4px' }, [h('span', { class: 'muted', text: 'value: ' }), h('b', { text: formatValue(Array.isArray(x.value) && sheet.system.fieldIndex[id].type === 'track' ? filledText(x.value) : x.value) })]));
+    if (x.modifiers.length) inspector.append(h('div', { class: 'muted', text: 'modifiers: ' + x.modifiers.map((m) => (m.label || m.effect) + ' ' + m.op + ' ' + m.value).join('; ') }));
+    if (x.deps.length) inspector.append(h('div', { class: 'muted', text: 'reads: ' + x.deps.join(', ') }));
+    if (x.dependents.length) inspector.append(h('div', { class: 'muted', text: 'feeds: ' + x.dependents.join(', ') }));
+    if (x.error) inspector.append(h('div', { class: 'use-note danger', text: x.error }));
+    highlight(id);
+  }
+  function filledText(arr) { return arr.filter((s) => s > 0).length + ' / ' + arr.length + ' marked'; }
+  function highlight(id) {
+    views.forEach((v) => v.row.classList.remove('hl-self', 'hl-dep', 'hl-out'));
+    if (!id) return;
+    const x = sheet.explain(id);
+    if (!x) return;
+    const mark = (ids, cls, seen) => ids.forEach((d) => { if (seen.has(d)) return; seen.add(d); const v = views.get(d); if (v) v.row.classList.add(cls); });
+    const up = new Set(), down = new Set();
+    (function walkUp(i) { sheet.explain(i).deps.forEach((d) => { if (!up.has(d)) { up.add(d); walkUp(d); } }); })(id);
+    (function walkDown(i) { sheet.explain(i).dependents.forEach((d) => { if (!down.has(d)) { down.add(d); walkDown(d); } }); })(id);
+    mark([...up], 'hl-dep', new Set());
+    mark([...down], 'hl-out', new Set());
+    const self = views.get(id);
+    if (self) self.row.classList.add('hl-self');
+  }
+  const offs = [
+    sheet.on('effects', (list) => { list.forEach((x) => { const cb = fxBoxes.get(x.id); if (cb) cb.checked = x.active; }); }),
+    sheet.on('change', (e) => {
+      e.changed.forEach((id) => {
+        const v = views.get(id);
+        if (!v) return;
+        v.w.update.call(v.w, v.el, sheet.get(id), v.ctx);
+        v.row.classList.remove('use-flash'); void v.row.offsetWidth; v.row.classList.add('use-flash');
+      });
+    }),
+    sheet.on('roll', renderResult),
+    sheet.on('notify', (n) => note(n.message, n.tone)),
+  ];
+  // refresh derived fields that errored at render time
+  views.forEach((v, id) => { if (sheet.error(id)) v.w.update.call(v.w, v.el, sheet.get(id), v.ctx); });
+  mount.append(rootEl);
+  return {
+    root: rootEl, highlight, inspect,
+    destroy() { offs.forEach((f) => f()); rootEl.remove(); },
+  };
+}
+USE.ui = { registerWidget, widgets: WIDGETS, renderSheet, css: UI_CSS, injectCss, ladderLabel };
+
+root.USE = USE;
+if (typeof module !== 'undefined' && module.exports) module.exports = USE;
+})(typeof window !== 'undefined' ? window : globalThis);
+
+/* =========================================================================
+   USE built-in system definitions — pure configuration, zero engine code.
+   Mechanics are summarised for engineering education; names are used
+   nominatively. Tables are illustrative paraphrases, not rulebook text.
+   ========================================================================= */
+(function (USE) {
+'use strict';
+const dots = (id, def, max, extra) => Object.assign({ id, type: 'dots', max: max || 5, default: def == null ? 0 : def }, extra || {});
+const num = (id, def, extra) => Object.assign({ id, type: 'number', default: def }, extra || {});
+const die = (id, def, extra) => Object.assign({ id, type: 'die', default: def }, extra || {});
+const pct = (id, def, extra) => Object.assign({ id, type: 'percent', default: def, max: 99 }, extra || {});
+const derived = (id, formula, extra) => Object.assign({ id, type: 'derived', formula }, extra || {});
+
+/* ---------------------------------------------------------------- VTM5 */
+const vtmOutcomes = [
+  { when: 'crit && specialTens > 0', label: 'Messy critical ({successes} successes)', tone: 'warn' },
+  { when: 'successes == 0 && specialOnes > 0', label: 'Bestial failure', tone: 'danger' },
+  { when: 'crit', label: 'Critical success ({successes} successes)', tone: 'ok' },
+  { when: 'successes > 0', label: '{successes} success' + '{successes == 1 ? "" : "es"}', tone: 'ok' },
+  { label: 'Failure', tone: 'danger' },
+];
+const vtmRoll = (id, label, a, s, physical) => ({
+  id, label,
+  formula: 'successes(d10, dicePool(' + a + ', ' + s + ', surge)' + (physical ? ' - (impaired ? 2 : 0)' : '') + ')',
+  special: { count: 'hunger', tag: 'hunger', replace: true },
+  options: { critPairs: true },
+  outcomes: vtmOutcomes,
+  push: { label: 'Willpower reroll (≤3 dice)', max: 3, excludeTag: 'hunger' },
+});
+const VTM5 = {
+  id: 'vtm5', name: 'Vampire: The Masquerade 5e', family: 'dicepool', version: '1.2.0',
+  description: 'd10 dice pools (Attribute + Skill), successes on 6+, pairs of 10s are criticals, Hunger dice replace normal dice and colour the outcome.',
+  dice: { die: 10, successOn: 6 },
+  theme: { accent: '#c8243b', accent2: '#8f7bff', font: 'serif' },
+  demo: { field: 'stamina', from: 2, to: 3 },
+  sections: [
+    { id: 'identity', title: 'Identity', columns: 2, fields: [
+      { id: 'name', type: 'text', default: 'Mara Voss' },
+      { id: 'clan', type: 'select', options: ['Brujah', 'Gangrel', 'Malkavian', 'Nosferatu', 'Toreador', 'Tremere', 'Ventrue', 'Banu Haqim', 'Hecata', 'Lasombra', 'The Ministry', 'Ravnos', 'Salubri', 'Tzimisce', 'Caitiff', 'Thin-blood'], default: 'Toreador' },
+      dots('bloodPotency', 1, 10, { label: 'Blood Potency' }),
+      { id: 'concept', type: 'text', default: 'Gallery owner with debts' },
+    ] },
+    { id: 'attributes', title: 'Attributes', columns: 3, fields: [
+      dots('strength', 2, 5, { min: 1 }), dots('charisma', 3, 5, { min: 1 }), dots('intelligence', 2, 5, { min: 1 }),
+      dots('dexterity', 3, 5, { min: 1 }), dots('manipulation', 2, 5, { min: 1 }), dots('wits', 3, 5, { min: 1 }),
+      dots('stamina', 2, 5, { min: 1 }), dots('composure', 3, 5, { min: 1 }), dots('resolve', 2, 5, { min: 1 }),
+    ] },
+    { id: 'skills', title: 'Skills', columns: 3, fields: [
+      dots('athletics', 1), dots('animalKen', 0), dots('academics', 1),
+      dots('brawl', 2), dots('etiquette', 2), dots('awareness', 2),
+      dots('craft', 0), dots('insight', 2), dots('finance', 1),
+      dots('drive', 1), dots('intimidation', 1), dots('investigation', 1),
+      dots('firearms', 1), dots('leadership', 0), dots('medicine', 0),
+      dots('larceny', 0), dots('performance', 1), dots('occult', 1),
+      dots('melee', 0), dots('persuasion', 3), dots('politics', 1),
+      dots('stealth', 2), dots('streetwise', 2), dots('science', 0),
+      dots('survival', 0), dots('subterfuge', 2), dots('technology', 1),
+    ] },
+    { id: 'trackers', title: 'Trackers', columns: 2, fields: [
+      { id: 'health', type: 'track', size: 'stamina + 3', states: ['superficial', 'aggravated'], hint: 'Health = Stamina + 3' },
+      { id: 'willpower', type: 'track', size: 'composure + resolve', states: ['superficial', 'aggravated'], hint: 'Willpower = Composure + Resolve' },
+      dots('hunger', 1, 5),
+      dots('humanity', 7, 10),
+      { id: 'surge', type: 'number', default: 0, hidden: true },
+    ] },
+    { id: 'derived', title: 'At a glance', columns: 2, fields: [
+      derived('healthBoxes', 'size(health)', { label: 'Health boxes' }),
+      derived('impaired', 'filled(health) >= size(health)', { label: 'Impaired (−2 physical)', trueLabel: 'Impaired' }),
+      derived('brawlPool', 'dicePool(strength, brawl, surge) - (impaired ? 2 : 0)', { label: 'Strength + Brawl' }),
+      derived('endurePool', 'dicePool(stamina, resolve, surge) - (impaired ? 2 : 0)', { label: 'Stamina + Resolve' }),
+      derived('socialPool', 'dicePool(charisma, persuasion, surge)', { label: 'Charisma + Persuasion' }),
+      derived('surgeDice', '1 + ceil(bloodPotency / 2)', { label: 'Blood Surge bonus (illustrative)' }),
+    ] },
+    { id: 'disciplines', title: 'Disciplines', fields: [
+      { id: 'disciplines', type: 'list', item: { fields: [{ id: 'name', type: 'text' }, { id: 'dots', type: 'number' }] }, default: [{ name: 'Auspex', dots: 2 }, { name: 'Presence', dots: 1 }], itemLabel: 'discipline' },
+      derived('disciplineDots', 'sumOf(disciplines, "dots")', { label: 'Total discipline dots' }),
+    ] },
+  ],
+  rolls: [
+    vtmRoll('brawlRoll', 'Strength + Brawl', 'strength', 'brawl', true),
+    vtmRoll('enduranceRoll', 'Stamina + Resolve', 'stamina', 'resolve', true),
+    vtmRoll('firearmsRoll', 'Dexterity + Firearms', 'dexterity', 'firearms', true),
+    vtmRoll('persuasionRoll', 'Charisma + Persuasion', 'charisma', 'persuasion', false),
+    vtmRoll('awarenessRoll', 'Wits + Awareness', 'wits', 'awareness', false),
+    { id: 'rouse', label: 'Rouse check', formula: 'successes(d10, 1)', outcomes: [{ when: 'successes > 0', label: 'No Hunger gained', tone: 'ok' }, { label: 'Hunger rises', tone: 'danger' }] },
+  ],
+  effects: [
+    { id: 'bloodSurge', label: 'Blood Surge', note: 'Adds dice to the next roll — amount by Blood Potency (illustrative).', modifiers: [{ target: 'surge', op: 'add', value: 'surgeDice' }] },
+  ],
+  rules: [
+    { id: 'impairedRule', on: 'change', when: 'impaired', notify: 'Health track is full — the character is Impaired (−2 dice to physical pools).', tone: 'danger' },
+    { id: 'rouseFail', on: 'roll', when: 'rollId == "rouse" && successes == 0', set: { hunger: 'min(hunger + 1, 5)' }, notify: 'Rouse check failed: Hunger is now {min(hunger + 1, 5)}.', tone: 'warn' },
+    { id: 'bestial', on: 'roll', when: 'successes == 0 && specialOnes > 0', notify: 'Bestial failure — the Beast takes the wheel (a Hunger die showed 1).', tone: 'danger' },
+    { id: 'messy', on: 'roll', when: 'crit && specialTens > 0', notify: 'Messy critical — you win, but the Beast decides how.', tone: 'warn' },
+  ],
+};
+
+/* ---------------------------------------------------------------- Alien RPG */
+const alienOutcomes = [
+  { when: 'specialOnes > 0 && successes > 0', label: '{successes} success(es) — but a stress die shows 1: PANIC', tone: 'warn' },
+  { when: 'specialOnes > 0', label: 'Failure — and PANIC', tone: 'danger' },
+  { when: 'successes > 0', label: '{successes} success' + '{successes == 1 ? "" : "es"}', tone: 'ok' },
+  { label: 'Failure — you may push', tone: 'danger' },
+];
+const alienRoll = (id, label, a, s) => ({
+  id, label, formula: 'successes(d6, dicePool(' + a + ', ' + s + ', gearBonus))',
+  special: { count: 'stress', tag: 'stress', replace: false }, outcomes: alienOutcomes,
+  push: { label: 'Push (+1 Stress)', addSpecial: 1, set: { stress: 'min(stress + 1, 10)' } },
+});
+const ALIEN = {
+  id: 'alien', name: 'Alien RPG (Year Zero Engine)', family: 'dicepool', version: '1.0.0',
+  description: 'd6 pools (Attribute + Skill + gear), 6s are successes. Stress adds extra dice that help — and a 1 on any of them triggers a Panic roll.',
+  dice: { die: 6, successOn: 6 },
+  theme: { accent: '#59d66b', accent2: '#e0b44a', font: 'mono' },
+  demo: { field: 'strength', from: 3, to: 4 },
+  sections: [
+    { id: 'personnel', title: 'Personnel file', columns: 2, fields: [
+      { id: 'name', type: 'text', default: 'R. Okonkwo' },
+      { id: 'career', type: 'select', options: ['Colonial Marine', 'Colonial Marshal', 'Company Agent', 'Kid', 'Medic', 'Officer', 'Pilot', 'Roughneck', 'Scientist'], default: 'Roughneck' },
+      { id: 'agenda', type: 'textarea', default: 'Get the crew home — and keep the bonus.' },
+      { id: 'signatureItem', type: 'text', label: 'Signature item', default: 'Dented thermos from Earth' },
+      { id: 'buddy', type: 'text', default: 'Ito' }, { id: 'rival', type: 'text', default: 'Vance' },
+    ] },
+    { id: 'attributes', title: 'Attributes', columns: 4, fields: [dots('strength', 3, 5, { min: 1 }), dots('agility', 3, 5, { min: 1 }), dots('wits', 4, 5, { min: 1 }), dots('empathy', 2, 5, { min: 1 })] },
+    { id: 'skills', title: 'Skills', columns: 3, fields: [
+      dots('heavyMachinery', 3), dots('closeCombat', 1), dots('stamina', 2),
+      dots('mobility', 1), dots('piloting', 0), dots('rangedCombat', 1),
+      dots('observation', 2), dots('survival', 1), dots('comtech', 2),
+      dots('command', 0), dots('manipulation', 0), dots('medicalAid', 1),
+    ] },
+    { id: 'condition', title: 'Condition', columns: 2, fields: [
+      { id: 'health', type: 'track', size: 'strength', states: ['damage'], hint: 'Health = Strength' },
+      { id: 'stress', type: 'counter', default: 0, min: 0, max: 10, label: 'Stress level' },
+      { id: 'radiation', type: 'counter', default: 0, min: 0, max: 10 },
+      { id: 'gearBonus', type: 'counter', default: 0, min: 0, max: 3, label: 'Gear bonus (this roll)' },
+      derived('broken', 'filled(health) >= size(health)', { label: 'Broken', trueLabel: 'Broken — roll for critical injury' }),
+      derived('carry', 'strength * 2', { label: 'Carry capacity (rows)' }),
+    ] },
+    { id: 'pools', title: 'Pools', columns: 2, fields: [
+      derived('closeCombatPool', 'dicePool(strength, closeCombat)', { label: 'Close Combat' }),
+      derived('heavyMachineryPool', 'dicePool(strength, heavyMachinery)', { label: 'Heavy Machinery' }),
+      derived('observationPool', 'dicePool(wits, observation)', { label: 'Observation' }),
+      derived('stressDice', 'stress', { label: 'Stress dice added to every roll' }),
+    ] },
+    { id: 'talents', title: 'Talents & gear', fields: [
+      { id: 'talents', type: 'list', item: { fields: [{ id: 'name', type: 'text' }, { id: 'note', type: 'text' }] }, default: [{ name: 'True Grit', note: 'career talent' }], itemLabel: 'talent' },
+    ] },
+  ],
+  rolls: [
+    alienRoll('heavyRoll', 'Heavy Machinery', 'strength', 'heavyMachinery'),
+    alienRoll('closeRoll', 'Close Combat', 'strength', 'closeCombat'),
+    alienRoll('rangedRoll', 'Ranged Combat', 'agility', 'rangedCombat'),
+    alienRoll('observeRoll', 'Observation', 'wits', 'observation'),
+    alienRoll('comtechRoll', 'Comtech', 'wits', 'comtech'),
+    { id: 'panic', label: 'Panic roll', formula: 'rollSum(d6 + stress)', outcomes: [
+      { when: 'total <= 6', label: '{total}: holding it together', tone: 'ok' },
+      { when: 'total <= 9', label: '{total}: shaken — minor setback (illustrative band)', tone: 'warn' },
+      { when: 'total <= 12', label: '{total}: rattled — lose your next action (illustrative band)', tone: 'warn' },
+      { when: 'total <= 14', label: '{total}: breaking — flee or freeze (illustrative band)', tone: 'danger' },
+      { label: '{total}: overwhelmed — out of action (illustrative band)', tone: 'danger' },
+    ] },
+  ],
+  rules: [
+    { id: 'panicTrigger', on: 'roll', when: 'specialOnes > 0 && rollId != "panic"', notify: 'A stress die rolled 1 — Panic roll (d6 + Stress {stress}). Use your rulebook\'s panic table.', tone: 'danger', roll: 'panic' },
+    { id: 'brokenRule', on: 'change', when: 'broken', notify: 'Health is 0 — Broken. Roll a critical injury.', tone: 'danger' },
+  ],
+};
+
+/* ---------------------------------------------------------------- Shadowrun 5e */
+const SR5 = {
+  id: 'shadowrun5', name: 'Shadowrun 5e', family: 'dicepool', version: '1.0.0',
+  description: 'd6 pools (Attribute + Skill), hits on 5–6, capped by limits; glitches when more than half the dice show 1. Condition monitors size from Body and Willpower.',
+  dice: { die: 6, successOn: 5 },
+  theme: { accent: '#ff4fa3', accent2: '#2fe6d0', font: 'mono' },
+  demo: { field: 'body', from: 4, to: 5 },
+  sections: [
+    { id: 'runner', title: 'Runner', columns: 2, fields: [{ id: 'name', type: 'text', default: 'Kestrel' }, { id: 'metatype', type: 'select', options: ['Human', 'Elf', 'Dwarf', 'Ork', 'Troll'], default: 'Ork' }] },
+    { id: 'attributes', title: 'Attributes', columns: 3, fields: [
+      num('body', 4, { min: 1, max: 12 }), num('agility', 5, { min: 1, max: 12 }), num('reaction', 4, { min: 1, max: 12 }),
+      num('strength', 4, { min: 1, max: 12 }), num('willpower', 3, { min: 1, max: 12 }), num('logic', 3, { min: 1, max: 12 }),
+      num('intuition', 4, { min: 1, max: 12 }), num('charisma', 2, { min: 1, max: 12 }), num('edge', 3, { min: 1, max: 7 }),
+      num('essence', 5.6, { min: 0, max: 6, step: 0.1, integer: false }), num('armor', 9, { min: 0 }), num('initiativeDice', 1, { min: 1, max: 5, label: 'Initiative dice' }),
+    ] },
+    { id: 'skills', title: 'Skills', columns: 3, fields: [num('pistols', 5, { min: 0, max: 12 }), num('automatics', 3, { min: 0, max: 12 }), num('unarmedCombat', 2, { min: 0, max: 12 }), num('sneaking', 4, { min: 0, max: 12 }), num('perception', 3, { min: 0, max: 12 }), num('etiquette', 2, { min: 0, max: 12 })] },
+    { id: 'limits', title: 'Limits & initiative', columns: 2, fields: [
+      derived('physicalLimit', 'ceil((2 * strength + body + reaction) / 3)', { label: 'Physical limit' }),
+      derived('mentalLimit', 'ceil((2 * logic + intuition + willpower) / 3)', { label: 'Mental limit' }),
+      derived('socialLimit', 'ceil((2 * charisma + willpower + ceil(essence)) / 3)', { label: 'Social limit' }),
+      derived('initiative', 'dice(initiativeDice, d6) + reaction + intuition', { label: 'Initiative' }),
+    ] },
+    { id: 'monitors', title: 'Condition monitors', columns: 1, fields: [
+      { id: 'physical', type: 'track', size: '8 + ceil(body / 2)', states: ['damage'], hint: '8 + ⌈Body/2⌉' },
+      { id: 'stun', type: 'track', size: '8 + ceil(willpower / 2)', states: ['damage'], hint: '8 + ⌈Willpower/2⌉' },
+      derived('physicalBoxes', 'size(physical)', { label: 'Physical boxes' }),
+      derived('woundMod', '-(floor(filled(physical) / 3) + floor(filled(stun) / 3))', { label: 'Wound modifier' }),
+      { id: 'edgePoints', type: 'counter', default: 3, min: 0, max: 7, label: 'Edge points' },
+    ] },
+    { id: 'pools', title: 'Pools', columns: 2, fields: [
+      derived('pistolsPool', 'dicePool(agility, pistols) + woundMod', { label: 'Agility + Pistols' }),
+      derived('soakPool', 'dicePool(body, armor)', { label: 'Soak (Body + Armor)' }),
+    ] },
+  ],
+  rolls: [
+    { id: 'pistolsRoll', label: 'Agility + Pistols', formula: 'successes(d6, dicePool(agility, pistols) + woundMod)', cap: 'physicalLimit', options: { glitch: true },
+      outcomes: [{ when: 'criticalGlitch', label: 'Critical glitch!', tone: 'danger' }, { when: 'glitch', label: '{successes} hit(s) — glitch', tone: 'warn' }, { when: 'successes > 0', label: '{successes} hit(s) (limit {physicalLimit})', tone: 'ok' }, { label: 'No hits', tone: 'danger' }],
+      push: { label: 'Second Chance (−1 Edge)', when: 'edgePoints > 0', set: { edgePoints: 'edgePoints - 1' } } },
+    { id: 'sneakRoll', label: 'Agility + Sneaking', formula: 'successes(d6, dicePool(agility, sneaking) + woundMod)', cap: 'physicalLimit', options: { glitch: true },
+      push: { label: 'Second Chance (−1 Edge)', when: 'edgePoints > 0', set: { edgePoints: 'edgePoints - 1' } } },
+    { id: 'pushLimit', label: 'Push the Limit: Pistols + Edge', formula: 'successes(d6, dicePool(agility, pistols, edge) + woundMod)', options: { glitch: true, explodeOn: 6 } },
+    { id: 'soakRoll', label: 'Soak damage', formula: 'successes(d6, dicePool(body, armor))', options: { glitch: true } },
+    { id: 'initRoll', label: 'Roll initiative', formula: 'rollSum(dice(initiativeDice, d6) + reaction + intuition)' },
+  ],
+  rules: [{ id: 'glitchNote', on: 'roll', when: 'glitch', notify: 'Glitch: more than half the dice showed 1.', tone: 'warn' }],
+};
+
+/* ---------------------------------------------------------------- Call of Cthulhu 7e */
+const cocOutcomes = [
+  { when: 'fumble', label: 'Fumble ({roll})', tone: 'danger' },
+  { when: 'critical', label: 'Critical success ({roll})', tone: 'ok' },
+  { when: 'extreme', label: 'Extreme success ({roll} ≤ {fifth})', tone: 'ok' },
+  { when: 'hard', label: 'Hard success ({roll} ≤ {half})', tone: 'ok' },
+  { when: 'success', label: 'Regular success ({roll} ≤ {target})', tone: 'ok' },
+  { label: 'Failure ({roll})', tone: 'danger' },
+];
+const cocOpts = { fumbleOn: 100, lowTargetFumbleFrom: 96, lowTargetBelow: 50 };
+const cocRoll = (id, label, skill) => ({ id, label, formula: 'percentile(' + skill + ', bonusDice)', options: cocOpts, outcomes: cocOutcomes, push: { label: 'Push the roll', all: true } });
+const COC7 = {
+  id: 'coc7', name: 'Call of Cthulhu 7e', family: 'percentile', version: '1.0.0',
+  description: 'Percentile roll-under. Every value carries Hard (½) and Extreme (⅕) thresholds; derived values come from characteristic sums and threshold tables.',
+  dice: { die: 100 },
+  theme: { accent: '#c9a96b', accent2: '#5f9e8f', font: 'serif' },
+  demo: { field: 'str', from: 60, to: 70 },
+  sections: [
+    { id: 'investigator', title: 'Investigator', columns: 2, fields: [{ id: 'name', type: 'text', default: 'Dr. Ada Whitcombe' }, { id: 'occupation', type: 'text', default: 'Antiquarian' }, num('age', 38, { min: 15, max: 90 })] },
+    { id: 'characteristics', title: 'Characteristics', columns: 4, fields: [pct('str', 60, { label: 'STR' }), pct('con', 55, { label: 'CON' }), pct('siz', 60, { label: 'SIZ' }), pct('dex', 50, { label: 'DEX' }), pct('app', 45, { label: 'APP' }), pct('int', 75, { label: 'INT' }), pct('pow', 60, { label: 'POW' }), pct('edu', 80, { label: 'EDU' })] },
+    { id: 'derivedStats', title: 'Derived', columns: 3, fields: [
+      derived('hp', 'floor((con + siz) / 10)', { label: 'Hit points' }),
+      derived('mp', 'floor(pow / 5)', { label: 'Magic points' }),
+      derived('damageBonus', 'band(str + siz, 64, -2, 84, -1, 124, 0, 164, d4, 204, d6, 2d6)', { label: 'Damage bonus' }),
+      derived('build', 'band(str + siz, 64, -2, 84, -1, 124, 0, 164, 1, 204, 2, 3)', { label: 'Build' }),
+      derived('mov', 'dex < siz && str < siz ? 7 : (dex > siz && str > siz ? 9 : 8)', { label: 'Move rate' }),
+      derived('maxSanity', '99 - cthulhuMythos', { label: 'Max sanity' }),
+      derived('fistDamage', 'd3 + damageBonus', { label: 'Fist damage' }),
+    ] },
+    { id: 'status', title: 'Status', columns: 2, fields: [
+      { id: 'hitPoints', type: 'track', size: 'hp', states: ['lost'], label: 'Hit points lost' },
+      pct('sanity', 60, { label: 'Sanity' }), pct('luck', 55, { label: 'Luck' }),
+      { id: 'bonusDice', type: 'number', default: 0, min: -2, max: 2, label: 'Bonus (+) / penalty (−) dice' },
+    ] },
+    { id: 'skills', title: 'Skills', columns: 3, fields: [pct('spotHidden', 60, { label: 'Spot Hidden' }), pct('libraryUse', 70, { label: 'Library Use' }), pct('psychology', 45), pct('fighting', 40, { label: 'Fighting (Brawl)' }), pct('firearms', 35, { label: 'Firearms (Handgun)' }), pct('occult', 40), pct('persuade', 35), pct('stealth', 30), pct('cthulhuMythos', 4, { label: 'Cthulhu Mythos' })] },
+  ],
+  rolls: [
+    cocRoll('spotRoll', 'Spot Hidden', 'spotHidden'), cocRoll('libraryRoll', 'Library Use', 'libraryUse'), cocRoll('fightRoll', 'Fighting (Brawl)', 'fighting'),
+    { id: 'sanityRoll', label: 'Sanity roll', formula: 'percentile(sanity)', options: cocOpts, outcomes: [{ when: 'success', label: 'Passed ({roll} ≤ {target}) — lose the smaller amount', tone: 'ok' }, { label: 'Failed ({roll}) — lose the larger amount', tone: 'danger' }] },
+    { id: 'luckRoll', label: 'Luck roll', formula: 'percentile(luck)', options: cocOpts, outcomes: cocOutcomes },
+    { id: 'fistRoll', label: 'Fist damage', formula: 'rollSum(d3 + damageBonus)' },
+  ],
+  rules: [{ id: 'mythosCap', on: 'change', when: 'sanity > maxSanity', set: { sanity: 'maxSanity' }, notify: 'Sanity capped at 99 − Cthulhu Mythos = {maxSanity}.', tone: 'warn' }],
+};
+
+/* ---------------------------------------------------------------- Fate Core */
+const fateOutcomes = [
+  { when: 'margin >= 3', label: 'Succeed with style (+{margin} shifts)', tone: 'ok' },
+  { when: 'margin >= 1', label: 'Succeed (+{margin} shift{margin == 1 ? "" : "s"})', tone: 'ok' },
+  { when: 'margin == 0', label: 'Tie', tone: 'warn' },
+  { label: 'Fail ({margin})', tone: 'danger' },
+];
+const fateSkill = (id, d) => ({ id, type: 'ladder', default: d, min: 0, max: 5, roll: { formula: 'rollSum(4dF + ' + id + ', opposition)', outcomes: fateOutcomes, push: { label: 'Invoke an aspect (+2, −1 FP)', addBonus: 2, when: 'fatePoints > 0', set: { fatePoints: 'fatePoints - 1' } } } });
+const FATE = {
+  id: 'fate', name: 'Fate Core', family: 'narrative', version: '1.0.0',
+  description: '4dF + skill on the adjective ladder against opposition; aspects are free text that power +2 invokes; stress boxes come from skill ratings.',
+  dice: { die: 'F' },
+  theme: { accent: '#6aa7ff', accent2: '#ffd166', font: 'sans' },
+  demo: { field: 'physique', from: 2, to: 3 },
+  sections: [
+    { id: 'aspects', title: 'Aspects', columns: 1, fields: [
+      { id: 'name', type: 'text', default: 'Ines "Tinker" Calder' },
+      { id: 'highConcept', type: 'text', label: 'High concept', default: 'Clockwork Smuggler with a Conscience' },
+      { id: 'trouble', type: 'text', default: 'Owes the Harbour Guild Everything' },
+      { id: 'aspect3', type: 'text', label: 'Aspect', default: 'My Toolkit Has a Name' },
+    ] },
+    { id: 'skills', title: 'Skills (ladder)', columns: 2, fields: [fateSkill('notice', 4), fateSkill('crafts', 3), fateSkill('burglary', 3), fateSkill('physique', 2), fateSkill('will', 2), fateSkill('athletics', 2), fateSkill('rapport', 1), fateSkill('fight', 1), fateSkill('lore', 1)] },
+    { id: 'stress', title: 'Stress & consequences', columns: 1, fields: [
+      { id: 'physicalStress', type: 'track', size: 'physique >= 3 ? 4 : (physique >= 1 ? 3 : 2)', states: ['checked'], label: 'Physical stress' },
+      { id: 'mentalStress', type: 'track', size: 'will >= 3 ? 4 : (will >= 1 ? 3 : 2)', states: ['checked'], label: 'Mental stress' },
+      derived('extraMild', 'physique >= 5 || will >= 5', { label: 'Extra mild consequence slot' }),
+      { id: 'mild', type: 'text', label: 'Mild (2)', default: '' }, { id: 'moderate', type: 'text', label: 'Moderate (4)', default: '' }, { id: 'severe', type: 'text', label: 'Severe (6)', default: '' },
+    ] },
+    { id: 'economy', title: 'Fate points', columns: 2, fields: [
+      { id: 'fatePoints', type: 'counter', default: 3, min: 0, max: 10, label: 'Fate points' }, num('refresh', 3, { min: 1, max: 10 }),
+      { id: 'opposition', type: 'ladder', default: 2, min: -2, max: 8, label: 'Opposition / difficulty' },
+    ] },
+    { id: 'stunts', title: 'Stunts', fields: [{ id: 'stunts', type: 'list', item: { fields: [{ id: 'name', type: 'text' }, { id: 'effect', type: 'text' }] }, default: [{ name: 'Always Prepared', effect: '+2 to Crafts when I have time to plan (original example)' }], itemLabel: 'stunt' }] },
+  ],
+  rolls: [],
+  rules: [{ id: 'takenOut', on: 'change', when: 'filled(physicalStress) >= size(physicalStress) && mild != "" && moderate != "" && severe != ""', notify: 'All stress and consequences filled — the next hit takes you out.', tone: 'danger' }],
+};
+
+/* ---------------------------------------------------------------- Cyberpunk RED */
+const CPRED = {
+  id: 'cpred', name: 'Cyberpunk RED', family: 'numeric', version: '1.0.0',
+  description: 'STAT + Skill + 1d10 against a Difficulty Value; a natural 10 rolls again and adds, a natural 1 rolls again and subtracts. Humanity falls as cyberware rises and drags EMP down with it.',
+  theme: { accent: '#ff3b3b', accent2: '#f5e100', font: 'mono' },
+  demo: { field: 'body', from: 6, to: 7 },
+  sections: [
+    { id: 'edgerunner', title: 'Edgerunner', columns: 2, fields: [
+      { id: 'handle', type: 'text', default: 'Static' },
+      { id: 'role', type: 'select', options: ['Rockerboy', 'Solo', 'Netrunner', 'Tech', 'Medtech', 'Media', 'Exec', 'Lawman', 'Fixer', 'Nomad'], default: 'Solo' },
+      num('roleRank', 4, { min: 1, max: 10, label: 'Role ability rank' }), num('reputation', 1, { min: 0, max: 10 }),
+    ] },
+    { id: 'stats', title: 'STATs', columns: 5, fields: ['int', 'ref', 'dex', 'tech', 'cool', 'will', 'luck', 'move', 'body', 'emp'].map((s) => num(s, { int: 5, ref: 7, dex: 6, tech: 4, cool: 6, will: 6, luck: 5, move: 6, body: 6, emp: 6 }[s], { min: 2, max: 8, label: s.toUpperCase() })) },
+    { id: 'health', title: 'Health', columns: 2, fields: [
+      derived('hp', '10 + 5 * ceil((body + will) / 2)', { label: 'Max HP' }),
+      derived('seriouslyWounded', 'ceil(hp / 2)', { label: 'Seriously Wounded at' }),
+      derived('deathSave', 'body', { label: 'Death Save' }),
+      { id: 'damage', type: 'counter', default: 0, min: 0, max: 80, label: 'Damage taken' },
+      derived('currentHp', 'max(hp - damage, 0)', { label: 'Current HP' }),
+      derived('woundState', 'currentHp <= 0 ? "Mortally wounded" : (currentHp < seriouslyWounded ? "Seriously wounded (−2)" : "Fine")', { label: 'Wound state' }),
+    ] },
+    { id: 'humanity', title: 'Humanity', columns: 2, fields: [
+      { id: 'cyberware', type: 'list', item: { fields: [{ id: 'name', type: 'text' }, { id: 'humanityLoss', type: 'number' }] }, default: [{ name: 'Neural link', humanityLoss: 7 }, { name: 'Cyberarm (example)', humanityLoss: 7 }], itemLabel: 'cyberware' },
+      derived('humanity', 'emp * 10 - sumOf(cyberware, "humanityLoss")', { label: 'Humanity' }),
+      derived('currentEmp', 'max(floor(humanity / 10), 0)', { label: 'Current EMP' }),
+    ] },
+    { id: 'skills', title: 'Skills', columns: 3, fields: [num('handgun', 6, { min: 0, max: 10 }), num('brawling', 4, { min: 0, max: 10 }), num('perception', 4, { min: 0, max: 10 }), num('stealth', 4, { min: 0, max: 10 }), num('athletics', 3, { min: 0, max: 10 }), num('persuasion', 2, { min: 0, max: 10 }), num('dv', 15, { min: 6, max: 30, label: 'Difficulty Value' })] },
+  ],
+  rolls: [
+    { id: 'handgunRoll', label: 'REF + Handgun', formula: 'rollSum(d10 + ref + handgun - (woundState == "Fine" ? 0 : 2), dv)', options: { rerollAdd: 10, rerollSubtract: 1 }, outcomes: [{ when: 'natural == 10', label: 'Critical! {total} vs DV {target}', tone: 'ok' }, { when: 'natural == 1', label: 'Fumble — {total} vs DV {target}', tone: 'danger' }, { when: 'success', label: 'Success: {total} vs DV {target}', tone: 'ok' }, { label: 'Failure: {total} vs DV {target}', tone: 'danger' }] },
+    { id: 'stealthRoll', label: 'DEX + Stealth', formula: 'rollSum(d10 + dex + stealth, dv)', options: { rerollAdd: 10, rerollSubtract: 1 } },
+    { id: 'deathRoll', label: 'Death Save', formula: 'rollSum(d10, deathSave + 1)', outcomes: [{ when: 'total <= deathSave && natural != 10', label: 'Survived ({total} ≤ {deathSave})', tone: 'ok' }, { label: 'Failed ({total})', tone: 'danger' }] },
+  ],
+  rules: [{ id: 'cyberpsycho', on: 'change', when: 'currentEmp <= 2', notify: 'Humanity is dangerously low (EMP {currentEmp}).', tone: 'danger' }],
+};
+
+/* ---------------------------------------------------------------- Savage Worlds */
+const swOut = [{ when: 'critFail', label: 'Critical failure (snake eyes)', tone: 'danger' }, { when: 'raises > 0', label: 'Success with {raises} raise{raises == 1 ? "" : "s"} ({total})', tone: 'ok' }, { when: 'success', label: 'Success ({total})', tone: 'ok' }, { label: 'Failure ({total})', tone: 'danger' }];
+const swSkill = (id, d) => die(id, d, { roll: { formula: 'keep(' + id + ' + woundPenalty, d6, 4)', outcomes: swOut, push: { label: 'Spend a Benny (reroll)', all: true, when: 'bennies > 0', set: { bennies: 'bennies - 1' } } } });
+const SAVAGE = {
+  id: 'savage', name: 'Savage Worlds', family: 'stepdice', version: '1.0.0',
+  description: 'Traits are die types d4–d12. Roll the trait die and a d6 Wild Die, keep the best, dice ace (explode) on max; 4 succeeds and every 4 more is a raise.',
+  theme: { accent: '#ffb347', accent2: '#6aa7ff', font: 'sans' },
+  demo: { field: 'vigor', from: 'd6', to: 'd8' },
+  sections: [
+    { id: 'hero', title: 'Hero', columns: 2, fields: [{ id: 'name', type: 'text', default: 'Calamity Rhee' }, { id: 'rank', type: 'select', options: ['Novice', 'Seasoned', 'Veteran', 'Heroic', 'Legendary'] }] },
+    { id: 'attributes', title: 'Attributes', columns: 5, fields: [swSkill('agility', 'd8'), swSkill('smarts', 'd6'), swSkill('spirit', 'd6'), swSkill('strength', 'd6'), swSkill('vigor', 'd6')] },
+    { id: 'skills', title: 'Skills', columns: 3, fields: [swSkill('fighting', 'd8'), swSkill('shooting', 'd8'), swSkill('notice', 'd6'), swSkill('athletics', 'd6'), swSkill('stealth', 'd4'), swSkill('persuasion', 'd4')] },
+    { id: 'derivedStats', title: 'Derived', columns: 3, fields: [
+      num('armor', 0, { min: 0, max: 10 }),
+      derived('pace', '6', { label: 'Pace' }),
+      derived('parry', '2 + sides(fighting) / 2', { label: 'Parry' }),
+      derived('toughness', '2 + sides(vigor) / 2 + armor', { label: 'Toughness' }),
+      derived('woundPenalty', '-(min(wounds, 3) + fatigue)', { label: 'Wound & fatigue penalty' }),
+    ] },
+    { id: 'status', title: 'Status', columns: 3, fields: [{ id: 'bennies', type: 'counter', default: 3, min: 0, max: 10 }, { id: 'wounds', type: 'counter', default: 0, min: 0, max: 4 }, { id: 'fatigue', type: 'counter', default: 0, min: 0, max: 2 }] },
+    { id: 'traits', title: 'Edges & Hindrances', columns: 2, fields: [
+      { id: 'edges', type: 'list', item: { fields: [{ id: 'name', type: 'text' }] }, default: [{ name: 'Quick' }], itemLabel: 'edge' },
+      { id: 'hindrances', type: 'list', item: { fields: [{ id: 'name', type: 'text' }, { id: 'severity', type: 'text' }] }, default: [{ name: 'Loyal', severity: 'Minor' }], itemLabel: 'hindrance' },
+    ] },
+  ],
+  rolls: [],
+  rules: [{ id: 'incap', on: 'change', when: 'wounds >= 4', notify: 'More than three wounds — Incapacitated.', tone: 'danger' }],
+};
+
+/* ---------------------------------------------------------------- Blades in the Dark */
+const bladesOut = [{ when: 'crit', label: 'Critical — increased effect', tone: 'ok' }, { when: 'zero && highest == 6', label: 'Full success (zero-dice roll)', tone: 'ok' }, { when: 'highest == 6', label: 'Full success', tone: 'ok' }, { when: 'highest >= 4', label: 'Partial success — with a consequence', tone: 'warn' }, { label: 'Bad outcome', tone: 'danger' }];
+const action = (id, d) => dots(id, d, 4, { roll: { formula: 'highest(dicePool(' + id + ', bonusDice))', outcomes: bladesOut } });
+const resist = (id, attr) => ({ id, label: 'Resist with ' + attr, formula: 'highest(dicePool(' + attr.toLowerCase() + '))', outcomes: [{ when: 'crit', label: 'Critical — clear 1 stress', tone: 'ok' }, { label: 'Costs {6 - highest} stress', tone: 'warn' }] });
+const BLADES = {
+  id: 'blades', name: 'Blades in the Dark', family: 'clocks', version: '1.0.0',
+  description: 'Roll as many d6 as the action rating and keep the highest: 6 full, 4–5 partial, 1–3 bad. Attribute ratings are counted from actions; stress overflows into trauma; progress lives on clocks.',
+  dice: { die: 6, successOn: 6 },
+  theme: { accent: '#d9a441', accent2: '#5fb6a8', font: 'serif' },
+  demo: { field: 'hunt', from: 0, to: 1 },
+  sections: [
+    { id: 'scoundrel', title: 'Scoundrel', columns: 2, fields: [{ id: 'name', type: 'text', default: 'Vey Arrowood' }, { id: 'playbook', type: 'select', options: ['Cutter', 'Hound', 'Leech', 'Lurk', 'Slide', 'Spider', 'Whisper'], default: 'Lurk' }, { id: 'bonusDice', type: 'counter', default: 0, min: 0, max: 3, label: 'Bonus dice (push / assist)' }] },
+    { id: 'insight', title: 'Insight', columns: 2, fields: [action('hunt', 0), action('study', 1), action('survey', 0), action('tinker', 0), derived('insight', '(hunt > 0) + (study > 0) + (survey > 0) + (tinker > 0)', { label: 'Insight rating' })] },
+    { id: 'prowess', title: 'Prowess', columns: 2, fields: [action('finesse', 2), action('prowl', 2), action('skirmish', 0), action('wreck', 0), derived('prowess', '(finesse > 0) + (prowl > 0) + (skirmish > 0) + (wreck > 0)', { label: 'Prowess rating' })] },
+    { id: 'resolve', title: 'Resolve', columns: 2, fields: [action('attune', 0), action('command', 0), action('consort', 1), action('sway', 1), derived('resolve', '(attune > 0) + (command > 0) + (consort > 0) + (sway > 0)', { label: 'Resolve rating' })] },
+    { id: 'harm', title: 'Stress, trauma & harm', columns: 1, fields: [
+      { id: 'stress', type: 'track', size: 9, states: ['stress'] },
+      { id: 'trauma', type: 'track', size: 4, states: ['trauma'] },
+      derived('retired', 'filled(trauma) >= 4', { label: 'Must retire', trueLabel: 'Retire this scoundrel' }),
+      { id: 'harmLesser', type: 'text', label: 'Lesser harm (−1d)', default: '' }, { id: 'harmModerate', type: 'text', label: 'Moderate harm (−1 effect)', default: '' },
+    ] },
+    { id: 'clocks', title: 'Clocks & coin', columns: 3, fields: [{ id: 'healing', type: 'clock', size: 4, default: 0 }, { id: 'project', type: 'clock', size: 8, default: 3, label: 'Long-term project' }, { id: 'coin', type: 'counter', default: 2, min: 0, max: 4 }, { id: 'stash', type: 'counter', default: 5, min: 0, max: 40 }] },
+  ],
+  rolls: [resist('resistInsight', 'Insight'), resist('resistProwess', 'Prowess'), resist('resistResolve', 'Resolve')],
+  rules: [{ id: 'stressOut', on: 'change', when: 'filled(stress) >= 9', notify: 'Stress maxed out — mark a trauma, clear stress, and you are out of the action.', tone: 'danger' }, { id: 'retire', on: 'change', when: 'retired', notify: 'Fourth trauma: this scoundrel retires.', tone: 'danger' }],
+};
+
+/* ---------------------------------------------------------------- Blade Runner (YZE step dice) */
+const BR_LABELS = { d12: 'A', d10: 'B', d8: 'C', d6: 'D' };
+const brDie = (id, d, extra) => die(id, d, Object.assign({ steps: ['d6', 'd8', 'd10', 'd12'], stepLabels: BR_LABELS }, extra || {}));
+const brOut = [{ when: 'successes >= 2', label: '{successes} successes', tone: 'ok' }, { when: 'successes == 1', label: 'One success', tone: 'ok' }, { label: 'Failure — you may push', tone: 'danger' }];
+const brRoll = (id, label, a, s) => ({ id, label, formula: 'stepPool(' + a + ', ' + s + ')', resolver: 'pool', options: { successOn: 6, doubleOn: 10 }, outcomes: brOut, push: { label: 'Push (risk damage or stress)' } });
+const BLADERUNNER = {
+  id: 'bladerunner', name: 'Blade Runner RPG (Year Zero Engine)', family: 'stepdice', version: '1.0.0',
+  description: 'Attributes and skills are rated A–D (d12–d6). Roll one die for each and count successes: 6+ is one, 10+ is two.',
+  theme: { accent: '#ff7a4d', accent2: '#2fb7e6', font: 'sans' },
+  demo: { field: 'strength', from: 'd8', to: 'd10' },
+  sections: [
+    { id: 'file', title: 'Case file', columns: 2, fields: [{ id: 'name', type: 'text', default: 'Det. June Arcos' }, { id: 'archetype', type: 'select', options: ['Analyst', 'Enforcer', 'Fixer', 'Inspector', 'Skimmer', 'Doxie'] }, { id: 'nature', type: 'select', options: ['Human', 'Replicant'] }] },
+    { id: 'attributes', title: 'Attributes', columns: 4, fields: [brDie('strength', 'd8'), brDie('agility', 'd8'), brDie('intelligence', 'd10'), brDie('empathy', 'd6')] },
+    { id: 'skills', title: 'Skills', columns: 3, fields: [brDie('handToHand', 'd6', { label: 'Hand-to-hand' }), brDie('force', 'd6'), brDie('firearms', 'd8'), brDie('mobility', 'd6'), brDie('observation', 'd10'), brDie('tech', 'd6'), brDie('insight', 'd8'), brDie('connections', 'd6'), brDie('manipulation', 'd6')] },
+    { id: 'condition', title: 'Condition', columns: 2, fields: [
+      derived('health', 'ceil((sides(strength) + sides(agility)) / 4)', { label: 'Health' }),
+      derived('resolve', 'ceil((sides(intelligence) + sides(empathy)) / 4)', { label: 'Resolve' }),
+      { id: 'damage', type: 'track', size: 'health', states: ['damage'] },
+      { id: 'stress', type: 'track', size: 'resolve', states: ['stress'] },
+      { id: 'humanityPoints', type: 'counter', default: 1, min: 0, max: 20, label: 'Humanity points' },
+      { id: 'promotionPoints', type: 'counter', default: 2, min: 0, max: 20, label: 'Promotion points' },
+    ] },
+    { id: 'specialties', title: 'Specialties', fields: [{ id: 'specialties', type: 'list', item: { fields: [{ id: 'name', type: 'text' }] }, default: [{ name: 'Crime scene reader (original example)' }], itemLabel: 'specialty' }] },
+  ],
+  rolls: [brRoll('observeRoll', 'Intelligence + Observation', 'intelligence', 'observation'), brRoll('shootRoll', 'Agility + Firearms', 'agility', 'firearms'), brRoll('insightRoll', 'Empathy + Insight', 'empathy', 'insight'), brRoll('forceRoll', 'Strength + Force', 'strength', 'force')],
+  rules: [{ id: 'brokenBR', on: 'change', when: 'filled(damage) >= size(damage)', notify: 'Damage equals Health — Broken.', tone: 'danger' }],
+};
+
+/* ---------------------------------------------------------------- PbtA (generic) */
+const pbtaOut = [{ when: 'total >= 10', label: 'Strong hit ({total})', tone: 'ok' }, { when: 'total >= 7', label: 'Weak hit ({total}) — success with a cost', tone: 'warn' }, { label: 'Miss ({total}) — mark XP; the MC makes a move', tone: 'danger' }];
+const stat = (id, d) => ({ id, type: 'number', default: d, min: -2, max: 3 });
+const PBTA = {
+  id: 'pbta', name: 'Powered by the Apocalypse (generic)', family: 'narrative', version: '1.0.0',
+  description: 'Moves trigger from fiction; roll 2d6 + a stat: 10+ strong hit, 7–9 weak hit, 6− miss. Stat names here are a generic, original set.',
+  theme: { accent: '#ff6b9a', accent2: '#ffd166', font: 'sans' },
+  demo: { field: 'steady', from: 0, to: 1 },
+  sections: [
+    { id: 'who', title: 'Character', columns: 2, fields: [{ id: 'name', type: 'text', default: 'Wren' }, { id: 'playbook', type: 'text', default: 'The Wanderer (original example)' }] },
+    { id: 'stats', title: 'Stats', columns: 5, fields: [stat('steady', 0), stat('force', 1), stat('charm', -1), stat('sharp', 2), stat('strange', 1)] },
+    { id: 'track', title: 'Harm & XP', columns: 2, fields: [{ id: 'harm', type: 'clock', size: 6, default: 0 }, { id: 'xp', type: 'track', size: 5, states: ['xp'] }, { id: 'forward', type: 'number', default: 0, min: -3, max: 3, label: 'Forward / ongoing' }] },
+    { id: 'moves', title: 'Moves', fields: [{ id: 'moves', type: 'list', item: { fields: [{ id: 'name', type: 'text' }, { id: 'stat', type: 'text' }] }, default: [{ name: 'Read the room', stat: 'sharp' }], itemLabel: 'move' }] },
+  ],
+  rolls: [
+    { id: 'holdSteady', label: 'Hold steady under fire (+steady)', formula: 'rollSum(2d6 + steady + forward)', outcomes: pbtaOut },
+    { id: 'forceIt', label: 'Force the issue (+force)', formula: 'rollSum(2d6 + force + forward)', outcomes: pbtaOut },
+    { id: 'charmThem', label: 'Win someone over (+charm)', formula: 'rollSum(2d6 + charm + forward)', outcomes: pbtaOut },
+    { id: 'readScene', label: 'Read the scene (+sharp)', formula: 'rollSum(2d6 + sharp + forward)', outcomes: pbtaOut },
+    { id: 'reachBeyond', label: 'Reach beyond (+strange)', formula: 'rollSum(2d6 + strange + forward)', outcomes: pbtaOut },
+  ],
+  rules: [{ id: 'markXp', on: 'roll', when: 'total <= 6', notify: 'Miss: mark XP.', tone: 'info' }, { id: 'levelUp', on: 'change', when: 'filled(xp) >= 5', notify: 'XP track full — take an advance and clear it.', tone: 'ok' }],
+};
+
+/* ---------------------------------------------------------------- d20 (SRD 5.1) — contrast family */
+const mod = (a) => derived(a + 'Mod', 'floor((' + a + ' - 10) / 2)', { label: a.toUpperCase() + ' modifier' });
+const d20Out = [{ when: 'natural == 20', label: 'Natural 20! ({total})', tone: 'ok' }, { when: 'natural == 1', label: 'Natural 1 ({total})', tone: 'danger' }, { when: 'success', label: 'Success ({total} vs DC {target})', tone: 'ok' }, { label: 'Failure ({total} vs DC {target})', tone: 'danger' }];
+const DND5E = {
+  id: 'dnd5e', name: 'd20 fantasy (SRD 5.1)', family: 'numeric', version: '1.0.0',
+  description: 'Ability scores produce modifiers; checks are d20 + modifier (+ proficiency) against a DC. Included as the numeric contrast case — one family among six.',
+  theme: { accent: '#e0a84a', accent2: '#8f7bff', font: 'serif' },
+  demo: { field: 'str', from: 10, to: 12 },
+  sections: [
+    { id: 'hero', title: 'Adventurer', columns: 3, fields: [{ id: 'name', type: 'text', default: 'Brakka' }, num('level', 5, { min: 1, max: 20 }), num('dc', 15, { min: 5, max: 30, label: 'DC' })] },
+    { id: 'abilities', title: 'Abilities', columns: 3, fields: ['str', 'dex', 'con', 'int', 'wis', 'cha'].map((a) => num(a, { str: 10, dex: 14, con: 13, int: 10, wis: 12, cha: 8 }[a], { min: 1, max: 30, label: a.toUpperCase() })) },
+    { id: 'mods', title: 'Modifiers', columns: 3, fields: ['str', 'dex', 'con', 'int', 'wis', 'cha'].map(mod) },
+    { id: 'derived', title: 'Derived', columns: 2, fields: [
+      derived('prof', 'ceil(level / 4) + 1', { label: 'Proficiency bonus', prefix: '+' }),
+      derived('athletics', 'strMod + prof', { label: 'Athletics (proficient)' }),
+      derived('meleeAttack', 'strMod + prof', { label: 'Longsword attack' }),
+      derived('meleeDamage', 'd8 + strMod', { label: 'Longsword damage' }),
+      derived('carry', 'str * 15', { label: 'Carry capacity (lb)' }),
+      derived('initiative', 'dexMod', { label: 'Initiative' }),
+    ] },
+  ],
+  rolls: [
+    { id: 'athleticsRoll', label: 'Athletics check', formula: 'rollSum(d20 + athletics, dc)', outcomes: d20Out },
+    { id: 'attackRoll', label: 'Longsword attack', formula: 'rollSum(d20 + meleeAttack, dc)', outcomes: d20Out },
+    { id: 'damageRoll', label: 'Longsword damage', formula: 'rollSum(meleeDamage)' },
+  ],
+};
+
+[VTM5, ALIEN, SR5, COC7, FATE, CPRED, SAVAGE, BLADES, BLADERUNNER, PBTA, DND5E].forEach((s) => USE.systems.register(s));
+USE.systems.builtinIds = ['vtm5', 'alien', 'shadowrun5', 'coc7', 'fate', 'cpred', 'savage', 'blades', 'bladerunner', 'pbta', 'dnd5e'];
+USE.systems.raw = { vtm5: VTM5, alien: ALIEN, shadowrun5: SR5, coc7: COC7, fate: FATE, cpred: CPRED, savage: SAVAGE, blades: BLADES, bladerunner: BLADERUNNER, pbta: PBTA, dnd5e: DND5E };
+})(typeof window !== 'undefined' ? window.USE : globalThis.USE);
+
+/* =========================================================================
+   USE.templates — six original starter systems, one per resolution family.
+   Used by the Playground's "New system" button and available to any example
+   as USE.templates.<family>. All names and numbers are original.
+   ========================================================================= */
+(function (USE) {
+'use strict';
+const T = {};
+T.numeric = {
+  id: 'my-numeric', name: 'My numeric game', family: 'numeric', version: '0.1.0',
+  description: 'Scores give modifiers; a check is d20 + modifier + training against a difficulty.',
+  demo: { field: 'might', from: 10, to: 12 },
+  sections: [
+    { id: 'scores', title: 'Scores', columns: 3, fields: [
+      { id: 'might', type: 'number', default: 10, min: 1, max: 20 },
+      { id: 'grace', type: 'number', default: 13, min: 1, max: 20 },
+      { id: 'wits', type: 'number', default: 12, min: 1, max: 20 },
+    ] },
+    { id: 'derived', title: 'Derived', columns: 3, fields: [
+      { id: 'mightMod', type: 'derived', formula: 'floor((might - 10) / 2)', label: 'Might mod', prefix: '+' },
+      { id: 'graceMod', type: 'derived', formula: 'floor((grace - 10) / 2)', label: 'Grace mod', prefix: '+' },
+      { id: 'vigor', type: 'derived', formula: '8 + might + mightMod * 2', label: 'Vigor (HP)' },
+      { id: 'defense', type: 'derived', formula: '10 + graceMod', label: 'Defense' },
+    ] },
+    { id: 'play', title: 'Play', columns: 2, fields: [
+      { id: 'training', type: 'number', default: 2, min: 0, max: 6 },
+      { id: 'difficulty', type: 'number', default: 12, min: 5, max: 30 },
+    ] },
+  ],
+  rolls: [
+    { id: 'mightCheck', label: 'Might check', formula: 'rollSum(d20 + mightMod + training, difficulty)',
+      outcomes: [{ when: 'natural == 20', label: 'Triumph! ({total})', tone: 'ok' }, { when: 'success', label: 'Success ({total} vs {target})', tone: 'ok' }, { label: 'Failure ({total} vs {target})', tone: 'danger' }] },
+  ],
+};
+T.pool = {
+  id: 'my-pool', name: 'My dice-pool game', family: 'dicepool', version: '0.1.0',
+  description: 'Attribute + skill d10s; each 6+ is a success; strain dice replace normal dice and turn 1s into complications.',
+  dice: { die: 10, successOn: 6 },
+  demo: { field: 'body', from: 2, to: 3 },
+  sections: [
+    { id: 'attributes', title: 'Attributes', columns: 3, fields: [
+      { id: 'body', type: 'dots', default: 2, max: 5 }, { id: 'nerve', type: 'dots', default: 3, max: 5 }, { id: 'mind', type: 'dots', default: 2, max: 5 },
+    ] },
+    { id: 'skills', title: 'Skills', columns: 3, fields: [
+      { id: 'brawl', type: 'dots', default: 1, max: 5 }, { id: 'sneak', type: 'dots', default: 2, max: 5 }, { id: 'lore', type: 'dots', default: 3, max: 5 },
+    ] },
+    { id: 'state', title: 'State', columns: 2, fields: [
+      { id: 'grit', type: 'derived', formula: 'body + 3', label: 'Grit (boxes)' },
+      { id: 'harm', type: 'track', size: 'grit', states: ['harm'] },
+      { id: 'strain', type: 'counter', default: 1, min: 0, max: 5 },
+    ] },
+  ],
+  rolls: [
+    { id: 'brawlRoll', label: 'Body + Brawl', formula: 'successes(d10, dicePool(body, brawl))', special: { count: 'strain', tag: 'strain', replace: true },
+      outcomes: [{ when: 'successes == 0 && specialOnes > 0', label: 'Complication!', tone: 'danger' }, { when: 'successes > 0', label: '{successes} success(es)', tone: 'ok' }, { label: 'Failure', tone: 'danger' }],
+      push: { label: 'Dig deep (reroll up to 2 dice)', max: 2, excludeTag: 'strain' } },
+  ],
+};
+T.percentile = {
+  id: 'my-percentile', name: 'My percentile game', family: 'percentile', version: '0.1.0',
+  description: 'Skills are percentages; roll d100 under. Half the skill is a strong success, a fifth is exceptional.',
+  demo: { field: 'agility', from: 50, to: 60 },
+  sections: [
+    { id: 'traits', title: 'Traits', columns: 3, fields: [
+      { id: 'agility', type: 'percent', default: 50, max: 99 }, { id: 'resolve', type: 'percent', default: 55, max: 99 }, { id: 'learning', type: 'percent', default: 65, max: 99 },
+    ] },
+    { id: 'skills', title: 'Skills', columns: 3, fields: [
+      { id: 'climb', type: 'derived', formula: 'half(agility) + climbTraining', label: 'Climb %' },
+      { id: 'climbTraining', type: 'number', default: 10, min: 0, max: 60, label: 'Climb training' },
+      { id: 'composure', type: 'derived', formula: 'resolve - stressMarks * 5', label: 'Composure %' },
+    ] },
+    { id: 'stress', title: 'Stress', fields: [{ id: 'stressTrack', type: 'track', size: 6, states: ['stress'], label: 'Stress' }, { id: 'stressMarks', type: 'derived', formula: 'filled(stressTrack)', hidden: true }] },
+  ],
+  rolls: [
+    { id: 'climbRoll', label: 'Climb', formula: 'percentile(climb)', outcomes: [
+      { when: 'fumble', label: 'Disaster ({roll})', tone: 'danger' }, { when: 'extreme', label: 'Exceptional ({roll})', tone: 'ok' },
+      { when: 'hard', label: 'Strong success ({roll})', tone: 'ok' }, { when: 'success', label: 'Success ({roll})', tone: 'ok' }, { label: 'Failure ({roll})', tone: 'danger' }] },
+    { id: 'composureRoll', label: 'Keep composure', formula: 'percentile(composure)' },
+  ],
+};
+T.stepdice = {
+  id: 'my-stepdice', name: 'My step-dice game', family: 'stepdice', version: '0.1.0',
+  description: 'Traits are die sizes; roll trait + skill dice, each 6+ is a success, 10+ counts twice.',
+  demo: { field: 'brawn', from: 'd8', to: 'd10' },
+  sections: [
+    { id: 'traits', title: 'Traits', columns: 3, fields: [
+      { id: 'brawn', type: 'die', default: 'd8', steps: ['d6', 'd8', 'd10', 'd12'] },
+      { id: 'reflex', type: 'die', default: 'd6', steps: ['d6', 'd8', 'd10', 'd12'] },
+      { id: 'focus', type: 'die', default: 'd10', steps: ['d6', 'd8', 'd10', 'd12'] },
+    ] },
+    { id: 'skills', title: 'Skills', columns: 3, fields: [
+      { id: 'melee', type: 'die', default: 'd6', steps: ['d6', 'd8', 'd10', 'd12'] },
+      { id: 'scout', type: 'die', default: 'd8', steps: ['d6', 'd8', 'd10', 'd12'] },
+    ] },
+    { id: 'condition', title: 'Condition', columns: 2, fields: [
+      { id: 'toughness', type: 'derived', formula: 'floor((sides(brawn) + sides(reflex)) / 4)' },
+      { id: 'wounds', type: 'track', size: 'toughness', states: ['wound'] },
+      { id: 'supplies', type: 'die', default: 'd8', steps: ['d4', 'd6', 'd8', 'd10', 'd12'], label: 'Supply die' },
+    ] },
+  ],
+  rolls: [
+    { id: 'meleeRoll', label: 'Brawn + Melee', formula: 'stepPool(brawn, melee)', resolver: 'pool', options: { successOn: 6, doubleOn: 10 },
+      outcomes: [{ when: 'successes >= 2', label: '{successes} successes', tone: 'ok' }, { when: 'successes == 1', label: 'Success', tone: 'ok' }, { label: 'Failure', tone: 'danger' }], push: { label: 'Push' } },
+    { id: 'supplyRoll', label: 'Use supplies', formula: 'rollSum(supplies)', outcomes: [{ when: 'total <= 2', label: 'Supplies run low ({total}) — step the die down', tone: 'warn' }, { label: 'Enough ({total})', tone: 'ok' }] },
+  ],
+};
+T.narrative = {
+  id: 'my-narrative', name: 'My narrative game', family: 'narrative', version: '0.1.0',
+  description: 'Moves trigger from the fiction; roll 2d6 + stat: 10+ full, 7–9 with a cost, 6− the world pushes back.',
+  demo: { field: 'heart', from: 0, to: 1 },
+  sections: [
+    { id: 'who', title: 'Who you are', columns: 2, fields: [{ id: 'name', type: 'text', default: 'Ash' }, { id: 'drive', type: 'textarea', default: 'Find the lighthouse keeper before the tide.' }] },
+    { id: 'stats', title: 'Stats', columns: 4, fields: [
+      { id: 'heart', type: 'number', default: 0, min: -1, max: 3 }, { id: 'edge', type: 'number', default: 1, min: -1, max: 3 },
+      { id: 'mind', type: 'number', default: 2, min: -1, max: 3 }, { id: 'spirit', type: 'number', default: -1, min: -1, max: 3 },
+    ] },
+    { id: 'state', title: 'State', columns: 3, fields: [{ id: 'harm', type: 'clock', size: 6, default: 0 }, { id: 'hold', type: 'counter', default: 0, min: 0, max: 3 }, { id: 'xp', type: 'track', size: 5, states: ['xp'] }] },
+  ],
+  rolls: ['heart', 'edge', 'mind', 'spirit'].map((s) => ({ id: s + 'Move', label: 'Move with ' + s[0].toUpperCase() + s.slice(1), formula: 'rollSum(2d6 + ' + s + ')',
+    outcomes: [{ when: 'total >= 10', label: 'Full success ({total})', tone: 'ok' }, { when: 'total >= 7', label: 'Success at a cost ({total})', tone: 'warn' }, { label: 'Miss ({total}) — mark XP', tone: 'danger' }] })),
+};
+T.clocks = {
+  id: 'my-clocks', name: 'My clock game', family: 'clocks', version: '0.1.0',
+  description: 'Roll d6 equal to an approach rating and keep the highest; progress and danger live on clocks.',
+  dice: { die: 6, successOn: 6 },
+  demo: { field: 'sneak', from: 1, to: 2 },
+  sections: [
+    { id: 'approaches', title: 'Approaches', columns: 2, fields: [
+      { id: 'sneak', type: 'dots', default: 1, max: 4 }, { id: 'talk', type: 'dots', default: 2, max: 4 }, { id: 'fight', type: 'dots', default: 0, max: 4 }, { id: 'tinker', type: 'dots', default: 1, max: 4 },
+      { id: 'cunning', type: 'derived', formula: '(sneak > 0) + (tinker > 0)', label: 'Cunning (resist)' },
+    ] },
+    { id: 'pressure', title: 'Pressure', columns: 2, fields: [{ id: 'stress', type: 'track', size: 8, states: ['stress'] }, { id: 'heist', type: 'clock', size: 8, default: 2, label: 'Heist progress' }, { id: 'alarm', type: 'clock', size: 6, default: 1, label: 'Alarm' }] },
+  ],
+  rolls: [
+    { id: 'sneakRoll', label: 'Sneak', formula: 'highest(dicePool(sneak))', outcomes: [{ when: 'crit', label: 'Critical!', tone: 'ok' }, { when: 'highest == 6', label: 'Clean success', tone: 'ok' }, { when: 'highest >= 4', label: 'Success, but tick the alarm', tone: 'warn' }, { label: 'Trouble — tick the alarm twice', tone: 'danger' }] },
+    { id: 'resistCunning', label: 'Resist with Cunning', formula: 'highest(dicePool(cunning))', outcomes: [{ label: 'Costs {6 - highest} stress', tone: 'warn' }] },
+  ],
+  rules: [{ id: 'alarmFull', on: 'change', when: 'alarm >= 6', notify: 'The alarm clock is full — the guards arrive.', tone: 'danger' }],
+};
+USE.templates = T;
+})(typeof window !== 'undefined' ? window.USE : globalThis.USE);
+
+/* =========================================================================
+   USE.characterFile — ONE SELF-CONTAINED HTML FILE PER PLAYER CHARACTER
+   The deliverable of the whole bootcamp. A character file is a single .html
+   that carries, inside itself:
+     #pc-data     the character (values, effects, recent rolls, metadata) AND
+                  the full system definition it was built from (JSON, not code)
+     #use-engine  the engine (formula, dice, sheet runtime, sheet generator)
+     #pc-plugins  any portable plug-ins the system needs (code)
+     boot script  one line: USE.characterFile.boot()
+   It opens offline with a double click, autosaves to the browser, and saves
+   itself back to disk as a new copy of the same single file.
+   Public API:
+     build(data, opts)        -> html string       (works in Node too)
+     fromSheet(sheet, meta)   -> data object       (snapshot of a live sheet)
+     save(sheet, meta, opts)  -> { html, filename, bytes }  (build + download)
+     parse(html)              -> data object       (read a character file)
+     plugin(id, fn)           -> registers a PORTABLE plug-in that travels in files
+     boot()                   -> runs inside the character file
+   ========================================================================= */
+(function (root) {
+'use strict';
+const USE = root.USE;
+if (!USE) return;
+
+const FORMAT = 'use-character-file';
+const FORMAT_VERSION = 1;
+const SC = '<' + '/script>';
+const clone = (o) => (o == null ? o : JSON.parse(JSON.stringify(o)));
+const nowIso = () => new Date().toISOString();
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const inlineJs = (js) => String(js || '').replace(/<\/(script)/gi, '<\\/$1').replace(/<!-{2}/g, '<\\!--');
+const inlineJson = (o) => JSON.stringify(o, null, 1).replace(/</g, '\\u003c');
+const newId = () => 'pc-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 7);
+const slug = (s) => String(s || 'character').toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 60) || 'character';
+
+/* ---- remember the raw (JSON) definition of every registered system ---- */
+const RAW = new Map();
+const baseRegister = USE.systems.register;
+USE.systems.register = function (def) {
+  const n = baseRegister.call(USE.systems, def);
+  try { if (def && !def.fieldIndex) RAW.set(n.id, clone(def)); } catch (e) { /* non-JSON input: keep what we have */ }
+  return n;
+};
+USE.systems.source = (id) => clone(RAW.get(id) || (USE.systems.raw && USE.systems.raw[id]) || null);
+
+/* ---- portable plug-ins: self-contained functions whose SOURCE travels in the file ---- */
+const PLUGIN_SRC = new Map();
+function plugin(id, fn) {
+  if (!id || typeof fn !== 'function') throw new Error('characterFile.plugin(id, fn): fn must be a self-contained function (USE) => { ... }');
+  if (!PLUGIN_SRC.has(id)) { fn(USE); PLUGIN_SRC.set(id, '/* plug-in: ' + String(id).replace(/\*\//g, '') + ' */\n(' + fn.toString() + ')(USE);'); }
+  return id;
+}
+
+/* ---- where is the engine's own source? (the page, a runnable, or a character file) ---- */
+function engineSource(doc) {
+  doc = doc || (typeof document !== 'undefined' ? document : null);
+  if (!doc) return '';
+  const s = doc.getElementById('use-engine') || doc.querySelector('script[data-use-engine]');
+  return s ? s.textContent : '';
+}
+
+function guessName(sheet) {
+  for (const id of ['name', 'characterName', 'charName', 'callsign', 'alias']) {
+    try { const v = sheet.get(id); if (typeof v === 'string' && v.trim()) return v.trim(); } catch (e) { /* not a field */ }
+  }
+  return sheet.system.name + ' character';
+}
+
+/* ---- snapshot a live sheet into the file's data object ---- */
+function fromSheet(sheet, meta) {
+  meta = meta || {};
+  const def = sheet.system;
+  const system = meta.system || USE.systems.source(def.id);
+  if (!system) throw new Error('No JSON definition is known for system "' + def.id + '". Register it with USE.systems.register(json) or pass meta.system.');
+  return {
+    format: FORMAT, formatVersion: FORMAT_VERSION,
+    id: meta.id || newId(),
+    name: meta.name || guessName(sheet),
+    player: meta.player || '',
+    created: meta.created || nowIso(),
+    saved: nowIso(),
+    rev: meta.rev || 1,
+    engine: USE.version,
+    system,
+    character: sheet.toJSON(),
+    log: (meta.log || []).slice(0, 30),
+    plugins: meta.plugins || [...PLUGIN_SRC.keys()],
+  };
+}
+
+/* ---- the file itself ---- */
+function build(data, opts) {
+  opts = opts || {};
+  if (!data || data.format !== FORMAT) throw new Error('build() needs a character-file data object (see fromSheet)');
+  const engine = opts.engineSource || engineSource();
+  if (!engine) throw new Error('Engine source not found: pass opts.engineSource (in Node) or run inside a page that has <script id="use-engine">');
+  const ids = opts.plugins === undefined ? (data.plugins || []) : opts.plugins;
+  const pluginJs = ids.filter((id) => PLUGIN_SRC.has(id)).map((id) => PLUGIN_SRC.get(id)).concat(opts.pluginSources || []).join('\n');
+  const title = esc(data.name + ' — ' + ((data.system && data.system.name) || 'character'));
+  return '<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n' +
+    '<meta name="viewport" content="width=device-width, initial-scale=1">\n' +
+    '<meta name="generator" content="USE character file v' + FORMAT_VERSION + ' / engine ' + esc(USE.version) + '">\n' +
+    '<title>' + title + '</title>\n<style>' + CF_CSS + '</style>\n</head>\n<body>\n' +
+    '<div id="pc-app"><noscript>This character file needs JavaScript to show the sheet. The data is safe inside the file.</noscript></div>\n' +
+    '<script type="application/json" id="pc-data">\n' + inlineJson(data) + '\n' + SC + '\n' +
+    '<script id="use-engine">\n' + inlineJs(engine) + '\n' + SC + '\n' +
+    '<script id="pc-plugins" data-plugins="' + esc(ids.join(' ')) + '">\n' + inlineJs(pluginJs) + '\n' + SC + '\n' +
+    '<script>USE.characterFile.boot();' + SC + '\n</body>\n</html>\n';
+}
+
+function parse(html) {
+  const m = /<script type="application\/json" id="pc-data">([\s\S]*?)<\/script>/i.exec(String(html));
+  if (!m) throw new Error('Not a character file: no #pc-data block found');
+  const data = JSON.parse(m[1]);
+  if (data.format !== FORMAT) throw new Error('Unknown format "' + data.format + '"');
+  return data;
+}
+
+function download(text, filename, type) {
+  const blob = new Blob([text], { type: type || 'text/html' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob); a.download = filename;
+  document.body.append(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 30000);
+}
+
+function save(sheet, meta, opts) {
+  const html = build(fromSheet(sheet, meta), opts);
+  const filename = slug((meta && meta.name) || guessName(sheet)) + '.html';
+  if (typeof document !== 'undefined' && !(opts && opts.noDownload)) USE.characterFile.download(html, filename);
+  return { html, filename, bytes: html.length };
+}
+
+/* =========================================================================
+   boot() — runs INSIDE the character file
+   ========================================================================= */
+function boot() {
+  const doc = document;
+  const app = doc.getElementById('pc-app');
+  let data;
+  try {
+    data = JSON.parse(doc.getElementById('pc-data').textContent);
+    if (data.format !== FORMAT) throw new Error('unknown format');
+    if (data.formatVersion > FORMAT_VERSION) throw new Error('this file was written by a newer engine (format ' + data.formatVersion + ')');
+  } catch (e) { app.innerHTML = '<p class="pc-fatal">Cannot read this character file: ' + esc(e.message) + '</p>'; return; }
+
+  const pluginsEl = doc.getElementById('pc-plugins');
+  const def = USE.systems.register(data.system);
+  const sheet = USE.createSheet(def);
+  sheet.load(data.character);
+  data.log = data.log || [];
+  const KEY = 'use-pc:' + data.id;
+  const store = (() => { try { const t = '__pc'; localStorage.setItem(t, t); localStorage.removeItem(t); return localStorage; } catch (e) { return null; } })();
+  let dirty = false, handle = null, timer = 0;
+
+  const el = (tag, cls, text) => { const n = doc.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+  const btn = (label, title, fn) => { const b = el('button', 'pc-btn', label); b.type = 'button'; b.title = title; b.addEventListener('click', fn); return b; };
+
+  /* ---- chrome: toolbar, banner, sheet, about ---- */
+  const bar = el('header', 'pc-bar');
+  const who = el('div', 'pc-who');
+  const nameEl = el('strong', 'pc-name', data.name);
+  const sysEl = el('span', 'pc-sys', def.name + ' · v' + def.version);
+  who.append(nameEl, sysEl);
+  const status = el('span', 'pc-status');
+  const fileIn = el('input'); fileIn.type = 'file'; fileIn.accept = '.json,.html,application/json,text/html'; fileIn.hidden = true;
+  const actions = el('div', 'pc-actions');
+  actions.append(
+    btn('💾 Save file', 'Write this character back to a single .html file (Ctrl+S)', () => saveFile()),
+    btn('⬇ JSON', 'Export only the character data as JSON', () => download(JSON.stringify(snapshot(), null, 2), slug(data.name) + '.json', 'application/json')),
+    btn('⬆ Import', 'Load values from a JSON export or another character file of this system', () => fileIn.click()),
+    btn('🖨 Print', 'Print or save as PDF', () => window.print()),
+  );
+  bar.append(who, status, actions, fileIn);
+  const banner = el('div', 'pc-banner'); banner.hidden = true;
+  const mount = el('main', 'pc-main');
+  const about = el('details', 'pc-about');
+  // The rules are checked on every boot: a definition that needs a plug-in this file does not carry
+  // (an unknown resolver, function or widget) still opens, but says exactly what is missing.
+  const problems = el('div', 'pc-banner pc-problems'); problems.hidden = true;
+  try {
+    const v = USE.systems.validate(data.system);
+    if (!v.ok) {
+      problems.hidden = false;
+      problems.append(el('strong', '', 'This file\'s rules need something it does not contain (usually a plug-in that was not made portable). Affected values and rolls will not work:'));
+      const ul = el('ul');
+      v.errors.slice(0, 6).forEach((e) => ul.append(el('li', '', (e.path ? e.path + ': ' : '') + e.message)));
+      problems.append(ul);
+    }
+  } catch (e) { /* validation itself failed: the sheet below still shows per-field errors */ }
+  app.textContent = '';
+  app.append(bar, problems, banner, mount, about);
+  USE.ui.renderSheet(sheet, mount, { rollLog: true, inspector: true, effects: true, header: true });
+
+  function renderAbout() {
+    about.innerHTML = '<summary>About this file</summary>';
+    const dl = el('dl');
+    [['Character', data.name], ['File id', data.id], ['Revision', String(data.rev)], ['Created', fmt(data.created)], ['Last saved to file', fmt(data.saved)],
+      ['System', def.name + ' (' + def.id + ' v' + def.version + ')'], ['Engine', 'USE ' + USE.version + ' · file format ' + data.formatVersion],
+      ['Plug-ins', (pluginsEl && pluginsEl.dataset.plugins) || 'none']].forEach(([k, v]) => { dl.append(el('dt', '', k), el('dd', '', v)); });
+    about.append(dl);
+    if (data.log.length) {
+      const ul = el('ul', 'pc-log');
+      data.log.slice(0, 12).forEach((r) => ul.append(el('li', '', fmt(r.at) + ' — ' + r.label + ': ' + r.text)));
+      about.append(el('h4', '', 'Recent rolls'), ul);
+    }
+    about.append(el('p', 'pc-note', 'Everything this character needs lives in this one file: the rules (as JSON), the engine and the character. Edits autosave to this browser; "Save file" writes a new copy of the file. Keep the newest copy.'));
+  }
+  const fmt = (iso) => { try { return new Date(iso).toLocaleString(); } catch (e) { return String(iso); } };
+
+  function snapshot() { return { system: data.character.system, systemVersion: def.version, values: sheet.toJSON().values, effects: sheet.toJSON().effects }; }
+  function setStatus() {
+    status.textContent = dirty ? (store ? '● Unsaved — autosaved in this browser' : '● Unsaved changes') : '✓ Saved to file';
+    status.className = 'pc-status ' + (dirty ? 'dirty' : 'clean');
+    doc.title = (dirty ? '• ' : '') + data.name + ' — ' + def.name;
+  }
+  function autosave() {
+    if (!store) return;
+    try { store.setItem(KEY, JSON.stringify({ saved: nowIso(), rev: data.rev, name: data.name, character: sheet.toJSON(), log: data.log })); } catch (e) { /* quota: the file is still the source of truth */ }
+  }
+  function touch() { dirty = true; setStatus(); clearTimeout(timer); timer = setTimeout(autosave, 400); }
+
+  sheet.on('change', () => {
+    const n = guessName(sheet);
+    if (n !== data.name && !/ character$/.test(n)) { data.name = n; nameEl.textContent = n; }
+    touch();
+  });
+  sheet.on('effects', touch);
+  sheet.on('roll', (r) => { data.log.unshift({ at: nowIso(), label: r.label, text: r.text || '' }); data.log.length = Math.min(data.log.length, 30); touch(); });
+
+  async function saveFile() {
+    data.character = sheet.toJSON();
+    data.saved = nowIso();
+    data.rev += 1;
+    const html = build(data, { engineSource: engineSource(doc), plugins: [], pluginSources: [pluginsEl ? pluginsEl.textContent : ''] });
+    const filename = slug(data.name) + '.html';
+    let how = 'download';
+    if (window.showSaveFilePicker && window.top === window) {
+      try {
+        if (!handle) handle = await window.showSaveFilePicker({ suggestedName: filename, types: [{ description: 'Character file', accept: { 'text/html': ['.html'] } }] });
+        const w = await handle.createWritable(); await w.write(html); await w.close(); how = 'file';
+      } catch (e) {
+        if (e && e.name === 'AbortError') { data.rev -= 1; return; }
+        handle = null; download(html, filename);
+      }
+    } else download(html, filename);
+    dirty = false;
+    if (store) try { store.setItem(KEY, JSON.stringify({ saved: data.saved, rev: data.rev, name: data.name, character: data.character, log: data.log })); } catch (e) { /* ignore */ }
+    setStatus(); renderAbout();
+    flash(how === 'file' ? 'Saved — revision ' + data.rev + ' written to ' + (handle && handle.name || filename) + '.' : 'Downloaded "' + filename + '" (revision ' + data.rev + '). Replace your old copy with it.');
+  }
+  function flash(msg) { const t = el('div', 'pc-toast', msg); doc.body.append(t); setTimeout(() => t.remove(), 4200); }
+
+  fileIn.addEventListener('change', async () => {
+    const f = fileIn.files[0]; fileIn.value = ''; if (!f) return;
+    try {
+      const text = await f.text();
+      const incoming = /^\s*</.test(text) ? parse(text).character : JSON.parse(text);
+      if (incoming.system && incoming.system !== def.id) throw new Error('that character uses system "' + incoming.system + '", this file is "' + def.id + '"');
+      sheet.load(incoming); flash('Imported ' + f.name); touch();
+    } catch (e) { flash('Import failed: ' + e.message); }
+  });
+
+  /* ---- a newer autosave in this browser than the file? offer it ---- */
+  if (store) {
+    let local = null;
+    try { local = JSON.parse(store.getItem(KEY) || 'null'); } catch (e) { local = null; }
+    if (local && local.saved > data.saved) {
+      banner.hidden = false;
+      banner.append(el('span', '', 'This browser holds newer changes to ' + data.name + ' (autosaved ' + fmt(local.saved) + ') than this file (saved ' + fmt(data.saved) + ').'));
+      banner.append(btn('Restore them', 'Load the autosaved values', () => { sheet.load(local.character); data.log = local.log || data.log; banner.hidden = true; touch(); renderAbout(); }));
+      banner.append(btn('Keep this file', 'Ignore the autosave', () => { store.removeItem(KEY); banner.hidden = true; }));
+    }
+  }
+
+  doc.addEventListener('keydown', (e) => { if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 's') { e.preventDefault(); saveFile(); } });
+  window.addEventListener('beforeunload', (e) => { if (dirty) { autosave(); e.preventDefault(); e.returnValue = ''; } });
+  setStatus(); renderAbout();
+  USE.characterFile.current = { data, sheet, save: saveFile };
+}
+
+const CF_CSS = [
+  ':root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#0d0f14;color:#e8e4d8;font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}',
+  '.pc-bar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;padding:10px 18px;background:#151924ee;border-bottom:1px solid #2e3546;backdrop-filter:blur(6px)}',
+  '.pc-who{display:flex;flex-direction:column;min-width:0}.pc-name{font-size:1.15rem}.pc-sys{color:#9ba1ae;font-size:.82rem}',
+  '.pc-status{font-size:.82rem;padding:3px 10px;border-radius:99px;border:1px solid #2e3546}.pc-status.clean{color:#5cc98b}.pc-status.dirty{color:#e8b04b}',
+  '.pc-actions{display:flex;flex-wrap:wrap;gap:6px;margin-left:auto}.pc-btn{font:inherit;font-size:.85rem;padding:6px 12px;border-radius:8px;border:1px solid #2e3546;background:#1f2431;color:inherit;cursor:pointer}.pc-btn:hover{border-color:#d9a441}',
+  '.pc-banner{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:12px 18px 0;padding:10px 14px;border:1px solid #e8b04b;border-radius:10px;background:#2a2414}',
+  '.pc-main{padding:16px 18px;max-width:1280px;margin:0 auto}.pc-about{max-width:1280px;margin:0 auto 40px;padding:0 18px;color:#9ba1ae}.pc-about summary{cursor:pointer}',
+  '.pc-about dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px}.pc-about dt{color:#e8e4d8}.pc-about dd{margin:0}.pc-log{font-size:.85rem}.pc-note{font-size:.85rem}',
+  '.pc-toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#1f2431;border:1px solid #d9a441;padding:10px 16px;border-radius:10px;z-index:9;max-width:90vw}',
+  '.pc-fatal{margin:40px;color:#e06c6c}.pc-banner[hidden]{display:none}.pc-problems{display:block;border-color:#e06c6c;background:#2a1616}.pc-problems ul{margin:6px 0 0;font-size:.85rem}',
+  '@media print{body{background:#fff;color:#000}.pc-bar,.pc-banner,.pc-about,.pc-toast{display:none!important}.pc-main{padding:0;max-width:none}}',
+].join('\n');
+
+USE.characterFile = { FORMAT, FORMAT_VERSION, build, fromSheet, save, parse, plugin, boot, download, engineSource, slug, plugins: () => [...PLUGIN_SRC.keys()], css: CF_CSS };
+})(typeof window !== 'undefined' ? window : globalThis);
+
+
+</script>
+<script id="pc-plugins" data-plugins="">
+
+</script>
+<script>USE.characterFile.boot();</script>
+</body>
+</html>
